@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Minnesota (2027)"
-description: "146 open nurse jobs in Minnesota with a sign-on bonus, $7,000 in the middle, by hospital and amount. Updated every day."
+description: "152 open nurse jobs in Minnesota with a sign-on bonus, $7,500 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Minnesota (2027)
 
-**146 open RN and LPN jobs in Minnesota state a sign-on bonus, at 26 employers. The middle bonus is $7,000, and the largest is up to $30,000 (Sanford Health). Updated Dec 29, 2026.**
+**152 open RN and LPN jobs in Minnesota state a sign-on bonus, at 26 employers. The middle bonus is $7,500, and the largest is up to $30,000 (Sanford Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Minnesota, with filters](https://nursingjobs.now/sign-on-bonus-jobs/minnesota?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,8 +19,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Sanford Health](../employers/sanford-health.md) | 41 | $10,000 | up to $30,000 |
-| [Essentia Health](../employers/essentia-health.md) | 29 | $7,500 | up to $10,000 |
+| [Sanford Health](../employers/sanford-health.md) | 46 | $10,000 | up to $30,000 |
+| [Essentia Health](../employers/essentia-health.md) | 30 | $7,500 | up to $10,000 |
 | [CentraCare](../employers/centracare.md) | 21 | $3,500 | up to $8,000 |
 | [Aspirus Health](../employers/aspirus.md) | 10 | $10,000 | up to $10,000 |
 | [Northfield Hospital & Clinics](../employers/northfield-hospital-and-clinics.md) | 7 | $4,000 | $4,000 |
@@ -40,9 +40,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Homewatch Caregivers of St Cloud Minneapolis St Paul](https://nursingjobs.now/employers/homewatch-caregivers-of-st-cloud-minneapolis-st-paul?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
 | [Humana](../employers/humana.md) | 1 | $15,000 | up to $15,000 |
 | [Jaybird Senior Living](https://nursingjobs.now/employers/jaybird-senior-living?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
+| [Marathon Health](../employers/marathon-health.md) | 1 | $750 | $750 |
 | [Pediatric Home Service](../employers/pediatric-home-service.md) | 1 | $5,000 | $5,000 |
-| [Riverwood Healthcare](https://nursingjobs.now/employers/riverwood-healthcare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
-| [StoryPoint](https://nursingjobs.now/employers/storypoint?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
+| [StoryPoint](../employers/storypoint.md) | 1 | $5,000 | $5,000 |
 | [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $507 | $507 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 1 | $10,000 | $10,000 |
 
@@ -65,7 +65,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [CNA - Full Time Nights](https://nursingjobs.now/jobs/sanford-health/cna-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Larimore, ND and 2 more | $21-$29.50/hr |  | Dec 18 |
 | **up to $10,000** | [LPN or Med Aide - Hospice - FT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-or-med-aide-hospice-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Luverne, MN and 1 more | $22.75-$36/hr |  | Dec 15 |
 | **$7,500** | [CNA - Woodland LTC - Full-time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-woodland-ltc-full-time-evenings?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Brainerd, MN | $24.11-$25.50/hr |  | Dec 24 |
-| **$7,500** | [CNA - Full Time - Evening](https://nursingjobs.now/jobs/sanford-health/cna-full-time-evening?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Waconia, MN and 2 more | $18.50-$29.50/hr |  | Dec 23 |
 | **$7,500** | [CNA - Certified Nursing Assistant - FT Flex, All Shifts - Bethany](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-flex-all-shifts-bethany?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Brainerd, MN | $24.11-$29.50/hr |  | Dec 16 |
 | **$5,000** | [Nursing Assistant Trainee - Full Time Days - Luverne LTC](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-days-luverne-ltc?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Luverne, MN | $19.09/hr |  | Dec 22 |
 | **$5,000** | [CNA - Certified Nursing Assistant - Full-Time Days](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-full-time-days?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Albert Lea, MN and 2 more | $18.50-$29.50/hr |  | Dec 21 |
@@ -89,7 +88,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$1,500** | [Nursing Assistant - Critical Care Cardiovascular (Flexible FTE) - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/nursing-assistant-critical-care-cardiovascular-flexible-fte-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Dec 9 |
 | **up to $1,500** | [Nursing Assistant - Evenings - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/nursing-assistant-evenings-detroit-lakes-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Detroit Lakes, MN |  |  | Dec 2 |
 | **$1,500** | [Nursing Assistant - 7W Med](https://nursingjobs.now/jobs/aspirus/nursing-assistant-7w-med?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $18.00-$26.12/hr |  | Nov 25 |
-| **up to $1,500** | [Nursing Assistant - Neurotrauma - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/nursing-assistant-neurotrauma-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Nov 24 |
 | **$1,000** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Granite Falls, MN and 2 more | $19.00-$26.25/hr |  | Dec 22 |
 | **$1,000** | [Nursing Assistant - Cardiac Unit](https://nursingjobs.now/jobs/aspirus/nursing-assistant-cardiac-unit?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $18.00-$26.12/hr |  | Dec 11 |
 | **$1,000** | [Nursing Assistant - Nurse Float Pool](https://nursingjobs.now/jobs/aspirus/nursing-assistant-nurse-float-pool?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $18.00-$26.12/hr |  | Nov 25 |
@@ -101,16 +99,18 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $750** | [Overnight CNA / Cura of Melrose](https://nursingjobs.now/jobs/cura-health/overnight-cna-cura-of-melrose?utm_source=github&utm_medium=bonus-list) | [Cura Health](../employers/cura-health.md) | Melrose, Minnesota |  |  | Nov 23 |
 | **$500** | [Certified Nursing Assistant](https://nursingjobs.now/jobs/vista-prairie-communities/certified-nursing-assistant?utm_source=github&utm_medium=bonus-list) | [Vista Prairie Communities](https://nursingjobs.now/employers/vista-prairie-communities?utm_source=github&utm_medium=bonus-list) | Fairmont, MN | $20.95-$24.28/hr |  | Dec 16 |
 | **$500** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/vista-prairie-communities/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Vista Prairie Communities](https://nursingjobs.now/employers/vista-prairie-communities?utm_source=github&utm_medium=bonus-list) | Alexandria, MN | $20.95-$24.28/hr |  | Dec 16 |
-
-The 40 largest of 42.
+| **$500** | [Part-Time Certified Nursing Assistant](https://nursingjobs.now/jobs/vista-prairie-communities/part-time-certified-nursing-assistant?utm_source=github&utm_medium=bonus-list) | [Vista Prairie Communities](https://nursingjobs.now/employers/vista-prairie-communities?utm_source=github&utm_medium=bonus-list) | New Ulm, MN | $20.95-$24.28/hr |  | Dec 16 |
+| **$500** | [Certified Nurse Assistant (CNA)](https://nursingjobs.now/jobs/avera-health/certified-nurse-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Marshall, MN | $19.00-$26.25/hr |  | Nov 23 |
 
 ## Every RN and LPN job with a bonus, the largest first
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **up to $30,000** | [RN Navigator - Orthopedics - FT](https://nursingjobs.now/jobs/sanford-health/rn-navigator-orthopedics-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $34-$51/hr |  | Dec 29 |
 | **up to $30,000** | [RN Navigator - General Surgery - FT](https://nursingjobs.now/jobs/sanford-health/rn-navigator-general-surgery-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $34-$51/hr |  | Dec 28 |
 | **$30,000** | [RN - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-full-time?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Canton, SD and 1 more | $34-$48/hr |  | Dec 4 |
 | **up to $20,000** | [RN - Registered Nurse - Pre/Post PACU](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pre-post-pacu?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $41.15-$63.85/hr |  | Dec 21 |
+| **up to $20,000** | [RN - Family Medicine - FT](https://nursingjobs.now/jobs/sanford-health/rn-family-medicine-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $32.60-$48.65/hr |  | Dec 9 |
 | **up to $20,000** | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $38.73-$63.85/hr |  | Dec 7 |
 | **up to $20,000** | [RN - Urology - FT](https://nursingjobs.now/jobs/sanford-health/rn-urology-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $32.60-$48.65/hr |  | Nov 24 |
 | **$15,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-long-term-care?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Creighton, NE and 5 more | $25-$52.50/hr |  | Dec 24 |
@@ -124,7 +124,9 @@ The 40 largest of 42.
 | **up to $15,000** | [LPN or CMA - OB/GYN - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-cma-ob-gyn-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $21.05-$32.86/hr |  | Nov 30 |
 | **up to $15,000** | [CMA or LPN - Dermatology - FT](https://nursingjobs.now/jobs/sanford-health/cma-or-lpn-dermatology-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $21.05-$32.86/hr |  | Nov 19 |
 | **up to $15,000** | [LPN or CMA - Radiation Oncology - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-cma-radiation-oncology-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $21.05-$32.86/hr |  | Nov 16 |
-| **up to $10,000** | [Registered Nurse - 7W Med](https://nursingjobs.now/jobs/aspirus/registered-nurse-7w-med?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $45.02-$68.87/hr |  | Dec 23 |
+| **up to $10,000** | [Registered Nurse - 7W Med](https://nursingjobs.now/jobs/aspirus/registered-nurse-7w-med?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $45.02-$68.87/hr |  | Dec 29 |
+| **$10,000** | [LPN - Internal Medicine Moorhead Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-internal-medicine-moorhead-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Moorhead, MN | $21.00-$29.50/hr |  | Dec 29 |
+| **$10,000** | [LPN - Moorhead Pediatric Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-moorhead-pediatric-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Moorhead, MN | $21.00-$29.50/hr |  | Dec 29 |
 | **$10,000** | [LPN - Grand Forks Family Medicine Clinic (PRN)](https://nursingjobs.now/jobs/sanford-health/lpn-grand-forks-family-medicine-clinic-prn?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Grand Forks, ND and 1 more | $21.00-$29.50/hr |  | Dec 23 |
 | **up to $10,000** | [Registered Nurse - Cardiac Unit](https://nursingjobs.now/jobs/aspirus/registered-nurse-cardiac-unit?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $45.02-$68.87/hr |  | Dec 17 |
 | **$10,000** | [RN - Bemidji Dialysis](https://nursingjobs.now/jobs/sanford-health/rn-bemidji-dialysis?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bemidji, MN | $36.00-$48.00/hr |  | Dec 17 |
@@ -156,6 +158,8 @@ The 40 largest of 42.
 | **up to $10,000** | [Registered Nurse (RN) - Med Surg - Sandstone, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-sandstone-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Sandstone, MN |  |  | Nov 17 |
 | **up to $10,000** | [LPN or MA - Hospice - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-ma-hospice-ft?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Worthington, MN and 1 more | $22.75-$36/hr |  | Nov 17 |
 | **up to $8,000** | [Registered Nurse / Birth Center](https://nursingjobs.now/jobs/centracare/registered-nurse-birth-center?utm_source=github&utm_medium=bonus-list) | [CentraCare](../employers/centracare.md) | St. Cloud, MN | $44.57-$74.37/hr |  | Dec 21 |
+| **$7,500** | [RN - Interventional Pain - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-interventional-pain-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Dec 30 |
+| **$7,500** | [LPN, Dialysis - Red Lake](https://nursingjobs.now/jobs/sanford-health/lpn-dialysis-red-lake?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Red Lake, MN | $21.00-$31.50/hr |  | Dec 29 |
 | **up to $7,500** | [Registered Nurse (RN) - Med - Surg - Full Time - Detroit Lakes, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-full-time-detroit-lakes-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Detroit Lakes, MN |  |  | Dec 24 |
 | **$7,500** | [RN - General Medical - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-general-medical-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Dec 23 |
 | **$7,500** | [RN - Operating Room - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-operating-room-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Dec 23 |
@@ -186,10 +190,10 @@ The 40 largest of 42.
 | **$7,000** | [RN - Registered Nurse - PT - Evening Shift - EOW](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-evening-shift-eow?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Albert Lea, MN | $37.25-$48.00/hr |  | Dec 16 |
 | **$7,000** | [RN - Registered Nurse - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-evenings?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Albert Lea, MN and 1 more | $32-$48/hr |  | Dec 16 |
 | **$7,000** | [RN - Registered Nurse - PT - Night Shift](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-night-shift?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Albert Lea, MN | $37.25-$48.00/hr |  | Dec 16 |
+| **$5,000** | [Registered Nurse - $5,000 Bonus!](https://nursingjobs.now/jobs/storypoint/registered-nurse-5-000-bonus?utm_source=github&utm_medium=bonus-list) | [StoryPoint](../employers/storypoint.md) | St. Paul, MN | $85,000/yr |  | Dec 30 |
 | **$5,000** | [Healthcare Coordinator, RN ($5k Sign On)](https://nursingjobs.now/jobs/jaybird-senior-living/healthcare-coordinator-rn-5k-sign-on?utm_source=github&utm_medium=bonus-list) | [Jaybird Senior Living](https://nursingjobs.now/employers/jaybird-senior-living?utm_source=github&utm_medium=bonus-list) | Mankato, MN |  |  | Dec 28 |
 | **$5,000** | [Registered Nurse - Short-Term Rehabilitation Center, Charter House Senior Living - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-short-term-rehabilitation-center-charter-house-senior-living-rn?utm_source=github&utm_medium=bonus-list) | [Mayo Clinic](../employers/mayo-clinic.md) | Rochester, MN | $34.60-$50.67/hr |  | Dec 24 |
 | **$5,000** | [Registered Nurse - Short-Term Rehabilitation, Charter House Senior Living - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-short-term-rehabilitation-charter-house-senior-living-rn?utm_source=github&utm_medium=bonus-list) | [Mayo Clinic](../employers/mayo-clinic.md) | Rochester, MN | $34.60-$50.67/hr |  | Dec 24 |
-| **$5,000** | [Registered Nurse - $5,000 Bonus!](https://nursingjobs.now/jobs/storypoint/registered-nurse-5-000-bonus?utm_source=github&utm_medium=bonus-list) | [StoryPoint](https://nursingjobs.now/employers/storypoint?utm_source=github&utm_medium=bonus-list) | St. Paul, MN | $85,000/yr |  | Dec 17 |
 | **up to $5,000** | [Registered Nurse / Intensive Care Unit](https://nursingjobs.now/jobs/centracare/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | [CentraCare](../employers/centracare.md) | St. Cloud, MN and 1 more | $43.24-$74.37/hr |  | Dec 17 |
 | **$5,000** | [\*Seeking Day & Overnight Pediatric Float RNs Only / Sign-On Bonus](https://nursingjobs.now/jobs/pediatric-home-service/seeking-day-overnight-pediatric-float-rns-only-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Pediatric Home Service](../employers/pediatric-home-service.md) | Circle Pines, MN and 3 more |  |  | Dec 17 |
 | **$5,000** | [Staff Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/hennepin-healthcare/staff-nurse-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [Hennepin Healthcare](https://nursingjobs.now/employers/hennepin-healthcare?utm_source=github&utm_medium=bonus-list) | Minneapolis, MN | $36.70-$69.38/hr |  | Dec 17 |
@@ -202,7 +206,6 @@ The 40 largest of 42.
 | **$5,000** | [Registered Nurse](https://nursingjobs.now/jobs/nexus-family-healing/registered-nurse?utm_source=github&utm_medium=bonus-list) | [Nexus Family Healing](https://nursingjobs.now/employers/nexus-family-healing?utm_source=github&utm_medium=bonus-list) | Minneapolis, MN and 1 more | $33-$42/hr |  | Dec 9 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Part-Time Evenings - Bethany](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-part-time-evenings-bethany?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Brainerd, MN | $29.00-$36.00/hr |  | Dec 7 |
 | **$5,000** | [RN - Registered Nurse - Part-Time Nights - Bethany](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-part-time-nights-bethany?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Brainerd, MN | $39.00-$48.00/hr |  | Dec 7 |
-| **$5,000** | [Registered Nurse (RN) Operating Room Circulator](https://nursingjobs.now/jobs/riverwood-healthcare/registered-nurse-rn-operating-room-circulator?utm_source=github&utm_medium=bonus-list) | [Riverwood Healthcare](https://nursingjobs.now/employers/riverwood-healthcare?utm_source=github&utm_medium=bonus-list) | Aitkin, MN | $41.52-$61.66/hr |  | Nov 26 |
 | **$5,000** | [Registered Nurse PACU II - St. Cloud Surgical Center](https://nursingjobs.now/jobs/sca-health/registered-nurse-pacu-ii-st-cloud-surgical-center?utm_source=github&utm_medium=bonus-list) | [SCA Health](https://nursingjobs.now/employers/sca-health?utm_source=github&utm_medium=bonus-list) | St. Cloud, MN | $41.50/hr |  | Nov 24 |
 | **$5,000** | [Registered Nurse Operating Room II - St. Cloud Surgical Center](https://nursingjobs.now/jobs/sca-health/registered-nurse-operating-room-ii-st-cloud-surgical-center?utm_source=github&utm_medium=bonus-list) | [SCA Health](https://nursingjobs.now/employers/sca-health?utm_source=github&utm_medium=bonus-list) | St. Cloud, MN | $41.50/hr |  | Nov 24 |
 | **$5,000** | [Registered Nurse (RN)- Long Term Care Overnights](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care-overnights?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Hendricks, MN | $36.00/hr |  | Nov 23 |
@@ -253,6 +256,7 @@ The 40 largest of 42.
 | **$1,000** | [Assistant Director of Nursing (ADON) - Cura of Long Prairie](https://nursingjobs.now/jobs/cura-health/assistant-director-of-nursing-adon-cura-of-long-prairie?utm_source=github&utm_medium=bonus-list) | [Cura Health](../employers/cura-health.md) | Long Prairie, Minnesota |  |  | Dec 17 |
 | **$1,000** | [RN Infection Preventionist and Education Specialist - Cura of Long Praire](https://nursingjobs.now/jobs/cura-health/rn-infection-preventionist-and-education-specialist-cura-of-long-praire?utm_source=github&utm_medium=bonus-list) | [Cura Health](../employers/cura-health.md) | Long Prairie, Minnesota |  |  | Dec 17 |
 | **$1,000** | [Nurse - NOC shift - 12-hour shifts - RN or LPN](https://nursingjobs.now/jobs/cura-health/nurse-noc-shift-12-hour-shifts-rn-or-lpn?utm_source=github&utm_medium=bonus-list) | [Cura Health](../employers/cura-health.md) | Long Prairie, Minnesota | $37.00-$42.00/hr |  | Dec 10 |
+| **$750** | [Medical Assistant OR LPN $750.00 Sign on Bonus (Part Time 20 hours) Albert Lea, MN](https://nursingjobs.now/jobs/marathon-health/medical-assistant-or-lpn-750-00-sign-on-bonus-part-time-20-hours-albert-lea-mn?utm_source=github&utm_medium=bonus-list) | [Marathon Health](../employers/marathon-health.md) | Albert Lea, MN | $22.00-$28.00/hr |  | Dec 29 |
 | **$507** | [Travel Registered Nurse - Radiology - Cardiac Cath Lab - Coon Rapids, MN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-cardiac-cath-lab-coon-rapids-mn?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Coon Rapids, MN | $2,987/wk |  | Dec 28 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

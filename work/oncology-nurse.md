@@ -1,17 +1,17 @@
 ---
 title: "Oncology nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
+description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Oncology nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**81 open jobs state a sign-on bonus, at 43 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 29, 2026.**
+**83 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
 
 [Oncology nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/oncology-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -25,7 +25,6 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 3 | $25,000 | up to $25,000 |
 | [MemorialCare](../employers/memorialcare.md) | 3 | $10,000 | $20,000 |
 | [Mercy](../employers/mercy.md) | 3 | $20,000 | $20,000 |
-| [Tucson Medical Center](../employers/tucson-medical-center.md) | 3 | $20,000 | $20,000 |
 | [United Health Services (New York)](../employers/united-health-services-new-york.md) | 3 | $25,000 | up to $25,000 |
 | [AdventHealth](../employers/adventhealth.md) | 2 | $15,000 | $20,000 |
 | [Aspirus Health](../employers/aspirus.md) | 2 | $10,000 | up to $10,000 |
@@ -34,8 +33,11 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | [Cedars-Sinai](../employers/cedars-sinai.md) | 2 | $10,000 | $10,000 |
 | [Corewell Health](../employers/corewell-health.md) | 2 | $10,000 | up to $10,000 |
 | [MUSC Health](../employers/musc-health.md) | 2 | $2,000 | $2,000 |
+| [MultiCare Health System](../employers/multicare-health-system.md) | 2 | $15,000 | $20,000 |
+| [Phelps Health](../employers/phelps-health.md) | 2 | $30,000 | up to $30,000 |
 | [Scripps Health](../employers/scripps-health.md) | 2 | $7,000 | up to $7,000 |
 | [Sentara Health](../employers/sentara-health.md) | 2 | $22,500 | up to $25,000 |
+| [Tucson Medical Center](../employers/tucson-medical-center.md) | 2 | $15,000 | $20,000 |
 | [University Hospitals](../employers/university-hospitals.md) | 2 | $5,500 | $8,000 |
 | [AtlantiCare](https://nursingjobs.now/employers/atlanticare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 1 | $15,000 | $15,000 |
@@ -52,11 +54,9 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | [LMH Health](https://nursingjobs.now/employers/lmh-health?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | 1 | $35,000 | up to $35,000 |
 | [Mount Sinai Medical Center (Miami Beach)](https://nursingjobs.now/employers/mount-sinai-medical-center-miami?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | up to $20,000 |
-| [MultiCare Health System](../employers/multicare-health-system.md) | 1 | $10,000 | $10,000 |
 | [Munson Healthcare](../employers/munson-healthcare.md) | 1 | $36,000 | up to $36,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 1 | $10,000 | $10,000 |
 | [Tanner Health](../employers/tanner-health.md) | 1 | $20,000 | $20,000 |
-| [The MetroHealth System](../employers/the-metrohealth-system.md) | 1 | $10,000 | up to $10,000 |
 
 ## The jobs, the largest bonus first
 
@@ -66,6 +66,8 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$40,000** | [RN Inpatient (Straight Nights) - Oncology](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-straight-nights-oncology?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 11 |
 | **up to $36,000** | [Up To $36,000 Sign On - Oncology Registered Nurse/Grad Nurse - Full Time Nights - Traverse City, MI](https://nursingjobs.now/jobs/munson-healthcare/up-to-36-000-sign-on-oncology-registered-nurse-grad-nurse-full-time-nights-traverse-city?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Traverse City, Michigan |  |  | Dec 18 |
 | **up to $35,000** | [RN- Cardiac & Oncology, Full-time, Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/rn-cardiac-oncology-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | United States | $36.00/hr |  | Dec 28 |
+| **up to $30,000** | [RN - Medical Oncology / Full-Time, P-Shift / Sign on bonus up to $30k](https://nursingjobs.now/jobs/phelps-health/rn-medical-oncology-full-time-p-shift-sign-on-bonus-up-to-30k?utm_source=github&utm_medium=bonus-list) | [Phelps Health](../employers/phelps-health.md) | MO |  |  | Dec 29 |
+| **up to $30,000** | [RN - Medical Oncology Weekend Option / Full-Time, P-Shift / Sign on bonus up to $30k!](https://nursingjobs.now/jobs/phelps-health/rn-medical-oncology-weekend-option-full-time-p-shift-sign-on-bonus-up-to-30k?utm_source=github&utm_medium=bonus-list) | [Phelps Health](../employers/phelps-health.md) | MO |  |  | Dec 29 |
 | **up to $25,000** | [Registered Nurse (RN)- Inpatient Oncology](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $25,000** | [Oncology Nurse](https://nursingjobs.now/jobs/commonspirit-health/oncology-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Little Rock, AR | $33.25-$44.89/hr |  | Dec 11 |
 | **$25,000** | [RN Medical Oncology](https://nursingjobs.now/jobs/commonspirit-health/rn-medical-oncology?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND | $35.38-$50.69/hr |  | Dec 9 |
@@ -78,10 +80,10 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$20,000** | [Registered Nurse RN Oncology Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-oncology-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 16 |
 | **$20,000** | [RN, Adult Oncology - FT/Nights (12hrs)](https://nursingjobs.now/jobs/memorialcare/rn-adult-oncology-ft-nights-12hrs?utm_source=github&utm_medium=bonus-list) | [MemorialCare](../employers/memorialcare.md) | Fountain Valley, CA | $54.06-$84.76/hr |  | Dec 16 |
 | **$20,000** | [Registered Nurse (RN) - Neuro Oncology Stroke](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-neuro-oncology-stroke?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Largo, MD | $43.30-$54.90/hr |  | Dec 16 |
+| **$20,000** | [RN - Medical Oncology (Days/0.9fte)](https://nursingjobs.now/jobs/multicare-health-system/rn-medical-oncology-days-0-9fte?utm_source=github&utm_medium=bonus-list) | [MultiCare Health System](../employers/multicare-health-system.md) | Spokane, Washington | $43.85-$80.58/hr |  | Dec 15 |
 | **up to $20,000** | [Registered Nurse Oncology Clinic](https://nursingjobs.now/jobs/mount-sinai-medical-center-miami/registered-nurse-oncology-clinic?utm_source=github&utm_medium=bonus-list) | [Mount Sinai Medical Center (Miami Beach)](https://nursingjobs.now/employers/mount-sinai-medical-center-miami?utm_source=github&utm_medium=bonus-list) | Aventura, FL |  |  | Dec 14 |
 | **$20,000** | [Registered Nurse (RN) - Oncology Acute Care (Days)](https://nursingjobs.now/jobs/tanner-health/registered-nurse-rn-oncology-acute-care-days?utm_source=github&utm_medium=bonus-list) | [Tanner Health](../employers/tanner-health.md) | Carrollton, GA |  |  | Dec 11 |
 | **$20,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Hematology & Bone Marrow Transplant Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-hematology-bone-marrow-transplant?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $22.50-$44.25/hr |  | Dec 10 |
-| **$20,000** | [Registered Nurse - Oncology Unit Nights - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-oncology-unit-nights-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 8 |
 | **$20,000** | [RN Acute Care Trauma Oncology](https://nursingjobs.now/jobs/commonspirit-health/rn-acute-care-trauma-oncology?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Dec 2 |
 | **$20,000** | [RN Inpatient - Oncology - Nights](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $34.00-$48.00/hr |  | Dec 2 |
 | **$20,000** | [Registered Nurse - Surgical Oncology (4 Main)](https://nursingjobs.now/jobs/upmc/registered-nurse-surgical-oncology-4-main?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 27 |
@@ -131,7 +133,7 @@ description: "81 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$7,500** | [Registered Nurse - Oncology](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-oncology?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Detroit, MI |  |  | Dec 8 |
 | **up to $7,000** | [RN - Medical Oncology - La Jolla - Full Time - Nights](https://nursingjobs.now/jobs/scripps-health/rn-medical-oncology-la-jolla-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Scripps Health](../employers/scripps-health.md) | San Diego, CA | $65-$92/hr |  | Dec 24 |
 | **up to $7,000** | [RN - Surgical Oncology Acute 2 West - Encinitas - Nights](https://nursingjobs.now/jobs/scripps-health/rn-surgical-oncology-acute-2-west-encinitas-nights?utm_source=github&utm_medium=bonus-list) | [Scripps Health](../employers/scripps-health.md) | Encinitas, CA | $65-$92/hr |  | Dec 7 |
-| **$6,000** | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR | $57.90-$84.50/hr |  | Dec 23 |
+| **$6,000** | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR | $57.90-$84.50/hr |  | Dec 30 |
 | **$6,000** | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR and 2 more | $42.72-$93.51/hr |  | Dec 9 |
 | **$5,000** | [Registered Nurse - Full Time - Medical Oncology Clinic - Egg Harbor Twp / Cape May Court House - $5,000 Sign On Bonus](https://nursingjobs.now/jobs/atlanticare/registered-nurse-full-time-medical-oncology-clinic-egg-harbor-twp-cape-may-court-house-5?utm_source=github&utm_medium=bonus-list) | [AtlantiCare](https://nursingjobs.now/employers/atlanticare?utm_source=github&utm_medium=bonus-list) | Egg Harbor Township, NJ and 1 more | $41.50-$61/hr |  | Dec 17 |
 | **$5,000** | [RN - Cancer Center](https://nursingjobs.now/jobs/lmh-health/rn-cancer-center?utm_source=github&utm_medium=bonus-list) | [LMH Health](https://nursingjobs.now/employers/lmh-health?utm_source=github&utm_medium=bonus-list) | Lawrence, KS |  |  | Dec 9 |

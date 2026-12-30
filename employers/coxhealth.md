@@ -1,17 +1,17 @@
 ---
 title: "CoxHealth: Nurse Sign-On Bonuses (2027)"
-description: "50 open nursing jobs at CoxHealth with a sign-on bonus, up to $15,000. Updated every day."
+description: "48 open nursing jobs at CoxHealth with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # CoxHealth: Nurse Sign-On Bonuses (2027)
 
-**50 open nursing jobs at CoxHealth state a sign-on bonus: $5,500 in the middle, up to $15,000 at most. Updated Dec 29, 2026.**
+**48 open nursing jobs at CoxHealth state a sign-on bonus: $5,500 in the middle, up to $15,000 at most. Updated Dec 30, 2026.**
 
 In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/coxhealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@ In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/co
 | **up to $10,000** | [Flex Registered Nurse - CARE Team Branson - Full Time Night Shift](https://nursingjobs.now/jobs/coxhealth/flex-registered-nurse-care-team-branson-full-time-night-shift?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
 | **$10,000** | [Registered Nurse Branson ICU - Full Time Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-branson-icu-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
 | **$10,000** | [Registered Nurse CARE - Flex Float Full Time Days](https://nursingjobs.now/jobs/coxhealth/registered-nurse-care-flex-float-full-time-days?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
-| **$10,000** | [Registered Nurse Step Down Unit - Full Time Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-step-down-unit-full-time-night-shift?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
 | **$10,000** | [Registered Nurse - PACU - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-pacu-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Nov 17 |
 | **up to $7,500** | [Registered Nurse - 7E Medical-Surgical - Weekend Option - "Part Time Hours" - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-7e-medical-surgical-weekend-option-part-time-hours-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **up to $7,500** | [Registered Nurse - Neuro 800 West Tower South - Weekend Option - "Part Time Hours" - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-neuro-800-west-tower-south-weekend-option-part-time-hours-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
@@ -59,7 +58,6 @@ In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/co
 | **up to $1,800** | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Pulmonary 300 E South - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-pulmonary-300-e-south-night-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 21 |
 | **up to $1,800** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - 200 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-200-w?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 21 |
 | **up to $1,800** | [Certified Nurse Assistant](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 17 |
-| **up to $1,800** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Pulmonary 300 W South - Day Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-pulmonary-300-w-south-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 17 |
 | **up to $1,800** | [Certified Nurse Assistant, Nurse Assistant, or NA Trainee - Surgical Unit - Night Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-na-trainee-surgical-unit-night-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 11 |
 | **up to $900** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 300 West Tower South - Day Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-300-west-tower-south-day?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 16 |
 | **up to $900** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Cardiac 500 W South - Day Shift](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-cardiac-500-w-south-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 11 |

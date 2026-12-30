@@ -1,17 +1,17 @@
 ---
 title: "Bon Secours: Nurse Sign-On Bonuses (2027)"
-description: "30 open nursing jobs at Bon Secours with a sign-on bonus, up to $50,000. Updated every day."
+description: "31 open nursing jobs at Bon Secours with a sign-on bonus, up to $50,000. Updated every day."
 ---
 
 # Bon Secours: Nurse Sign-On Bonuses (2027)
 
-**30 open nursing jobs at Bon Secours state a sign-on bonus: $10,000 in the middle, up to $50,000 at most. Updated Dec 29, 2026.**
+**31 open nursing jobs at Bon Secours state a sign-on bonus: $10,000 in the middle, up to $50,000 at most. Updated Dec 30, 2026.**
 
 In South Carolina, Virginia. [Bon Secours on NursingJobs.Now](https://nursingjobs.now/employers/bon-secours?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,8 +26,9 @@ In South Carolina, Virginia. [Bon Secours on NursingJobs.Now](https://nursingjob
 | **$15,000** | [Registered Nurse (RN) - Cardiovascular Surgery Step Down Unit (CVSU) - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-cardiovascular-surgery-step-down-unit-cvsu-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA |  |  | Dec 21 |
 | **$15,000** | [Registered Nurse (RN) - Intermediate Medical Care Unit (IMCU) - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-intermediate-medical-care-unit-imcu-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 18 |
 | **up to $15,000** | [Registered Nurse (RN) - 6E Oncology Unit - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-6e-oncology-unit-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Nov 16 |
+| **up to $10,000** | [​Registered Nurse (RN) - Adult Emergency Department (ED) - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-adult-emergency-department-ed-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 29 |
+| **up to $10,000** | [Registered Nurse (RN) - Adult Emergency Department - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-adult-emergency-department-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 29 |
 | **$10,000** | [Registered Nurse (RN) - 4W Intermediate Surgical Step Down Unit - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-4w-intermediate-surgical-step-down-unit-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 23 |
-| **up to $10,000** | [​Registered Nurse (RN) - Adult Emergency Department (ED) - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-adult-emergency-department-ed-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 23 |
 | **$10,000** | [Registered Nurse (RN) - 2N Telemetry Unit - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-2n-telemetry-unit-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $34.33-$54.93/hr |  | Dec 16 |
 | **up to $10,000** | [Registered Nurse (RN) - Chester Emergency Department](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-chester-emergency-department?utm_source=github&utm_medium=bonus-list) | Chester, VA | $34.33-$54.93/hr |  | Dec 14 |
 | **$10,000** | [Registered Nurse (RN) - Electrophysiology (EP) Lab - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-electrophysiology-ep-lab-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $38.63-$61.82/hr |  | Dec 14 |

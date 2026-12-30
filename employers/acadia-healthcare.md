@@ -5,13 +5,13 @@ description: "69 open nursing jobs at Acadia Healthcare with a sign-on bonus, up
 
 # Acadia Healthcare: Nurse Sign-On Bonuses (2027)
 
-**69 open nursing jobs at Acadia Healthcare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**69 open nursing jobs at Acadia Healthcare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Arizona, Arkansas, Colorado, Delaware, Florida, Georgia, Illinois, Indiana, Iowa, Louisiana, Maine, Massachusetts, Michigan, Minnesota, Missouri, New Hampshire, North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Texas, Vermont, Virginia, Wisconsin. [Acadia Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/acadia-healthcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|

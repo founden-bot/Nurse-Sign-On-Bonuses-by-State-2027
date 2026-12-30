@@ -1,34 +1,32 @@
 ---
 title: "Mercy: Nurse Sign-On Bonuses (2027)"
-description: "161 open nursing jobs at Mercy with a sign-on bonus, up to $50,000. Updated every day."
+description: "161 open nursing jobs at Mercy with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Mercy: Nurse Sign-On Bonuses (2027)
 
-**161 open nursing jobs at Mercy state a sign-on bonus: $10,000 in the middle, $50,000 at most. Updated Dec 29, 2026.**
+**161 open nursing jobs at Mercy state a sign-on bonus: $10,000 in the middle, up to $25,000 at most. Updated Dec 30, 2026.**
 
 In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
-| **$50,000** | [Rural Emergency Medicine with Mercy in Aurora and Cassville Missouri - FM Trained Welcome, APP Support](https://nursingjobs.now/jobs/mercy/rural-emergency-medicine-with-mercy-in-aurora-and-cassville-missouri-fm-trained-welcome?utm_source=github&utm_medium=bonus-list) | Aurora, MO |  |  | Nov 15 |
 | **up to $25,000** | [RN-Weekend Option - MIDS ONLY - Trauma Level 1 ED - FT](https://nursingjobs.now/jobs/mercy/rn-weekend-option-mids-only-trauma-level-1-ed-ft?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 10 |
+| **up to $20,000** | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 29 |
 | **up to $20,000** | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 28 |
 | **up to $20,000** | [Registered Nurse - ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-step-down-nights?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 23 |
+| **$20,000** | [RN - Cardiopulmonary/Renal, Full-Time - Nights- $20,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cardiopulmonary-renal-full-time-nights-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 23 |
 | **up to $20,000** | [Registered Nurse, RN, Ortho, FT, Nights, Weekend](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-ortho-ft-nights-weekend?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 22 |
 | **$20,000** | [RN - Cardiac Telemetry - Full Time - Nights](https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 22 |
-| **up to $20,000** | [RN - ED - Full Time (11am-11pm)](https://nursingjobs.now/jobs/mercy/rn-ed-full-time-11am-11pm?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 22 |
 | **up to $20,000** | [RN - ED - Part Time- Mids (1pm-1:30am)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 22 |
 | **$20,000** | [Experienced Operating Room RN - Main OR, Sign On Bonus!](https://nursingjobs.now/jobs/mercy/experienced-operating-room-rn-main-or-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 17 |
 | **$20,000** | [RN First Assistant - Main Operating Room, Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-first-assistant-main-operating-room-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse - South ED(Ozark, MO) - Nights - FT](https://nursingjobs.now/jobs/mercy/registered-nurse-south-ed-ozark-mo-nights-ft?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 16 |
 | **up to $20,000** | [RN - Cardiovascular ICU 3E](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-icu-3e?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 15 |
-| **up to $20,000** | [RN - ICU - Full Time - Days](https://nursingjobs.now/jobs/mercy/rn-icu-full-time-days?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 14 |
-| **up to $20,000** | [RN - ICU / Nights](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK and 1 more |  |  | Dec 11 |
 | **$20,000** | [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 9 |
 | **$20,000** | [Registered Nurse, RN, General Surgery, FT, 36/hr. Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-general-surgery-ft-36-hr-days?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 9 |
 | **$20,000** | [Registered Nurse, RN, Med Surg, General Surgery, FT, Day](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-med-surg-general-surgery-ft-day?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 9 |
@@ -66,6 +64,9 @@ In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.
 | **$15,000** | [RN - EP Lab, Sign On Bonus Available](https://nursingjobs.now/jobs/mercy/rn-ep-lab-sign-on-bonus-available?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 14 |
 | **up to $15,000** | [Ada Behavioral Health - Registered Nurse - Full Time/Days - UP TO $15,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/mercy/ada-behavioral-health-registered-nurse-full-time-days-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Ada, OK |  |  | Dec 4 |
 | **$15,000** | [Surgical Decision Unit Registered Nurse Days- $15,000 Sign On Bonus- Full Time](https://nursingjobs.now/jobs/mercy/surgical-decision-unit-registered-nurse-days-15-000-sign-on-bonus-full-time?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Nov 20 |
+| **up to $10,000** | [Registered Nurse - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/registered-nurse-emergency-dept-ft?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Dec 29 |
+| **$10,000** | [RN - Cardiovascular OR Full Time Days $10,000 SOB](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-full-time-days-10-000-sob?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 29 |
+| **up to $10,000** | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Dec 29 |
 | **$10,000** | [RN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/rn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 28 |
 | **$10,000** | [Nurse (Neuro) - Full time/Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/nurse-neuro-full-time-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=bonus-list) | Festus, MO |  |  | Dec 23 |
 | **$10,000** | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=bonus-list) | Kingfisher, OK |  |  | Dec 23 |
@@ -75,7 +76,6 @@ In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.
 | **$10,000** | [RN (ER) - Full Time - Mercy Hospital Watonga](https://nursingjobs.now/jobs/mercy/rn-er-full-time-mercy-hospital-watonga?utm_source=github&utm_medium=bonus-list) | Watonga, OK |  |  | Dec 21 |
 | **up to $10,000** | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Dec 21 |
 | **up to $10,000** | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Dec 21 |
-| **$10,000** | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=bonus-list) | Fort Smith, AR |  |  | Dec 18 |
 | **$10,000** | [Registered Nurse - Medical 4 (4200/4300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-days?utm_source=github&utm_medium=bonus-list) | Fort Smith, AR |  |  | Dec 18 |
 | **$10,000** | [RN-First Assistant - OR - Full Time - Days with call](https://nursingjobs.now/jobs/mercy/rn-first-assistant-or-full-time-days-with-call?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 18 |
 | **$10,000** | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=bonus-list) | Fort Smith, AR |  |  | Dec 17 |
@@ -129,7 +129,6 @@ In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.
 | **up to $10,000** | [RN or Graduate Nurse Resident - Neuro (FT, Days)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-ft-days?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Nov 23 |
 | **up to $10,000** | [RN or Graduate Nurse Resident - Neuro (PT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-neuro-pt-nights?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Nov 23 |
 | **up to $10,000** | [RN or Graduate Nurse Resident (RN/GN) - Medical Telemetry (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-rn-gn-medical-telemetry-ft-nights?utm_source=github&utm_medium=bonus-list) | Cape Girardeau, MO |  |  | Nov 23 |
-| **$10,000** | [CVOR - On Call RN $10,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/cvor-on-call-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 20 |
 | **$10,000** | [RN - Cardiovascular OR, Part-time $10,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-part-time-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 20 |
 | **$10,000** | [RN - CVOR, Day Shift $10,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cvor-day-shift-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 20 |
 | **$10,000** | [RN - CVOR, Evening Shift $10,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cvor-evening-shift-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 20 |
@@ -146,7 +145,6 @@ In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.
 | **$5,000** | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 11 |
 | **up to $5,000** | [RN-Career Path (Stepdown to ICU) Mercy South](https://nursingjobs.now/jobs/mercy/rn-career-path-stepdown-to-icu-mercy-south?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 10 |
 | **up to $5,000** | [RN - Graduate Nurse Residency, Mercy Hospital South](https://nursingjobs.now/jobs/mercy/rn-graduate-nurse-residency-mercy-hospital-south?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 10 |
-| **up to $5,000** | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 2 |
 | **$5,000** | [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=bonus-list) | Oklahoma City, OK |  |  | Dec 2 |
 | **$3,000** | [LPN/G-LPN (PCU) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/lpn-g-lpn-pcu-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=bonus-list) | Festus, MO |  |  | Dec 22 |
 | **$3,000** | [Patient Care Associate-PCA-Med/Surg-Full Time-Days (36 hrs/wk)](https://nursingjobs.now/jobs/mercy/patient-care-associate-pca-med-surg-full-time-days-36-hrs-wk?utm_source=github&utm_medium=bonus-list) | Washington, MO |  |  | Dec 15 |
@@ -175,6 +173,8 @@ In Arkansas, Missouri, Oklahoma. [Mercy on NursingJobs.Now](https://nursingjobs.
 | **$1,500** | [Patient Care Associate/Technician 4A Cardiac Med Surg Intermediate](https://nursingjobs.now/jobs/mercy/patient-care-associate-technician-4a-cardiac-med-surg-intermediate?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 11 |
 | **up to $1,500** | [Patient Care Associate/Technician-PCA/PCT 6C Neurology](https://nursingjobs.now/jobs/mercy/patient-care-associate-technician-pca-pct-6c-neurology?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 9 |
 | **$1,500** | [Patient Care Associate/Technician- PCA/PCT 6B](https://nursingjobs.now/jobs/mercy/patient-care-associate-technician-pca-pct-6b?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 1 |
+| **$1,000** | [Patient Care Associate - Cardiac Medical ICU (CMICU)](https://nursingjobs.now/jobs/mercy/patient-care-associate-cardiac-medical-icu-cmicu?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 29 |
+| **$1,000** | [Patient Care Associate - Orthopedics](https://nursingjobs.now/jobs/mercy/patient-care-associate-orthopedics?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 29 |
 | **$1,000** | [Patient Care Associate - Cardiovascular Progressive Care (CVPCU)](https://nursingjobs.now/jobs/mercy/patient-care-associate-cardiovascular-progressive-care-cvpcu?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 17 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

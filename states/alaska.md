@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Alaska (2027)"
-description: "48 open nurse jobs in Alaska with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
+description: "47 open nurse jobs in Alaska with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Alaska (2027)
 
-**48 open RN and LPN jobs in Alaska state a sign-on bonus, at 5 employers. The middle bonus is $15,000, and the largest is $25,000 (SEARHC). Updated Dec 29, 2026.**
+**47 open RN and LPN jobs in Alaska state a sign-on bonus, at 5 employers. The middle bonus is $15,000, and the largest is $25,000 (SEARHC). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Alaska, with filters](https://nursingjobs.now/sign-on-bonus-jobs/alaska?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,7 +20,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [SEARHC](../employers/searhc.md) | 22 | $25,000 | $25,000 |
-| [Providence](../employers/providence.md) | 16 | $10,000 | $15,000 |
+| [Providence](../employers/providence.md) | 15 | $10,000 | $15,000 |
 | [Alaska Native Tribal Health Consortium](../employers/alaska-native-tribal-health-consortium.md) | 6 | $10,000 | $10,000 |
 | [Bristol Bay Area Health Corporation](https://nursingjobs.now/employers/bristol-bay-area-health-corporation?utm_source=github&utm_medium=bonus-list) | 3 | $25,000 | $25,000 |
 | [Alaska Behavioral Health](https://nursingjobs.now/employers/alaska-behavioral-health?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | up to $20,000 |
@@ -83,7 +83,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Advanced Specialty Staff RN - Forensic Nurse](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-forensic-nurse?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK | $45.94-$80.71/hr |  | Dec 17 |
 | **$10,000** | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK and 6 more | $38.09-$93.51/hr |  | Dec 17 |
 | **$10,000** | [RN - 3W Orthopedic](https://nursingjobs.now/jobs/providence/rn-3w-orthopedic?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK | $45.94-$80.71/hr |  | Dec 17 |
-| **$10,000** | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Issaquah, WA and 5 more | $45.04-$94.06/hr |  | Dec 17 |
 | **$10,000** | [School Registered Nurse - Mt. Edgecumbe High School - Sitka, AK](https://nursingjobs.now/jobs/searhc/school-registered-nurse-mt-edgecumbe-high-school-sitka-ak?utm_source=github&utm_medium=bonus-list) | [SEARHC](../employers/searhc.md) | Sitka, AK | $41.66-$58.69/hr |  | Dec 14 |
 | **$10,000** | [RN - Experienced Level III/IV NICU](https://nursingjobs.now/jobs/providence/rn-experienced-level-iii-iv-nicu?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK | $45.94-$80.71/hr |  | Dec 14 |
 | **up to $10,000** | [RN - 4N Medical Surgical](https://nursingjobs.now/jobs/providence/rn-4n-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK | $45.04-$79.13/hr |  | Dec 10 |

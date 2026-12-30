@@ -1,21 +1,22 @@
 ---
 title: "ScionHealth: Nurse Sign-On Bonuses (2027)"
-description: "21 open nursing jobs at ScionHealth with a sign-on bonus, up to $20,000. Updated every day."
+description: "22 open nursing jobs at ScionHealth with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # ScionHealth: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at ScionHealth state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**22 open nursing jobs at ScionHealth state a sign-on bonus: $17,500 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Alabama, California, Colorado, Florida, Idaho, Illinois, Indiana, Mississippi, Missouri, Texas, West Virginia. [ScionHealth on NursingJobs.Now](https://nursingjobs.now/employers/scionhealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$20,000** | [RN, Medical/Surgical, Full-Time, Nights-4th Floor](https://nursingjobs.now/jobs/scionhealth/rn-medical-surgical-full-time-nights-4th-floor?utm_source=github&utm_medium=bonus-list) | Logan, WV |  |  | Dec 28 |
+| **$20,000** | [Wound Care Nurse - Full-Time Days](https://nursingjobs.now/jobs/scionhealth/wound-care-nurse-full-time-days?utm_source=github&utm_medium=bonus-list) | Indianapolis, IN |  |  | Dec 21 |
 | **$20,000** | [RN, Medical/Surgical, Full-Time, Days](https://nursingjobs.now/jobs/scionhealth/rn-medical-surgical-full-time-days?utm_source=github&utm_medium=bonus-list) | Logan, WV and 1 more |  |  | Dec 11 |
 | **$20,000** | [Registered Nurse RN ICU Full Time Nights](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-icu-full-time-nights?utm_source=github&utm_medium=bonus-list) | Santa Ana, CA | $51.19-$63.65/hr |  | Dec 9 |
 | **$20,000** | [Registered Nurse, Full Time Day - $20k Sign On Bonus!](https://nursingjobs.now/jobs/scionhealth/registered-nurse-full-time-day-20k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Tampa, FL and 1 more |  |  | Dec 8 |

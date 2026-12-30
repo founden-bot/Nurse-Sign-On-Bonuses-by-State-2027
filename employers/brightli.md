@@ -1,21 +1,22 @@
 ---
 title: "Brightli: Nurse Sign-On Bonuses (2027)"
-description: "9 open nursing jobs at Brightli with a sign-on bonus, up to $15,000. Updated every day."
+description: "10 open nursing jobs at Brightli with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Brightli: Nurse Sign-On Bonuses (2027)
 
-**9 open nursing jobs at Brightli state a sign-on bonus: $2,500 in the middle, $15,000 at most. Updated Dec 29, 2026.**
+**10 open nursing jobs at Brightli state a sign-on bonus: $2,500 in the middle, $15,000 at most. Updated Dec 30, 2026.**
 
 In Florida, Illinois, Missouri. [Brightli on NursingJobs.Now](https://nursingjobs.now/employers/brightli?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$15,000** | [Family Nurse Practitioner](https://nursingjobs.now/jobs/brightli/family-nurse-practitioner?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Nov 16 |
+| **$5,000** | [Inpatient Registered Nurse - RN](https://nursingjobs.now/jobs/brightli/inpatient-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Bradenton, FL |  | 12 months | Dec 29 |
 | **$5,000** | [Inpatient Registered Nurse - RN - Night Shift](https://nursingjobs.now/jobs/brightli/inpatient-registered-nurse-rn-night-shift?utm_source=github&utm_medium=bonus-list) | Bradenton, FL |  | 12 months | Dec 28 |
 | **$2,500** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/brightli/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | Springfield, MO and 2 more |  |  | Dec 23 |
 | **$2,500** | [Medical Assistant / LPN](https://nursingjobs.now/jobs/brightli/medical-assistant-lpn?utm_source=github&utm_medium=bonus-list) | Columbia, MO and 1 more |  |  | Dec 23 |

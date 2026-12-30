@@ -1,17 +1,17 @@
 ---
 title: "RN case manager Sign-On Bonus Jobs by Hospital (2027)"
-description: "56 open RN case manager jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "55 open RN case manager jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # RN case manager Sign-On Bonus Jobs by Hospital (2027)
 
-**56 open jobs state a sign-on bonus, at 28 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 29, 2026.**
+**55 open jobs state a sign-on bonus, at 26 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 30, 2026.**
 
 [RN case manager jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/rn-case-manager?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -24,8 +24,8 @@ description: "56 open RN case manager jobs with a sign-on bonus, $10,000 in the 
 | [VCU Health](../employers/vcu-health.md) | 4 | $15,000 | $15,000 |
 | [Avera Health](../employers/avera-health.md) | 3 | $15,000 | up to $15,000 |
 | [Caring Hospice Services](../employers/caring-hospice-services.md) | 3 | $10,000 | $10,000 |
+| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 3 | $5,000 | $7,500 |
 | [Children's Hospital of Philadelphia](https://nursingjobs.now/employers/childrens-hospital-of-philadelphia?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $2,500 |
-| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 2 | $3,500 | $5,000 |
 | [AccentCare](https://nursingjobs.now/employers/accentcare?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Barber National Institute](https://nursingjobs.now/employers/barber-national-institute?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Bristol Bay Area Health Corporation](https://nursingjobs.now/employers/bristol-bay-area-health-corporation?utm_source=github&utm_medium=bonus-list) | 1 | $25,000 | $25,000 |
@@ -36,12 +36,10 @@ description: "56 open RN case manager jobs with a sign-on bonus, $10,000 in the 
 | [Elara Caring](../employers/elara-caring.md) | 1 | $5,000 | $5,000 |
 | [Guthrie](../employers/guthrie.md) | 1 | $25,000 | up to $25,000 |
 | [Homewatch Caregivers of St Cloud Minneapolis St Paul](https://nursingjobs.now/employers/homewatch-caregivers-of-st-cloud-minneapolis-st-paul?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
-| [Kaiser Permanente](../employers/kaiser-permanente.md) | 1 | $6,000 | $6,000 |
 | [Kaweah Health](https://nursingjobs.now/employers/kaweah-health?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 1 | $20,000 | $20,000 |
 | [Moffitt Cancer Center](https://nursingjobs.now/employers/moffitt-cancer-center?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Ocean Healthcare](../employers/ocean-healthcare.md) | 1 | $5,000 | $5,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $500 | $500 |
 | [Trinity Health](../employers/trinity-health.md) | 1 | $10,000 | $10,000 |
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 1 | $10,000 | $10,000 |
 | [UPMC](../employers/upmc.md) | 1 | $6,000 | $6,000 |
@@ -85,10 +83,11 @@ description: "56 open RN case manager jobs with a sign-on bonus, $10,000 in the 
 | **$10,000** | [RN Case Manager - FT - Days - $10K Sign on Bonus - MHP](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-case-manager-ft-days-10k-sign-on-bonus-mhp?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Pembroke Pines, FL |  |  | Nov 19 |
 | **$10,000** | [RN Case Manager - FT - Days - $10K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-case-manager-ft-days-10k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Hollywood, FL |  |  | Nov 19 |
 | **$8,000** | [Nurse Case Manager - $8,000 signing BONUS!](https://nursingjobs.now/jobs/caring-hospice-services/nurse-case-manager-8-000-signing-bonus?utm_source=github&utm_medium=bonus-list) | [Caring Hospice Services](../employers/caring-hospice-services.md) | Stamford, CT |  |  | Dec 4 |
+| **$7,500** | [Unit Care Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Federal Way, WA and 14 more |  |  | Dec 29 |
 | **$7,500** | [Registered Nurse (RN) Case Manager / Avera Health Plans Medical Management](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-case-manager-avera-health-plans-medical-management?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $31.50-$47.25/hr |  | Dec 28 |
 | **$7,500** | [Case Manager RN - Field (Passaic County, NJ)](https://nursingjobs.now/jobs/cvs-health/case-manager-rn-field-passaic-county-nj?utm_source=github&utm_medium=bonus-list) | [CVS Health](https://nursingjobs.now/employers/cvs-health?utm_source=github&utm_medium=bonus-list) | Passaic, NJ | $66,575-$142,576/yr |  | Dec 17 |
 | **$6,000** | [Discharge Planning Associate, (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/discharge-planning-associate-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $26.96-$45.17/hr | 24 months | Dec 20 |
-| **$6,000** | [Nurse Case Manager](https://nursingjobs.now/jobs/kaiser-permanente/nurse-case-manager?utm_source=github&utm_medium=bonus-list) | [Kaiser Permanente](../employers/kaiser-permanente.md) | Atlanta, GA | $47.40-$62.50/hr |  | Dec 18 |
+| **$5,000** | [Care Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/care-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Post Falls, ID and 8 more |  |  | Dec 29 |
 | **$5,000** | [Residential Nurse Case Manager - Pittsburgh](https://nursingjobs.now/jobs/barber-national-institute/residential-nurse-case-manager-pittsburgh?utm_source=github&utm_medium=bonus-list) | [Barber National Institute](https://nursingjobs.now/employers/barber-national-institute?utm_source=github&utm_medium=bonus-list) | Bridgeville, PA and 1 more |  |  | Dec 17 |
 | **$5,000** | [RN Field Clinical Care Coordinator - Boston, MA](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-clinical-care-coordinator-boston-ma?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Boston, MA | $29.00-$52.00/hr |  | Dec 15 |
 | **$5,000** | [Case Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/case-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Mesa, AZ | $37-$45/hr |  | Dec 11 |
@@ -103,9 +102,7 @@ description: "56 open RN case manager jobs with a sign-on bonus, $10,000 in the 
 | **$2,500** | [RN Field Case Manager - Care at Home](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-case-manager-care-at-home?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Manchester, CT | $60,200-$107,400/yr |  | Dec 9 |
 | **$2,500** | [RN Field Case Manager - Part-Time - Georgetown County SC](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-case-manager-part-time-georgetown-county-sc?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Georgetown, SC | $60,200-$107,400/yr |  | Dec 4 |
 | **$2,500** | [Registered Nurse Case Manager Inpatient Units](https://nursingjobs.now/jobs/childrens-hospital-of-philadelphia/registered-nurse-case-manager-inpatient-units?utm_source=github&utm_medium=bonus-list) | [Children's Hospital of Philadelphia](https://nursingjobs.now/employers/childrens-hospital-of-philadelphia?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA | $101,300-$129,100/yr |  | Nov 16 |
-| **$2,000** | [Care Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/care-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Longmont, CO and 8 more |  |  | Dec 24 |
 | **$1,500** | [RN Case Manager PT](https://nursingjobs.now/jobs/homewatch-caregivers-of-st-cloud-minneapolis-st-paul/rn-case-manager-pt?utm_source=github&utm_medium=bonus-list) | [Homewatch Caregivers of St Cloud Minneapolis St Paul](https://nursingjobs.now/employers/homewatch-caregivers-of-st-cloud-minneapolis-st-paul?utm_source=github&utm_medium=bonus-list) | Waite Park, MN | $90,000-$96,000/yr |  | Nov 16 |
-| **$500** | [Travel Registered Nurse - Case Management - Hyannis, MA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-case-management-hyannis-ma?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Barnstable, MA | $2,675-$2,947/wk |  | Dec 22 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

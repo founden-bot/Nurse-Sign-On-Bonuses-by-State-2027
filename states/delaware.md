@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Delaware (2027)"
-description: "34 open nurse jobs in Delaware with a sign-on bonus, $12,500 in the middle, by hospital and amount. Updated every day."
+description: "35 open nurse jobs in Delaware with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Delaware (2027)
 
-**34 open RN and LPN jobs in Delaware state a sign-on bonus, at 12 employers. The middle bonus is $12,500, and the largest is $20,000 (ChristianaCare). Updated Dec 29, 2026.**
+**35 open RN and LPN jobs in Delaware state a sign-on bonus, at 12 employers. The middle bonus is $15,000, and the largest is $20,000 (ChristianaCare). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Delaware, with filters](https://nursingjobs.now/sign-on-bonus-jobs/delaware?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [ChristianaCare](../employers/christianacare.md) | 14 | $20,000 | $20,000 |
+| [ChristianaCare](../employers/christianacare.md) | 15 | $20,000 | $20,000 |
 | [Complete Care at Silver Lake](https://nursingjobs.now/employers/complete-care-at-silver-lake?utm_source=github&utm_medium=bonus-list) | 4 | $7,500 | $7,500 |
 | [Bayhealth](https://nursingjobs.now/employers/bayhealth?utm_source=github&utm_medium=bonus-list) | 3 | $15,000 | $20,000 |
 | [Nationwide Healthcare Services](https://nursingjobs.now/employers/nationwide-healthcare-services?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $15,000 |
@@ -44,6 +44,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$20,000** | [Registered Nurse (RN) - Surgical Step-Down - Midnights - $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-midnights-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 29 |
 | **$20,000** | [Registered Nurse (RN) / Cardiology Short Stay Unit / $20K Night Shift Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiology-short-stay-unit-20k-night-shift-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 24 |
 | **$20,000** | [Registered Nurse (RN) / Pediatric Care Center - Night Shift $20K Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-pediatric-care-center-night-shift-20k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 24 |
 | **$20,000** | [Registered Nurse (RN) Christiana Emergency Department Fellowship](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-christiana-emergency-department-fellowship?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 22 |

@@ -1,20 +1,21 @@
 ---
 title: "University of Maryland Medical System: Nurse Sign-On Bonuses (2027)"
-description: "29 open nursing jobs at University of Maryland Medical System with a sign-on bonus, up to $20,000. Updated every day."
+description: "30 open nursing jobs at University of Maryland Medical System with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # University of Maryland Medical System: Nurse Sign-On Bonuses (2027)
 
-**29 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**30 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $17,500 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Maryland. [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **$20,000** | [Registered Nurse First Assistant Operating Room](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-first-assistant-operating-room?utm_source=github&utm_medium=bonus-list) | Baltimore, MD |  |  | Dec 29 |
 | **$20,000** | [Registered Nurse (RN) - Infusion Clinic](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-infusion-clinic?utm_source=github&utm_medium=bonus-list) | Upper Marlboro, MD | $43.30-$54.90/hr |  | Dec 28 |
 | **$20,000** | [ICU Registered Nurse to support PACU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/icu-registered-nurse-to-support-pacu?utm_source=github&utm_medium=bonus-list) | Baltimore, MD |  |  | Dec 23 |
 | **$20,000** | [ICU Registered Nurse to support Shock Trauma PACU nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/icu-registered-nurse-to-support-shock-trauma-pacu-nights?utm_source=github&utm_medium=bonus-list) | Baltimore, MD |  |  | Dec 23 |

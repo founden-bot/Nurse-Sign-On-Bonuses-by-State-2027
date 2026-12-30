@@ -1,20 +1,21 @@
 ---
 title: "Baystate Health: Nurse Sign-On Bonuses (2027)"
-description: "14 open nursing jobs at Baystate Health with a sign-on bonus, up to $30,000. Updated every day."
+description: "15 open nursing jobs at Baystate Health with a sign-on bonus, up to $30,000. Updated every day."
 ---
 
 # Baystate Health: Nurse Sign-On Bonuses (2027)
 
-**14 open nursing jobs at Baystate Health state a sign-on bonus: $20,000 in the middle, up to $30,000 at most. Updated Dec 29, 2026.**
+**15 open nursing jobs at Baystate Health state a sign-on bonus: $20,000 in the middle, up to $30,000 at most. Updated Dec 30, 2026.**
 
 In Massachusetts. [Baystate Health on NursingJobs.Now](https://nursingjobs.now/employers/baystate-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **up to $30,000** | [Experienced Emergency Department RN - Up to $30,000 Sign-On Incentive](https://nursingjobs.now/jobs/baystate-health/experienced-emergency-department-rn-up-to-30-000-sign-on-incentive?utm_source=github&utm_medium=bonus-list) | Springfield, Massachusetts | $42.00-$68.00/hr |  | Dec 29 |
 | **up to $30,000** | [Registered Nurse - Level I Trauma Emergency Department](https://nursingjobs.now/jobs/baystate-health/registered-nurse-level-i-trauma-emergency-department?utm_source=github&utm_medium=bonus-list) | Springfield, Massachusetts | $42.00-$68.00/hr |  | Dec 3 |
 | **up to $20,000** | [Registered Nurse Med Surg Tele Springfield 1400 Nights](https://nursingjobs.now/jobs/baystate-health/registered-nurse-med-surg-tele-springfield-1400-nights?utm_source=github&utm_medium=bonus-list) | Springfield, Massachusetts | $42.00-$68.00/hr |  | Dec 3 |
 | **up to $20,000** | [Registered Nurse Medical Surgical Telemetry FT Days](https://nursingjobs.now/jobs/baystate-health/registered-nurse-medical-surgical-telemetry-ft-days?utm_source=github&utm_medium=bonus-list) | Springfield, Massachusetts | $42.00-$68.00/hr |  | Dec 3 |

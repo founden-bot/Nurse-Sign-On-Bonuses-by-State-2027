@@ -1,17 +1,17 @@
 ---
 title: "United Health Services (New York): Nurse Sign-On Bonuses (2027)"
-description: "46 open nursing jobs at United Health Services (New York) with a sign-on bonus, up to $25,000. Updated every day."
+description: "44 open nursing jobs at United Health Services (New York) with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # United Health Services (New York): Nurse Sign-On Bonuses (2027)
 
-**46 open nursing jobs at United Health Services (New York) state a sign-on bonus: $25,000 in the middle, $25,000 at most. Updated Dec 29, 2026.**
+**44 open nursing jobs at United Health Services (New York) state a sign-on bonus: $25,000 in the middle, $25,000 at most. Updated Dec 30, 2026.**
 
 In New York. [United Health Services (New York) on NursingJobs.Now](https://nursingjobs.now/employers/united-health-services-new-york?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -55,9 +55,7 @@ In New York. [United Health Services (New York) on NursingJobs.Now](https://nurs
 | **up to $15,000** | [Registered Nurse - Operating Room, Binghamton General Hospital](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-operating-room-binghamton-general-hospital?utm_source=github&utm_medium=bonus-list) | Binghamton, NY | $41.72-$62.58/hr |  | Dec 14 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.6 FTE /Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-6-fte-night?utm_source=github&utm_medium=bonus-list) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.75FTE / Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-75fte-night?utm_source=github&utm_medium=bonus-list) | Johnson City, NY |  |  | Dec 9 |
-| **up to $15,000** | [Registered Nurse - L&D / 0.8FTE / Day Rotational](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-8fte-day-rotational?utm_source=github&utm_medium=bonus-list) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $10,000** | [Licensed Practical Nurse - Emergency Department, Wilson Medical Center](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-emergency-department-wilson-medical-center?utm_source=github&utm_medium=bonus-list) | Johnson City, NY | $27.80-$41.69/hr |  | Dec 14 |
-| **$10,000** | [Licensed Practical Nurse (LPN), UHS Wilson and UHS BGH](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-lpn-uhs-wilson-and-uhs-bgh?utm_source=github&utm_medium=bonus-list) | Binghamton, NY and 1 more | $27.80-$41.69/hr |  | Dec 9 |
 | **up to $10,000** | [Licensed Practical Nurse - Med Surg Ortho - MEM6](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-med-surg-ortho-mem6?utm_source=github&utm_medium=bonus-list) | Binghamton, NY | $27.80-$41.69/hr |  | Dec 9 |
 | **up to $7,500** | [Licensed Practical Nurse CMH](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-cmh?utm_source=github&utm_medium=bonus-list) | Norwich, NY | $21.80-$35.87/hr |  | Dec 22 |
 | **up to $5,000** | [Licensed Practical Nurse - Ideal Senior Living](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-ideal-senior-living?utm_source=github&utm_medium=bonus-list) | Endicott, NY | $22.89-$32.76/hr |  | Dec 14 |

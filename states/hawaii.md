@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Hawaii (2027)"
-description: "6 open nurse jobs in Hawaii with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
+description: "5 open nurse jobs in Hawaii with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Hawaii (2027)
 
-**6 open RN and LPN jobs in Hawaii state a sign-on bonus, at 3 employers. The middle bonus is $5,000, and the largest is $5,000 (UnitedHealth Group). Updated Dec 29, 2026.**
+**5 open RN and LPN jobs in Hawaii state a sign-on bonus, at 2 employers. The middle bonus is $5,000, and the largest is $5,000 (UnitedHealth Group). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Hawaii, with filters](https://nursingjobs.now/sign-on-bonus-jobs/hawaii?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,7 +20,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $5,000 | $5,000 |
-| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 1 | $3,000 | $3,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $1,000 | $1,000 |
 
 ## Nurse practitioners
@@ -48,7 +47,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [RN Health Coordinator - Field Based West Hawaii](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-west-hawaii?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Kailua-Kona, HI | $29.00-$52.00/hr |  | Dec 9 |
 | **$5,000** | [RN Health Coordinator - Field Based in Hilo, HI](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-in-hilo-hi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Hilo, HI | $29.00-$52.00/hr |  | Dec 8 |
 | **$5,000** | [RN Health Coordinator - Field Based on Maui, HI](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-on-maui-hi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Kahului, HI | $29.00-$52.00/hr |  | Dec 7 |
-| **$3,000** | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Athens, TN and 132 more |  |  | Dec 29 |
 | **$1,000** | [RN - PT - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/rn-pt-snf-pohai-nani?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Kaneohe, HI | $38.50-$57.50/hr |  | Dec 17 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

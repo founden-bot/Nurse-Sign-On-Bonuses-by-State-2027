@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Maryland (2027)"
-description: "80 open nurse jobs in Maryland with a sign-on bonus, $7,500 in the middle, by hospital and amount. Updated every day."
+description: "79 open nurse jobs in Maryland with a sign-on bonus, $9,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Maryland (2027)
 
-**80 open RN and LPN jobs in Maryland state a sign-on bonus, at 24 employers. The middle bonus is $7,500, and the largest is $20,000 (University of Maryland Medical System). Updated Dec 29, 2026.**
+**79 open RN and LPN jobs in Maryland state a sign-on bonus, at 21 employers. The middle bonus is $9,000, and the largest is $20,000 (University of Maryland Medical System). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Maryland, with filters](https://nursingjobs.now/sign-on-bonus-jobs/maryland?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,9 +19,10 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | 25 | $20,000 | $20,000 |
+| [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | 26 | $20,000 | $20,000 |
 | [GBMC HealthCare](../employers/gbmc-healthcare.md) | 17 | $5,000 | $10,000 |
 | [Adventist HealthCare](../employers/adventist-healthcare.md) | 8 | $11,000 | $20,000 |
+| [Ascension](../employers/ascension.md) | 2 | $10,000 | up to $10,000 |
 | [Autumn Lake Healthcare at Parkville](https://nursingjobs.now/employers/autumn-lake-healthcare-at-parkville?utm_source=github&utm_medium=bonus-list) | 2 | $4,500 | $5,000 |
 | [Complete Care at Corsica Hills](https://nursingjobs.now/employers/complete-care-at-corsica-hills?utm_source=github&utm_medium=bonus-list) | 2 | $3,125 | $3,750 |
 | [Complete Care at Hagerstown](https://nursingjobs.now/employers/complete-care-at-hagerstown?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
@@ -31,14 +32,10 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Limitlessli](https://nursingjobs.now/employers/limitlessli?utm_source=github&utm_medium=bonus-list) | 2 | $5,000 | $5,000 |
 | [PrimeCare Medical](https://nursingjobs.now/employers/primecare-medical?utm_source=github&utm_medium=bonus-list) | 2 | $6,250 | $7,500 |
 | [Solomons Nursing and Rehab Center](https://nursingjobs.now/employers/solomons-nursing-and-rehab-center?utm_source=github&utm_medium=bonus-list) | 2 | $6,000 | $6,000 |
-| [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Arbor Terrace Waugh Chapel](https://nursingjobs.now/employers/arbor-terrace-waugh-chapel?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
-| [Ascension](../employers/ascension.md) | 1 | $10,000 | up to $10,000 |
 | [Autumn Lake Healthcare at Alice Manor](https://nursingjobs.now/employers/autumn-lake-healthcare-at-alice-manor?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [Autumn Lake Healthcare at Ballenger Creek](https://nursingjobs.now/employers/autumn-lake-healthcare-at-ballenger-creek?utm_source=github&utm_medium=bonus-list) | 1 | $7,000 | $7,000 |
-| [Complete Care at Dawnview](https://nursingjobs.now/employers/complete-care-at-dawnview?utm_source=github&utm_medium=bonus-list) | 1 | $3,750 | $3,750 |
 | [Complete Care at Heritage](https://nursingjobs.now/employers/complete-care-at-heritage?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
-| [Humana](../employers/humana.md) | 1 | $5,000 | $5,000 |
 | [Kaiser Permanente](../employers/kaiser-permanente.md) | 1 | $5,000 | $5,000 |
 | [Trinity Health](../employers/trinity-health.md) | 1 | $10,000 | $10,000 |
 | [UPMC](../employers/upmc.md) | 1 | $20,000 | up to $20,000 |
@@ -51,7 +48,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$100,000** | [Certified Registered Nurse Anesthetist](https://nursingjobs.now/jobs/gbmc-healthcare/certified-registered-nurse-anesthetist?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $240,000-$270,000/yr |  | Dec 7 |
 | **$10,000** | [Nurse Practitioner - Allegany County, MD - Senior Care](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-allegany-county-md-senior-care?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Cumberland, MD |  |  | Dec 10 |
 | **$10,000** | [Nurse Practitioner (NP), Evening Shift, Neurosurgery](https://nursingjobs.now/jobs/adventist-healthcare/nurse-practitioner-np-evening-shift-neurosurgery?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Rockville, MD | $50.80-$83.82/hr |  | Nov 25 |
-| **$5,000** | [Orthopedic Surgery NP/PA](https://nursingjobs.now/jobs/ascension/orthopedic-surgery-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Mount Pleasant, WI and 2 more |  |  | Dec 2 |
 | **$3,500** | [Nurse Practitioner - Per Diem - Senior Care](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-per-diem-senior-care?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Salisbury, MD | $53.00-$79.00/hr |  | Dec 2 |
 
 ## Nursing assistants
@@ -84,6 +80,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$20,000** | [Registered Nurse First Assistant Operating Room](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-first-assistant-operating-room?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Baltimore, MD |  |  | Dec 29 |
 | **$20,000** | [Registered Nurse (RN) - Infusion Clinic](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-infusion-clinic?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Upper Marlboro, MD | $43.30-$54.90/hr |  | Dec 28 |
 | **$20,000** | [ICU Registered Nurse to support PACU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/icu-registered-nurse-to-support-pacu?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Baltimore, MD |  |  | Dec 23 |
 | **$20,000** | [ICU Registered Nurse to support Shock Trauma PACU nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/icu-registered-nurse-to-support-shock-trauma-pacu-nights?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Baltimore, MD |  |  | Dec 23 |
@@ -113,6 +110,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$12,000** | [Registered Nurse (RN), Day Shift, Home Health - Rockville](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-day-shift-home-health-rockville?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Rockville, MD | $37.00-$55.00/hr |  | Dec 7 |
 | **$12,000** | [Registered Nurse (RN), Day Shift, Home Health - Silver Spring](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-day-shift-home-health-silver-spring?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Silver Spring, MD | $37.00-$55.00/hr |  | Dec 7 |
 | **$12,000** | [Registered Nurse (RN), Day Shift, Home Health - Southern Maryland](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-day-shift-home-health-southern-maryland?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Waldorf, MD | $37.00-$55.00/hr |  | Dec 7 |
+| **up to $10,000** | [Registered Nurse Cardiac PCU](https://nursingjobs.now/jobs/ascension/registered-nurse-cardiac-pcu?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Baltimore, MD and 1 more | $35.97-$58.79/hr |  | Dec 29 |
 | **$10,000** | [Registered Nurse RN](https://nursingjobs.now/jobs/complete-care-at-hagerstown/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Hagerstown](https://nursingjobs.now/employers/complete-care-at-hagerstown?utm_source=github&utm_medium=bonus-list) | Hagerstown, MD | $40-$45/hr |  | Dec 27 |
 | **$10,000** | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-hagerstown/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Hagerstown](https://nursingjobs.now/employers/complete-care-at-hagerstown?utm_source=github&utm_medium=bonus-list) | Hagerstown, MD | $30-$36/hr |  | Dec 26 |
 | **$10,000** | [Registered Nurse (RN) - Sign-on Bonus $10,000](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-sign-on-bonus-10-000?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Silver Spring, MD | $37.61-$60.18/hr |  | Dec 22 |
@@ -134,7 +132,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$6,000** | [Registered Nurse (RN)/Licensed Practical Nurse (LPN) 11pm-7am FT $38-$45/HR $6000 SOB](https://nursingjobs.now/jobs/greentree-healthcare-management/registered-nurse-rn-licensed-practical-nurse-lpn-11pm-7am-ft-38-45-hr-6000-sob?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Solomons, MD | $28-$44/hr |  | Nov 30 |
 | **$6,000** | [Registered Nurse (RN) 3pm-11pm FT $38-$45/HR $6000 SOB](https://nursingjobs.now/jobs/solomons-nursing-and-rehab-center/registered-nurse-rn-3pm-11pm-ft-38-45-hr-6000-sob?utm_source=github&utm_medium=bonus-list) | [Solomons Nursing and Rehab Center](https://nursingjobs.now/employers/solomons-nursing-and-rehab-center?utm_source=github&utm_medium=bonus-list) | Solomons, MD | $31-$50/hr |  | Nov 30 |
 | **$6,000** | [Registered Nurse (RN)/Licensed Practical Nurse (LPN) 11pm-7am FT $38-$45/HR $6000 SOB](https://nursingjobs.now/jobs/solomons-nursing-and-rehab-center/registered-nurse-rn-licensed-practical-nurse-lpn-11pm-7am-ft-38-45-hr-6000-sob?utm_source=github&utm_medium=bonus-list) | [Solomons Nursing and Rehab Center](https://nursingjobs.now/employers/solomons-nursing-and-rehab-center?utm_source=github&utm_medium=bonus-list) | Solomons, MD | $28-$44/hr |  | Nov 30 |
-| **$5,000** | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Humana](../employers/humana.md) | Washington, NC and 102 more | $47,700-$87,600/yr |  | Dec 28 |
 | **$5,000** | [RN Unit Manager](https://nursingjobs.now/jobs/complete-care-at-heritage/rn-unit-manager?utm_source=github&utm_medium=bonus-list) | [Complete Care at Heritage](https://nursingjobs.now/employers/complete-care-at-heritage?utm_source=github&utm_medium=bonus-list) | Baltimore, MD | $100,000-$108,000/yr |  | Dec 27 |
 | **$5,000** | [LPN](https://nursingjobs.now/jobs/limitlessli/lpn?utm_source=github&utm_medium=bonus-list) | [Limitlessli](https://nursingjobs.now/employers/limitlessli?utm_source=github&utm_medium=bonus-list) | Westminster, MD | $32-$35/hr |  | Dec 24 |
 | **$5,000** | [RN - Registered Nurse](https://nursingjobs.now/jobs/limitlessli/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Limitlessli](https://nursingjobs.now/employers/limitlessli?utm_source=github&utm_medium=bonus-list) | Mount Airy, MD |  |  | Dec 24 |
@@ -144,7 +141,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [Mother/Baby Registered Nurse 2 7p-7a with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/mother-baby-registered-nurse-2-7p-7a-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 11 |
 | **$5,000** | [Unit 52 Med/Tele/Stroke/Neuro/PCU Registered Nurse 1 7p-7a with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-52-med-tele-stroke-neuro-pcu-registered-nurse-1-7p-7a-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 11 |
 | **$5,000** | [Unit 52 Registered Nurse 1 Med/Tele/Stroke/Neuro/PCU 7p-730a with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-52-registered-nurse-1-med-tele-stroke-neuro-pcu-7p-730a-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 11 |
-| **$5,000** | [Nurse Manager](https://nursingjobs.now/jobs/aids-healthcare-foundation/nurse-manager?utm_source=github&utm_medium=bonus-list) | [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | Miami, FL and 5 more | $85,000-$120,000/yr |  | Dec 10 |
 | **$5,000** | [Labor & Delivery Registered Nurse 2 7p-7a with SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/labor-delivery-registered-nurse-2-7p-7a-with-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 10 |
 | **$5,000** | [Mother/Baby Registered Nurse 2 7pm-7:30am with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/mother-baby-registered-nurse-2-7pm-7-30am-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 10 |
 | **$5,000** | [Unit 35 Med/Tele Registered Nurse 2 7p-7a with $5,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/unit-35-med-tele-registered-nurse-2-7p-7a-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 4 |
@@ -152,7 +148,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [ADON - RN](https://nursingjobs.now/jobs/erickson-senior-living/adon-rn?utm_source=github&utm_medium=bonus-list) | [Erickson Senior Living](../employers/erickson-senior-living.md) | Springfield, VA and 1 more |  |  | Dec 3 |
 | **$5,000** | [Lactation Consultant Nurse, Gaithersburg MOB](https://nursingjobs.now/jobs/kaiser-permanente/lactation-consultant-nurse-gaithersburg-mob?utm_source=github&utm_medium=bonus-list) | [Kaiser Permanente](../employers/kaiser-permanente.md) | Gaithersburg, MD | $51.53-$66.79/hr |  | Nov 25 |
 | **$4,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/autumn-lake-healthcare-at-parkville/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Autumn Lake Healthcare at Parkville](https://nursingjobs.now/employers/autumn-lake-healthcare-at-parkville?utm_source=github&utm_medium=bonus-list) | Baltimore, MD | $29.07-$34.31/hr |  | Dec 15 |
-| **$3,750** | [Supervisor RN](https://nursingjobs.now/jobs/complete-care-at-dawnview/supervisor-rn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Dawnview](https://nursingjobs.now/employers/complete-care-at-dawnview?utm_source=github&utm_medium=bonus-list) | Cumberland, MD |  |  | Dec 26 |
 | **$3,750** | [Registered Nurse RN](https://nursingjobs.now/jobs/complete-care-at-corsica-hills/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Corsica Hills](https://nursingjobs.now/employers/complete-care-at-corsica-hills?utm_source=github&utm_medium=bonus-list) | Centreville, MD | $41-$47/hr |  | Nov 27 |
 | **$3,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/autumn-lake-healthcare-at-alice-manor/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Autumn Lake Healthcare at Alice Manor](https://nursingjobs.now/employers/autumn-lake-healthcare-at-alice-manor?utm_source=github&utm_medium=bonus-list) | Baltimore, MD | $29.07-$34.31/hr |  | Dec 22 |
 | **$3,000** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/erickson-senior-living/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Erickson Senior Living](../employers/erickson-senior-living.md) | Glen Mills, PA and 3 more | $30-$43/hr |  | Dec 21 |

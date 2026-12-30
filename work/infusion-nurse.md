@@ -1,17 +1,17 @@
 ---
 title: "Infusion nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "31 open Infusion nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Infusion nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**30 open jobs state a sign-on bonus, at 20 employers. The middle bonus is $10,000, half are between $7,500 and $15,000. Updated Dec 29, 2026.**
+**31 open jobs state a sign-on bonus, at 21 employers. The middle bonus is $10,000, half are between $6,750 and $15,000. Updated Dec 30, 2026.**
 
 [Infusion nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/infusion-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -29,6 +29,7 @@ description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the m
 | [FMOL Health](../employers/fmol-health.md) | 1 | $10,000 | $10,000 |
 | [Guthrie](../employers/guthrie.md) | 1 | $25,000 | $25,000 |
 | [LUX Infusion](https://nursingjobs.now/employers/lux-infusion?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
+| [MUSC Health](../employers/musc-health.md) | 1 | $2,000 | $2,000 |
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 1 | $15,000 | $15,000 |
 | [Monument Health](../employers/monument-health.md) | 1 | $10,000 | up to $10,000 |
 | [OSF HealthCare](../employers/osf-healthcare.md) | 1 | $8,000 | $8,000 |
@@ -65,10 +66,11 @@ description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the m
 | **up to $7,500** | [Registered Nurse, Infusion, Part-Time (20Hrs), Days](https://nursingjobs.now/jobs/uchicago-medicine/registered-nurse-infusion-part-time-20hrs-days?utm_source=github&utm_medium=bonus-list) | [UChicago Medicine](../employers/uchicago-medicine.md) | Flossmoor, IL | $43.61-$50.87/hr |  | Dec 28 |
 | **$7,500** | [IV Therapy Registered Nurse - Part-time](https://nursingjobs.now/jobs/sentara-health/iv-therapy-registered-nurse-part-time?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Hampton, VA | $41.93-$61.01/hr |  | Nov 30 |
 | **$7,500** | [Registered Nurse - Vascular Access (IV Team) - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-vascular-access-iv-team-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Nov 25 |
-| **$6,000** | [Professional Staff Nurse ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Farrell, PA and 7 more | $36.50-$53.28/hr |  | Dec 21 |
+| **$6,000** | [Professional Staff Nurse ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Farrell, PA and 6 more | $36.50-$53.28/hr |  | Dec 21 |
 | **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion - (FLEX F/T)](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion-flex-f-t?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 16 |
 | **$5,000** | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Fishkill, NY and 1 more | $29.00-$52.00/hr |  | Dec 21 |
 | **$2,500** | [Home Infusion Nurse](https://nursingjobs.now/jobs/lux-infusion/home-infusion-nurse?utm_source=github&utm_medium=bonus-list) | [LUX Infusion](https://nursingjobs.now/employers/lux-infusion?utm_source=github&utm_medium=bonus-list) | San Antonio, Texas and 24 more | $40-$65/hr |  | Dec 28 |
+| **$2,000** | [Registered Nurse- Chemotherapy Infusion (Bluffton)](https://nursingjobs.now/jobs/musc-health/registered-nurse-chemotherapy-infusion-bluffton?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Bluffton, SC |  |  | Dec 29 |
 | **$2,000** | [RN, Infusion (Medical Oncology/Oral Chemo)](https://nursingjobs.now/jobs/sanford-health/rn-infusion-medical-oncology-oral-chemo?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $32.00-$48.00/hr |  | Nov 18 |
 | **$1,000** | [Infusion Nurse (hiring bonus)](https://nursingjobs.now/jobs/lifeworks-wellness-center/infusion-nurse-hiring-bonus?utm_source=github&utm_medium=bonus-list) | [LifeWorks Wellness Center](https://nursingjobs.now/employers/lifeworks-wellness-center?utm_source=github&utm_medium=bonus-list) | Clearwater, FL | $38/hr |  | Dec 1 |
 | **$1,000** | [IV Infusion Nurse (RN)](https://nursingjobs.now/jobs/lifeworks-wellness-center/iv-infusion-nurse-rn?utm_source=github&utm_medium=bonus-list) | [LifeWorks Wellness Center](https://nursingjobs.now/employers/lifeworks-wellness-center?utm_source=github&utm_medium=bonus-list) | Clearwater, FL | $38/hr |  | Dec 1 |

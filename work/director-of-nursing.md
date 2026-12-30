@@ -1,17 +1,17 @@
 ---
 title: "DON Sign-On Bonus Jobs by Hospital (2027)"
-description: "49 open DON jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "50 open DON jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # DON Sign-On Bonus Jobs by Hospital (2027)
 
-**49 open jobs state a sign-on bonus, at 41 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 29, 2026.**
+**50 open jobs state a sign-on bonus, at 42 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 30, 2026.**
 
 [DON jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/director-of-nursing?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -52,11 +52,11 @@ description: "49 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | [Riverside Health](../employers/riverside-health.md) | 1 | $10,000 | up to $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $25,000 | $25,000 |
 | [Signature HealthCARE](../employers/signature-healthcare-snf.md) | 1 | $10,000 | $10,000 |
+| [StoryPoint](../employers/storypoint.md) | 1 | $5,000 | $5,000 |
 | [Summit BHC](https://nursingjobs.now/employers/summit-bhc?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | $20,000 |
 | [The Goodman Group](https://nursingjobs.now/employers/the-goodman-group?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [The Waters of Covington](https://nursingjobs.now/employers/the-waters-of-covington?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [The Waters of Greencastle](https://nursingjobs.now/employers/the-waters-of-greencastle?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
-| [The Waters of Springfield](https://nursingjobs.now/employers/the-waters-of-springfield?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 
 ## The jobs, the largest bonus first
 
@@ -89,13 +89,14 @@ description: "49 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | **$10,000** | [Assistant Director of Nursing (RN ADON)](https://nursingjobs.now/jobs/signature-healthcare-snf/assistant-director-of-nursing-rn-adon?utm_source=github&utm_medium=bonus-list) | [Signature HealthCARE](../employers/signature-healthcare-snf.md) | Rockwood, TN and 8 more |  |  | Nov 30 |
 | **$10,000** | [Director of Nursing DON](https://nursingjobs.now/jobs/greens-at-maple-leaf/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Greens at Maple Leaf](https://nursingjobs.now/employers/greens-at-maple-leaf?utm_source=github&utm_medium=bonus-list) | Statesville, NC |  |  | Nov 30 |
 | **up to $10,000** | [Director of Nursing](https://nursingjobs.now/jobs/riverside-health/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Riverside Health](../employers/riverside-health.md) | Smithfield, VA | $102,200-$140,525/yr |  | Nov 24 |
-| **$8,000** | [Assistant Director of Nursing (RN) / $8,000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/assistant-director-of-nursing-rn-8-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Plainwell, MI |  |  | Dec 23 |
+| **$8,000** | [Assistant Director of Nursing (RN)](https://nursingjobs.now/jobs/atrium-centers/assistant-director-of-nursing-rn?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Plainwell, MI and 3 more |  |  | Dec 23 |
 | **$8,000** | [ADON Assistant Director of Nursing](https://nursingjobs.now/jobs/van-duyn-center-for-rehabilitation-and-nursing/adon-assistant-director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Van Duyn Center for Rehabilitation and Nursing](../employers/van-duyn-center-for-rehabilitation-and-nursing.md) | Syracuse, NY | $90,000-$100,000/yr |  | Dec 10 |
 | **$8,000** | [Overnight Assistant Director of Nursing (RN)](https://nursingjobs.now/jobs/van-duyn-center-for-rehabilitation-and-nursing/overnight-assistant-director-of-nursing-rn?utm_source=github&utm_medium=bonus-list) | [Van Duyn Center for Rehabilitation and Nursing](../employers/van-duyn-center-for-rehabilitation-and-nursing.md) | Syracuse, NY | $45-$50/hr |  | Dec 10 |
-| **$7,500** | [Assistant Director of Nursing SNF Experience Required RN Sign on Bonus](https://nursingjobs.now/jobs/ignite-medical-resorts/assistant-director-of-nursing-snf-experience-required-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Ignite Medical Resorts](../employers/ignite-medical-resorts.md) | Albemarle, NC | $90,000-$95,000/yr |  | Dec 18 |
+| **$7,500** | [Assistant Director of Nursing SNF Experience Required RN Sign on Bonus](https://nursingjobs.now/jobs/ignite-medical-resorts/assistant-director-of-nursing-snf-experience-required-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Ignite Medical Resorts](../employers/ignite-medical-resorts.md) | Albemarle, NC | $90,000-$95,000/yr |  | Dec 29 |
 | **$7,500** | [Director of Nursing with Sign on Bonus at Optalis of Leonard](https://nursingjobs.now/jobs/optalis-health-and-rehabilitation/director-of-nursing-with-sign-on-bonus-at-optalis-of-leonard?utm_source=github&utm_medium=bonus-list) | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | Grand Rapids, MI |  |  | Dec 17 |
 | **$7,500** | [Director of Nursing with Sign on Bonus at Optalis of Wyoming](https://nursingjobs.now/jobs/optalis-health-and-rehabilitation/director-of-nursing-with-sign-on-bonus-at-optalis-of-wyoming?utm_source=github&utm_medium=bonus-list) | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | Wyoming, MI |  |  | Dec 17 |
 | **$5,500** | [ADON Assistant Director of Nursing](https://nursingjobs.now/jobs/regalcare-at-sudbury/adon-assistant-director-of-nursing?utm_source=github&utm_medium=bonus-list) | [RegalCare at Sudbury](https://nursingjobs.now/employers/regalcare-at-sudbury?utm_source=github&utm_medium=bonus-list) | Sudbury, MA | $115,000-$125,000/yr |  | Dec 27 |
+| **$5,000** | [Director of Nursing](https://nursingjobs.now/jobs/storypoint/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [StoryPoint](../employers/storypoint.md) | Lansing, MI and 1 more |  |  | Dec 30 |
 | **$5,000** | [Director of Nursing (DON)](https://nursingjobs.now/jobs/avir-at-hico/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Avir at Hico](https://nursingjobs.now/employers/avir-at-hico?utm_source=github&utm_medium=bonus-list) | Hico, TX |  |  | Dec 28 |
 | **$5,000** | [Assistant Director of Nursing (ADON) (Registered Nurse/RN) $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/assistant-director-of-nursing-adon-registered-nurse-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Overland Park, KS |  |  | Dec 23 |
 | **$5,000** | [Director of Nursing](https://nursingjobs.now/jobs/axiom-healthcare-of-mount-vernon/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Axiom Healthcare of Mount Vernon](https://nursingjobs.now/employers/axiom-healthcare-of-mount-vernon?utm_source=github&utm_medium=bonus-list) | Mount Vernon, IL | $42-$44/hr |  | Dec 18 |

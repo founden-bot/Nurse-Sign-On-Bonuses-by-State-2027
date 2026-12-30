@@ -1,17 +1,17 @@
 ---
 title: "Sanford Health: Nurse Sign-On Bonuses (2027)"
-description: "236 open nursing jobs at Sanford Health with a sign-on bonus, up to $40,000. Updated every day."
+description: "245 open nursing jobs at Sanford Health with a sign-on bonus, up to $40,000. Updated every day."
 ---
 
 # Sanford Health: Nurse Sign-On Bonuses (2027)
 
-**236 open nursing jobs at Sanford Health state a sign-on bonus: $10,000 in the middle, up to $40,000 at most. Updated Dec 29, 2026.**
+**245 open nursing jobs at Sanford Health state a sign-on bonus: $10,000 in the middle, up to $40,000 at most. Updated Dec 30, 2026.**
 
 In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, South Dakota, Wisconsin. [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$40,000** | [RN Inpatient (Straight Nights, Straight Weekends)](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-straight-nights-straight-weekends?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 11 |
 | **$40,000** | [RN - Registered Nurse - OR](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-or?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $34.00-$48.00/hr |  | Dec 9 |
 | **$32,000** | [RN Inpatient (Straight Nights)](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-straight-nights?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 11 |
+| **up to $30,000** | [RN Navigator - Orthopedics - FT](https://nursingjobs.now/jobs/sanford-health/rn-navigator-orthopedics-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $34-$51/hr |  | Dec 29 |
 | **up to $30,000** | [RN Navigator - General Surgery - FT](https://nursingjobs.now/jobs/sanford-health/rn-navigator-general-surgery-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $34-$51/hr |  | Dec 28 |
 | **$30,000** | [RN - Full Time Night](https://nursingjobs.now/jobs/sanford-health/rn-full-time-night?utm_source=github&utm_medium=bonus-list) | Canistota, SD | $39.00-$48.00/hr |  | Dec 23 |
 | **$30,000** | [LPN - Tyndall - FT - Straight Nights](https://nursingjobs.now/jobs/sanford-health/lpn-tyndall-ft-straight-nights?utm_source=github&utm_medium=bonus-list) | Tyndall, SD | $24.00-$36.00/hr |  | Dec 11 |
@@ -53,6 +54,7 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$25,000** | [RN - Registered Nurse - PACU - FT Varied](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pacu-ft-varied?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $35.00-$48.00/hr |  | Nov 23 |
 | **$25,000** | [RN - Registered Nurse - Surgical Services - FT Varied](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-surgical-services-ft-varied?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $35.00-$48.00/hr |  | Nov 23 |
 | **$24,000** | [RN - Registered Nurse - Rehab - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-rehab-ft-nights?utm_source=github&utm_medium=bonus-list) | Marsh Med Ctr | $35.00-$48.00/hr | 36 months | Nov 18 |
+| **$20,000** | [LPN - Full Time PMs - SF Village](https://nursingjobs.now/jobs/sanford-health/lpn-full-time-pms-sf-village?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $26.00-$36.00/hr |  | Dec 29 |
 | **$20,000** | [RN / Registered Nurse - FT FLEX (Increased Premiums)](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-flex-increased-premiums?utm_source=github&utm_medium=bonus-list) | De Smet, SD | $34.00-$48.00/hr |  | Dec 23 |
 | **up to $20,000** | [RN - Registered Nurse - Pre/Post PACU](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pre-post-pacu?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $41.15-$63.85/hr |  | Dec 21 |
 | **$20,000** | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=bonus-list) | De Smet, SD and 8 more | $32-$48/hr |  | Dec 18 |
@@ -61,6 +63,7 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$20,000** | [RN / Registered Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | Auburn, NE and 2 more |  |  | Dec 14 |
 | **$20,000** | [RN - Registered Nurse - NICU - FT Rotating Day / Night](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-nicu-ft-rotating-day-night?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $33.00-$48.00/hr |  | Dec 14 |
 | **$20,000** | [Peds- PICU RN Inpatient](https://nursingjobs.now/jobs/sanford-health/peds-picu-rn-inpatient?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $33.00-$48.00/hr |  | Dec 9 |
+| **up to $20,000** | [RN - Family Medicine - FT](https://nursingjobs.now/jobs/sanford-health/rn-family-medicine-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $32.60-$48.65/hr |  | Dec 9 |
 | **$20,000** | [RN Inpatient - Endoscopy/GI Lab](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-endoscopy-gi-lab?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $33.00-$48.00/hr |  | Dec 9 |
 | **$20,000** | [RN/LPN - Full Time Days - Miller Pointe](https://nursingjobs.now/jobs/sanford-health/rn-lpn-full-time-days-miller-pointe?utm_source=github&utm_medium=bonus-list) | Mandan, ND |  |  | Dec 9 |
 | **up to $20,000** | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $38.73-$63.85/hr |  | Dec 7 |
@@ -89,7 +92,6 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **up to $15,000** | [LPN or CMA - Family Medicine - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-cma-family-medicine-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $21.05-$32.86/hr |  | Dec 3 |
 | **$15,000** | [RN Diabetes Educator - Pediatric Endocrinology Clinic](https://nursingjobs.now/jobs/sanford-health/rn-diabetes-educator-pediatric-endocrinology-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $32.00-$44.50/hr |  | Dec 3 |
 | **$15,000** | [LPN - Licensed Practical Nurse](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | West Union, IA | $24.00-$36.00/hr |  | Dec 2 |
-| **$15,000** | [RN Navigator - Wound Care Clinic](https://nursingjobs.now/jobs/sanford-health/rn-navigator-wound-care-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $34.00-$51.00/hr |  | Dec 2 |
 | **$15,000** | [RN - Roger Maris Cancer Center](https://nursingjobs.now/jobs/sanford-health/rn-roger-maris-cancer-center?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $29.50-$44.50/hr |  | Dec 2 |
 | **$15,000** | [RN - Vascular Clinic](https://nursingjobs.now/jobs/sanford-health/rn-vascular-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $29.50-$44.50/hr |  | Dec 2 |
 | **up to $15,000** | [LPN or CMA - OB/GYN - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-cma-ob-gyn-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $21.05-$32.86/hr |  | Nov 30 |
@@ -100,6 +102,12 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$15,000** | [RN Procedures - Neurology Clinic](https://nursingjobs.now/jobs/sanford-health/rn-procedures-neurology-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $29.50-$44.50/hr |  | Nov 19 |
 | **$15,000** | [RN - Behavioral Health Resident Clinic](https://nursingjobs.now/jobs/sanford-health/rn-behavioral-health-resident-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $29.50-$44.50/hr |  | Nov 17 |
 | **up to $15,000** | [LPN or CMA - Radiation Oncology - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-cma-radiation-oncology-ft?utm_source=github&utm_medium=bonus-list) | Bemidji, MN | $21.05-$32.86/hr |  | Nov 16 |
+| **$10,000** | [CNA - Long Term Care - Full Time Days](https://nursingjobs.now/jobs/sanford-health/cna-long-term-care-full-time-days?utm_source=github&utm_medium=bonus-list) | Larimore, ND | $21.00-$25.50/hr |  | Dec 29 |
+| **$10,000** | [LPN Float - Clinic Resource Team](https://nursingjobs.now/jobs/sanford-health/lpn-float-clinic-resource-team?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $21.00-$29.50/hr |  | Dec 29 |
+| **up to $10,000** | [LPN - Hospice - FT](https://nursingjobs.now/jobs/sanford-health/lpn-hospice-ft?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $24.75-$36/hr |  | Dec 29 |
+| **$10,000** | [LPN - Internal Medicine Moorhead Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-internal-medicine-moorhead-clinic?utm_source=github&utm_medium=bonus-list) | Moorhead, MN | $21.00-$29.50/hr |  | Dec 29 |
+| **$10,000** | [LPN - Moorhead Pediatric Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-moorhead-pediatric-clinic?utm_source=github&utm_medium=bonus-list) | Moorhead, MN | $21.00-$29.50/hr |  | Dec 29 |
+| **$10,000** | [LPN - PT PMs - SF Village](https://nursingjobs.now/jobs/sanford-health/lpn-pt-pms-sf-village?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $26.00-$36.00/hr |  | Dec 29 |
 | **$10,000** | [LPN - Dermatology Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-dermatology-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $21.00-$29.50/hr |  | Dec 28 |
 | **$10,000** | [CNA - Full Time Flex](https://nursingjobs.now/jobs/sanford-health/cna-full-time-flex?utm_source=github&utm_medium=bonus-list) | Canton, SD | $18.50-$25.50/hr |  | Dec 23 |
 | **$10,000** | [LPN - Grand Forks Family Medicine Clinic (PRN)](https://nursingjobs.now/jobs/sanford-health/lpn-grand-forks-family-medicine-clinic-prn?utm_source=github&utm_medium=bonus-list) | Grand Forks, ND and 1 more | $21.00-$29.50/hr |  | Dec 23 |
@@ -149,8 +157,8 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$10,000** | [LPN - Licensed Practical Nurse - PT Evenings](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-evenings?utm_source=github&utm_medium=bonus-list) | Bloomfield, NE and 1 more | $24.00-$36.00/hr |  | Nov 17 |
 | **up to $10,000** | [LPN or MA - Hospice - FT](https://nursingjobs.now/jobs/sanford-health/lpn-or-ma-hospice-ft?utm_source=github&utm_medium=bonus-list) | Worthington, MN and 1 more | $22.75-$36/hr |  | Nov 17 |
 | **$10,000** | [LPN Float - Trauma and Acute Care Surgery Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-float-trauma-and-acute-care-surgery-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND and 1 more | $21.00-$29.50/hr |  | Nov 16 |
+| **$7,500** | [LPN, Dialysis - Red Lake](https://nursingjobs.now/jobs/sanford-health/lpn-dialysis-red-lake?utm_source=github&utm_medium=bonus-list) | Red Lake, MN | $21.00-$31.50/hr |  | Dec 29 |
 | **$7,500** | [CNA - Woodland LTC - Full-time Evenings](https://nursingjobs.now/jobs/sanford-health/cna-woodland-ltc-full-time-evenings?utm_source=github&utm_medium=bonus-list) | Brainerd, MN | $24.11-$25.50/hr |  | Dec 24 |
-| **$7,500** | [CNA - Full Time - Evening](https://nursingjobs.now/jobs/sanford-health/cna-full-time-evening?utm_source=github&utm_medium=bonus-list) | Waconia, MN and 2 more | $18.50-$29.50/hr |  | Dec 23 |
 | **$7,500** | [LPN Long Term Care (LTC)](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc?utm_source=github&utm_medium=bonus-list) | Osceola, NE and 1 more | $24.00-$36.00/hr |  | Dec 17 |
 | **$7,500** | [CNA - Certified Nursing Assistant - FT Flex, All Shifts - Bethany](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-flex-all-shifts-bethany?utm_source=github&utm_medium=bonus-list) | Brainerd, MN | $24.11-$29.50/hr |  | Dec 16 |
 | **$7,500** | [CNA - Certified Nursing Assistant - FT - Evenings](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-evenings?utm_source=github&utm_medium=bonus-list) | George, IA and 4 more | $17-$25.50/hr |  | Dec 7 |
@@ -163,11 +171,12 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$7,000** | [RN - Registered Nurse - PT - Evening Shift - EOW](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-evening-shift-eow?utm_source=github&utm_medium=bonus-list) | Albert Lea, MN | $37.25-$48.00/hr |  | Dec 16 |
 | **$7,000** | [RN - Registered Nurse - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-evenings?utm_source=github&utm_medium=bonus-list) | Albert Lea, MN and 1 more | $32-$48/hr |  | Dec 16 |
 | **$7,000** | [RN - Registered Nurse - PT - Night Shift](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-night-shift?utm_source=github&utm_medium=bonus-list) | Albert Lea, MN | $37.25-$48.00/hr |  | Dec 16 |
+| **$5,000** | [CNA - Full Time Days - SF Village](https://nursingjobs.now/jobs/sanford-health/cna-full-time-days-sf-village?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $18.50-$25.50/hr |  | Dec 29 |
 | **$5,000** | [LPN - Children's Southwest Clinic - Part Time](https://nursingjobs.now/jobs/sanford-health/lpn-children-s-southwest-clinic-part-time?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $21.00-$29.50/hr |  | Dec 24 |
 | **$5,000** | [CNA - Certified Nursing Assistant - FT Nights](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-nights?utm_source=github&utm_medium=bonus-list) | Bottineau, ND and 4 more |  |  | Dec 23 |
 | **$5,000** | [CNA - Certified Nursing Assistant - FT - Varies](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-varies?utm_source=github&utm_medium=bonus-list) | Le Mars, IA | $17.00-$25.50/hr |  | Dec 23 |
 | **$5,000** | [CNA - Certified Nursing Assistant - FT Straight Nights](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-straight-nights?utm_source=github&utm_medium=bonus-list) | Alma, NE and 1 more | $17-$25.50/hr |  | Dec 22 |
-| **$5,000** | [LPN - Cardiology Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-cardiology-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $21.00-$29.50/hr |  | Dec 22 |
+| **$5,000** | [LPN - Cardiology Clinic - Part Time](https://nursingjobs.now/jobs/sanford-health/lpn-cardiology-clinic-part-time?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $21.00-$29.50/hr |  | Dec 22 |
 | **$5,000** | [Nursing Assistant Trainee - Full Time Days - Luverne LTC](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-trainee-full-time-days-luverne-ltc?utm_source=github&utm_medium=bonus-list) | Luverne, MN | $19.09/hr |  | Dec 22 |
 | **$5,000** | [Patient Care Technician - Family Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/patient-care-technician-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | Mandan, ND and 1 more | $15-$23/hr |  | Dec 22 |
 | **$5,000** | [CNA - Certified Nursing Assistant - Full-Time Days](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-full-time-days?utm_source=github&utm_medium=bonus-list) | Albert Lea, MN and 2 more | $18.50-$29.50/hr |  | Dec 21 |
@@ -182,7 +191,7 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$5,000** | [RN Long Term Care (Straight Nights) - FT](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-straight-nights-ft?utm_source=github&utm_medium=bonus-list) | Fort Collins, CO | $34.50-$50.25/hr |  | Dec 17 |
 | **$5,000** | [CNA - Certified Nursing Assistant - PT Evenings - Woodland](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-evenings-woodland?utm_source=github&utm_medium=bonus-list) | Brainerd, MN | $24.11-$29.50/hr |  | Dec 16 |
 | **$5,000** | [LPN - Licensed Practical Nurse - PT Straight Weekend Nights - Woodland](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-straight-weekend-nights-woodland?utm_source=github&utm_medium=bonus-list) | Brainerd, MN | $29.00-$36.00/hr |  | Dec 16 |
-| **$5,000** | [Patient Care Technician (PCT) Inpatient - Emergency Department](https://nursingjobs.now/jobs/sanford-health/patient-care-technician-pct-inpatient-emergency-department?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $16.50-$24/hr |  | Dec 16 |
+| **$5,000** | [Patient Care Technician (PCT) Inpatient - Emergency Department](https://nursingjobs.now/jobs/sanford-health/patient-care-technician-pct-inpatient-emergency-department?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $16.50-$24.00/hr |  | Dec 16 |
 | **$5,000** | [LPN - Part Time Overnights - LTC](https://nursingjobs.now/jobs/sanford-health/lpn-part-time-overnights-ltc?utm_source=github&utm_medium=bonus-list) | Battle Lake, MN | $28.63-$36.00/hr |  | Dec 15 |
 | **$5,000** | [LPN - Tyndall - PT - Days](https://nursingjobs.now/jobs/sanford-health/lpn-tyndall-pt-days?utm_source=github&utm_medium=bonus-list) | Tyndall, SD | $24.00-$36.00/hr |  | Dec 11 |
 | **$5,000** | [Restorative CNA - Full Time Days - SF Village](https://nursingjobs.now/jobs/sanford-health/restorative-cna-full-time-days-sf-village?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $18.50-$25.50/hr |  | Dec 11 |
@@ -205,10 +214,9 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$5,000** | [RN Case Manager - Full Time Days - Hospice](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-full-time-days-hospice?utm_source=github&utm_medium=bonus-list) | Nisswa, MN | $36.50-$51.00/hr |  | Nov 19 |
 | **$5,000** | [RN - Part Time Days - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-part-time-days-luther-manor?utm_source=github&utm_medium=bonus-list) | Gss Sd Sxf Luth Mnr | $34.00-$48.00/hr |  | Nov 19 |
 | **$5,000** | [Nursing Assistant Inpatient - Operating Room](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-operating-room?utm_source=github&utm_medium=bonus-list) | Bismarck, ND | $16.50-$24.00/hr |  | Nov 18 |
-| **$5,000** | [LPN - Licensed Practical Nurse - PT Nights - St. Luke's Village](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-nights-st-luke-s-village?utm_source=github&utm_medium=bonus-list) | Kearney, NE | $24.75-$36.00/hr |  | Nov 17 |
-| **$5,000** | [RN - Registered Nurse - PT Nights - St. Luke's Village](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-nights-st-luke-s-village?utm_source=github&utm_medium=bonus-list) | Kearney, NE | $35.00-$48.00/hr |  | Nov 17 |
 | **$5,000** | [RN - Woodland - Straight Weekends - Part Time Nights](https://nursingjobs.now/jobs/sanford-health/rn-woodland-straight-weekends-part-time-nights?utm_source=github&utm_medium=bonus-list) | Brainerd, MN | $39.00-$48.00/hr |  | Nov 17 |
 | **$4,000** | [CNA - Certified Nursing Assistant - PT Nights - St. Luke's Village](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-nights-st-luke-s-village?utm_source=github&utm_medium=bonus-list) | Kearney, NE | $18.00-$25.50/hr |  | Dec 2 |
+| **$2,500** | [CNA - Part Time PMs - SF Village](https://nursingjobs.now/jobs/sanford-health/cna-part-time-pms-sf-village?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $18.50-$25.50/hr |  | Dec 29 |
 | **$2,500** | [Patient Care Tech - Urgent Care Clinic](https://nursingjobs.now/jobs/sanford-health/patient-care-tech-urgent-care-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $16.00-$23.00/hr |  | Dec 28 |
 | **$2,500** | [CNA - Straight Weekend Days - Luverne LTC](https://nursingjobs.now/jobs/sanford-health/cna-straight-weekend-days-luverne-ltc?utm_source=github&utm_medium=bonus-list) | Luverne, MN |  |  | Dec 24 |
 | **$2,500** | [CNA - Certified Nursing Assistant - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-evenings?utm_source=github&utm_medium=bonus-list) | Le Mars, IA | $17.00-$25.50/hr |  | Dec 23 |
@@ -229,6 +237,7 @@ In Arizona, Colorado, Hawaii, Iowa, Kansas, Minnesota, Nebraska, North Dakota, S
 | **$2,500** | [Patient Transporter](https://nursingjobs.now/jobs/sanford-health/patient-transporter?utm_source=github&utm_medium=bonus-list) | Bismarck, ND and 1 more | $16-$24/hr |  | Dec 7 |
 | **$2,500** | [LPN - Part Time (Straight Nights, Straight Weekends)](https://nursingjobs.now/jobs/sanford-health/lpn-part-time-straight-nights-straight-weekends?utm_source=github&utm_medium=bonus-list) | Ottumwa, IA | $24.00-$36.00/hr |  | Nov 23 |
 | **$2,500** | [Patient Care Tech - Urology Clinic](https://nursingjobs.now/jobs/sanford-health/patient-care-tech-urology-clinic?utm_source=github&utm_medium=bonus-list) | Fargo, ND | $16.00-$23.00/hr |  | Nov 19 |
+| **$2,000** | [CNA - Certified Nursing Assistant - FT Evenings - Prairie View Gardens](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-evenings-prairie-view-gardens?utm_source=github&utm_medium=bonus-list) | Kearney, NE | $18.00-$25.50/hr |  | Dec 29 |
 | **$2,000** | [CMA - Certified Medication Assistant - FT Evenings - Prairie View Gardens](https://nursingjobs.now/jobs/sanford-health/cma-certified-medication-assistant-ft-evenings-prairie-view-gardens?utm_source=github&utm_medium=bonus-list) | Kearney, NE | $18.50-$28.00/hr |  | Dec 28 |
 | **$2,000** | [Nursing Assistant Inpatient - Cardiac/Vascular/Thoracic](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-cardiac-vascular-thoracic?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $18.00-$24.00/hr |  | Dec 15 |
 | **$2,000** | [Nursing Assistant Inpatient - Cardiac/Vascular/Thoracic - PT](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-cardiac-vascular-thoracic-pt?utm_source=github&utm_medium=bonus-list) | Marshfield, WI | $18.00-$24.00/hr |  | Dec 15 |

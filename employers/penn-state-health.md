@@ -1,21 +1,22 @@
 ---
 title: "Penn State Health: Nurse Sign-On Bonuses (2027)"
-description: "61 open nursing jobs at Penn State Health with a sign-on bonus, up to $50,000. Updated every day."
+description: "60 open nursing jobs at Penn State Health with a sign-on bonus, up to $50,000. Updated every day."
 ---
 
 # Penn State Health: Nurse Sign-On Bonuses (2027)
 
-**61 open nursing jobs at Penn State Health state a sign-on bonus: $10,000 in the middle, $50,000 at most. Updated Dec 29, 2026.**
+**60 open nursing jobs at Penn State Health state a sign-on bonus: $10,000 in the middle, $50,000 at most. Updated Dec 30, 2026.**
 
 In Pennsylvania. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/employers/penn-state-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$50,000** | [Nurse Anesthetist - Anesthesiology (CRNA) 3-12 hr shifts](https://nursingjobs.now/jobs/penn-state-health/nurse-anesthetist-anesthesiology-crna-3-12-hr-shifts?utm_source=github&utm_medium=bonus-list) | Hershey, PA | $277,000-$361,000/yr |  | Nov 23 |
+| **$10,000** | [RN Registered Nurse - Perianesthesia](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-perianesthesia?utm_source=github&utm_medium=bonus-list) | Hershey, PA |  |  | Dec 29 |
 | **$10,000** | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Dec 28 |
 | **$10,000** | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=bonus-list) | Enola, PA |  |  | Dec 28 |
 | **$10,000** | [RN Registered Nurse - ICU](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-icu?utm_source=github&utm_medium=bonus-list) | Lancaster, PA |  |  | Dec 28 |
@@ -59,7 +60,6 @@ In Pennsylvania. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/
 | **$10,000** | [RN Registered Nurse Behavioral Health Inpatient Float - Resource Management Center](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-behavioral-health-inpatient-float-resource-management-center?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse Inpatient - 6 Orthopedics](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-6-orthopedics?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse Inpatient Neuro/Trauma - Medical Surgery](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-neuro-trauma-medical-surgery?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Nov 30 |
-| **$10,000** | [RN Registered Nurse - Perianesthesia](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-perianesthesia?utm_source=github&utm_medium=bonus-list) | Hershey, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse - Progressive Care](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-progressive-care?utm_source=github&utm_medium=bonus-list) | Reading, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse - ST Joe's Operating Room](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-st-joe-s-operating-room?utm_source=github&utm_medium=bonus-list) | Reading, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse Inpatient Float - Float Pool / ICU, AICU & CVICU Opportunities](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-float-float-pool-icu-aicu-cvicu-opportunities?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Nov 20 |
@@ -73,7 +73,6 @@ In Pennsylvania. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/
 | **$5,000** | [LPN Licensed Practical Nurse - Colonnade](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-colonnade?utm_source=github&utm_medium=bonus-list) | State College, PA |  |  | Dec 3 |
 | **$5,000** | [LPN Licensed Practical Nurse - Orthopedics General](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-orthopedics-general?utm_source=github&utm_medium=bonus-list) | Enola, PA | $23.81/hr |  | Nov 30 |
 | **$5,000** | [LPN Licensed Practical Nurse Clinic - South Family Medicine](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-clinic-south-family-medicine?utm_source=github&utm_medium=bonus-list) | Willow Street, PA |  |  | Nov 25 |
-| **$5,000** | [LPN Licensed Practical Nurse - Lancaster Pediatric Outpatient Center](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-lancaster-pediatric-outpatient-center?utm_source=github&utm_medium=bonus-list) | Lancaster, PA |  |  | Nov 25 |
 | **$5,000** | [LPN Licensed Practical Nurse Cumberland - Contingency Pool](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-cumberland-contingency-pool?utm_source=github&utm_medium=bonus-list) | Camp Hill, PA |  |  | Nov 23 |
 | **$5,000** | [LPN Licensed Practical Nurse Clinic - Lime Spring](https://nursingjobs.now/jobs/penn-state-health/lpn-licensed-practical-nurse-clinic-lime-spring?utm_source=github&utm_medium=bonus-list) | Lancaster, PA |  |  | Nov 17 |
 

@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Nevada (2027)"
-description: "16 open nurse jobs in Nevada with a sign-on bonus, $4,500 in the middle, by hospital and amount. Updated every day."
+description: "15 open nurse jobs in Nevada with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Nevada (2027)
 
-**16 open RN and LPN jobs in Nevada state a sign-on bonus, at 6 employers. The middle bonus is $4,500, and the largest is $15,000 (Universal Health Services). Updated Dec 29, 2026.**
+**15 open RN and LPN jobs in Nevada state a sign-on bonus, at 5 employers. The middle bonus is $5,000, and the largest is $15,000 (Universal Health Services). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Nevada, with filters](https://nursingjobs.now/sign-on-bonus-jobs/nevada?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -22,7 +22,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Universal Health Services](../employers/universal-health-services.md) | 6 | $7,500 | $15,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $4,000 | $10,000 |
 | [LifeCare Home Health](https://nursingjobs.now/employers/lifecare-home-health?utm_source=github&utm_medium=bonus-list) | 3 | $2,000 | $2,000 |
-| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 1 | $3,000 | $3,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 1 | $5,000 | $5,000 |
 | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 
@@ -50,7 +49,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$4,000** | [Call Center LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/call-center-lpn-home-health?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Las Vegas, NV | $20.00-$36.00/hr |  | Dec 14 |
 | **$4,000** | [LPN Allergy Injections](https://nursingjobs.now/jobs/unitedhealth-group/lpn-allergy-injections?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Henderson, NV | $20.00-$36.00/hr |  | Dec 10 |
 | **$4,000** | [Home Health Field LPN - Las Vegas, NV](https://nursingjobs.now/jobs/unitedhealth-group/home-health-field-lpn-las-vegas-nv?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Las Vegas, NV | $20-$36/hr |  | Nov 25 |
-| **$3,000** | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Athens, TN and 132 more |  |  | Dec 29 |
 | **$3,000** | [Registered Nurse - Primary Care](https://nursingjobs.now/jobs/premise-health/registered-nurse-primary-care?utm_source=github&utm_medium=bonus-list) | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | Elko, Nevada | $33.60-$42.00/hr |  | Dec 10 |
 | **$2,000** | [LPN - Licensed Practical Nurse - Home Health - FT - Southwest LV](https://nursingjobs.now/jobs/lifecare-home-health/lpn-licensed-practical-nurse-home-health-ft-southwest-lv?utm_source=github&utm_medium=bonus-list) | [LifeCare Home Health](https://nursingjobs.now/employers/lifecare-home-health?utm_source=github&utm_medium=bonus-list) | Las Vegas, NV |  |  | Dec 17 |
 | **$2,000** | [LPN - Licensed Practical Nurse - Home Health - FT](https://nursingjobs.now/jobs/lifecare-home-health/lpn-licensed-practical-nurse-home-health-ft?utm_source=github&utm_medium=bonus-list) | [LifeCare Home Health](https://nursingjobs.now/employers/lifecare-home-health?utm_source=github&utm_medium=bonus-list) | Las Vegas, NV |  |  | Dec 17 |

@@ -5,13 +5,13 @@ description: "30 open nursing jobs at Baptist Health (Jacksonville) with a sign-
 
 # Baptist Health (Jacksonville): Nurse Sign-On Bonuses (2027)
 
-**30 open nursing jobs at Baptist Health (Jacksonville) state a sign-on bonus: $4,375 in the middle, $10,000 at most. Updated Dec 29, 2026.**
+**30 open nursing jobs at Baptist Health (Jacksonville) state a sign-on bonus: $4,375 in the middle, $10,000 at most. Updated Dec 30, 2026.**
 
 In Florida. [Baptist Health (Jacksonville) on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-jacksonville?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@ In Florida. [Baptist Health (Jacksonville) on NursingJobs.Now](https://nursingjo
 | **$5,000** | [Registered Nurse, ICU Fulltime Nights, Baptist Clay](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-icu-fulltime-nights-baptist-clay?utm_source=github&utm_medium=bonus-list) | Baptist Clay, FL |  |  | Dec 11 |
 | **up to $5,000** | [Registered Nurse, Pediatric OR, Surgery Center, Days, Wolfson Children's Hospital](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-pediatric-or-surgery-center-days-wolfson-children-s-hospital?utm_source=github&utm_medium=bonus-list) | WCH, FL |  |  | Dec 10 |
 | **$5,000** | [Registered Nurse, NEW CVICU, Experienced ICU RN Nights, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-new-cvicu-experienced-icu-rn-nights-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Nov 24 |
+| **$3,750** | [Registered Nurse, Progressive Care, Full-time Nights, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-progressive-care-full-time-nights-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 29 |
 | **$3,750** | [Registered Nurse, Neuro PCU Nights, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-neuro-pcu-nights-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 23 |
 | **$3,750** | [Registered Nurse, PCU Days, Baptist Beaches](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-pcu-days-baptist-beaches?utm_source=github&utm_medium=bonus-list) | Jacksonville Beach, FL |  |  | Dec 10 |
 | **$3,750** | [Registered Nurse, Cardiac PCU Fulltime Nights, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-cardiac-pcu-fulltime-nights-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Nov 18 |
@@ -42,9 +43,8 @@ In Florida. [Baptist Health (Jacksonville) on NursingJobs.Now](https://nursingjo
 | **$1,250** | [Registered Nurse, Neuro PCU Part-time Days, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-neuro-pcu-part-time-days-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 23 |
 | **$1,000** | [Licensed Practical Nurse, Internal Medicine Group, Baptist Baymeadows](https://nursingjobs.now/jobs/baptist-health-jacksonville/licensed-practical-nurse-internal-medicine-group-baptist-baymeadows?utm_source=github&utm_medium=bonus-list) | FL |  |  | Dec 28 |
 | **up to $750** | [Certified Nursing Assistant, Cardiac Med/Surg, Nights, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-cardiac-med-surg-nights-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 28 |
-| **up to $500** | [Certified Nursing Assistant, Med/Surg, Baptist Beaches](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-med-surg-baptist-beaches?utm_source=github&utm_medium=bonus-list) | Jacksonville Beach, FL |  |  | Dec 28 |
+| **up to $500** | [Certified Nursing Assistant, Med/Surg, Full-Time Days, Baptist Beaches](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-med-surg-full-time-days-baptist-beaches?utm_source=github&utm_medium=bonus-list) | Jacksonville Beach, FL |  |  | Dec 28 |
 | **up to $500** | [Certified Nursing Assistant, Med, Surg, Full-Time, Days, Urology/Nephrology, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-med-surg-full-time-days-urology-nephrology-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 21 |
-| **up to $500** | [Certified Nursing Assistant, Discharge Lounge, Baptist South](https://nursingjobs.now/jobs/baptist-health-jacksonville/certified-nursing-assistant-discharge-lounge-baptist-south?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 8 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

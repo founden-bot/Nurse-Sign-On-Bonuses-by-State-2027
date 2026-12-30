@@ -5,13 +5,13 @@ description: "76 open nursing jobs at Guthrie with a sign-on bonus, up to $50,00
 
 # Guthrie: Nurse Sign-On Bonuses (2027)
 
-**76 open nursing jobs at Guthrie state a sign-on bonus: $25,000 in the middle, up to $50,000 at most. Updated Dec 29, 2026.**
+**76 open nursing jobs at Guthrie state a sign-on bonus: $20,000 in the middle, up to $50,000 at most. Updated Dec 30, 2026.**
 
 In New York, Pennsylvania. [Guthrie on NursingJobs.Now](https://nursingjobs.now/employers/guthrie?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -47,13 +47,13 @@ In New York, Pennsylvania. [Guthrie on NursingJobs.Now](https://nursingjobs.now/
 | **$25,000** | [RN - Occupational Health - FT](https://nursingjobs.now/jobs/guthrie/rn-occupational-health-ft?utm_source=github&utm_medium=bonus-list) | Corning, NY and 2 more | $34.25-$46.16/hr |  | Dec 1 |
 | **$25,000** | [Supv, Pulse Ctr Clinical RN - Pulse Center - Full Time](https://nursingjobs.now/jobs/guthrie/supv-pulse-ctr-clinical-rn-pulse-center-full-time?utm_source=github&utm_medium=bonus-list) | Sayre, PA |  |  | Dec 1 |
 | **$25,000** | [RN - Internal Medicine Office - FT](https://nursingjobs.now/jobs/guthrie/rn-internal-medicine-office-ft?utm_source=github&utm_medium=bonus-list) | Binghamton, NY | $34.25-$46.16/hr |  | Dec 1 |
-| **$25,000** | [RN - Float Pool - Days](https://nursingjobs.now/jobs/guthrie/rn-float-pool-days?utm_source=github&utm_medium=bonus-list) | Sayre, PA |  |  | Nov 30 |
 | **$25,000** | [Virtual Acute Care Registered Nurse - Full Time - nights](https://nursingjobs.now/jobs/guthrie/virtual-acute-care-registered-nurse-full-time-nights?utm_source=github&utm_medium=bonus-list) | Big Flats, NY | $40.00-$54.12/hr |  | Nov 30 |
 | **$25,000** | [Registered Nurse - Acute Care - Full Time, Nights](https://nursingjobs.now/jobs/guthrie/registered-nurse-acute-care-full-time-nights?utm_source=github&utm_medium=bonus-list) | Cortland, NY and 2 more |  |  | Nov 30 |
 | **$25,000** | [Registered Nurse - Full Time - Nights - Acute Care 2W](https://nursingjobs.now/jobs/guthrie/registered-nurse-full-time-nights-acute-care-2w?utm_source=github&utm_medium=bonus-list) | Corning, NY | $38.34-$54.80/hr |  | Nov 30 |
 | **$25,000** | [Hospice RN - Case Manager](https://nursingjobs.now/jobs/guthrie/hospice-rn-case-manager?utm_source=github&utm_medium=bonus-list) | Vestal, NY | $39.00-$54.12/hr |  | Nov 25 |
 | **$25,000** | [Virtual Critical Care Registered Nurse - Pulse Center - Full Time - nights](https://nursingjobs.now/jobs/guthrie/virtual-critical-care-registered-nurse-pulse-center-full-time-nights?utm_source=github&utm_medium=bonus-list) | Big Flats, NY | $40.00-$54.12/hr |  | Nov 24 |
 | **$25,000** | [Endoscopy RN - Gastroenterology Clinic](https://nursingjobs.now/jobs/guthrie/endoscopy-rn-gastroenterology-clinic?utm_source=github&utm_medium=bonus-list) | Ithaca, NY | $37.50-$46.16/hr |  | Nov 20 |
+| **up to $15,000** | [Licensed Practical Nurse- Nursing Unit 2 West - Full Time](https://nursingjobs.now/jobs/guthrie/licensed-practical-nurse-nursing-unit-2-west-full-time?utm_source=github&utm_medium=bonus-list) | Corning, NY | $27.58-$40.58/hr |  | Dec 29 |
 | **up to $15,000** | [LPN Licensed Practical Nurse - Acute Care (Medical/Surgical 2S) - Full Time](https://nursingjobs.now/jobs/guthrie/lpn-licensed-practical-nurse-acute-care-medical-surgical-2s-full-time?utm_source=github&utm_medium=bonus-list) | Cortland, NY | $27-$39.27/hr |  | Dec 22 |
 | **up to $15,000** | [LPN Licensed Practical Nurse - RCF (Resident Care Facility) - Full Time](https://nursingjobs.now/jobs/guthrie/lpn-licensed-practical-nurse-rcf-resident-care-facility-full-time?utm_source=github&utm_medium=bonus-list) | Cortland, NY | $27.00-$39.27/hr |  | Dec 22 |
 | **up to $15,000** | [Licensed Practical Nurse - Endocrinology - Full Time](https://nursingjobs.now/jobs/guthrie/licensed-practical-nurse-endocrinology-full-time?utm_source=github&utm_medium=bonus-list) | Big Flats, NY | $22.24-$34.70/hr |  | Dec 21 |

@@ -5,21 +5,21 @@ description: "32 open nursing jobs at Empire Care Centers. with a sign-on bonus,
 
 # Empire Care Centers.: Nurse Sign-On Bonuses (2027)
 
-**32 open nursing jobs at Empire Care Centers. state a sign-on bonus: $5,000 in the middle, $7,500 at most. Updated Dec 29, 2026.**
+**32 open nursing jobs at Empire Care Centers. state a sign-on bonus: $5,000 in the middle, $7,500 at most. Updated Dec 30, 2026.**
 
 In Florida, Georgia. [Empire Care Centers. on NursingJobs.Now](https://nursingjobs.now/employers/empire-care-centers?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$7,500** | [LPN](https://nursingjobs.now/jobs/empire-care-centers/lpn?utm_source=github&utm_medium=bonus-list) | Atlanta, GA and 2 more |  |  | Dec 23 |
+| **$5,000** | [Registered Nurses (RN) or Licensed Practical Nurse (LPN) 7pm to 7am](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-or-licensed-practical-nurse-lpn-7pm-to-7am?utm_source=github&utm_medium=bonus-list) | Atlanta, GA and 1 more |  |  | Dec 29 |
 | **$5,000** | [Registered Nurses (RN) or Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-or-licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | Austell, GA and 1 more |  |  | Dec 26 |
 | **$5,000** | [Registered Nurses (RN) & Licensed Practical Nurse (LPN) - $5,000 Sign-On Bonus Full-time Only!](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-licensed-practical-nurse-lpn-5-000-sign-on-bonus-full-time-only?utm_source=github&utm_medium=bonus-list) | Jackson, GA and 1 more | $32-$48/hr |  | Dec 23 |
 | **$5,000** | [Registered Nurses (RN) or Licensed Practical Nurse (LPN) 7am to 7pm](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-or-licensed-practical-nurse-lpn-7am-to-7pm?utm_source=github&utm_medium=bonus-list) | Jackson, GA and 1 more | $32-$48/hr |  | Dec 23 |
-| **$5,000** | [Registered Nurses (RN) or Licensed Practical Nurse (LPN) 7pm to 7am](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-or-licensed-practical-nurse-lpn-7pm-to-7am?utm_source=github&utm_medium=bonus-list) | Atlanta, GA and 1 more | $32-$48/hr |  | Dec 23 |
 | **$5,000** | [RN](https://nursingjobs.now/jobs/empire-care-centers/rn?utm_source=github&utm_medium=bonus-list) | Atlanta, GA | $35-$45/hr |  | Dec 23 |
 | **$5,000** | [Registered Nurses (RN) and Licensed Practical Nurses (LPN)](https://nursingjobs.now/jobs/empire-care-centers/registered-nurses-rn-and-licensed-practical-nurses-lpn?utm_source=github&utm_medium=bonus-list) | Riverdale, GA |  |  | Dec 23 |
 | **$5,000** | [RN or LPN 3PM to 11PM](https://nursingjobs.now/jobs/empire-care-centers/rn-or-lpn-3pm-to-11pm?utm_source=github&utm_medium=bonus-list) | Austell, GA |  |  | Dec 17 |

@@ -5,17 +5,17 @@ description: "10 open nursing jobs at State of South Carolina (Public Health & S
 
 # State of South Carolina (Public Health & State Facilities): Nurse Sign-On Bonuses (2027)
 
-**10 open nursing jobs at State of South Carolina (Public Health & State Facilities) state a sign-on bonus: $3,000 in the middle, $3,000 at most. Updated Dec 29, 2026.**
+**10 open nursing jobs at State of South Carolina (Public Health & State Facilities) state a sign-on bonus: $3,000 in the middle, $3,000 at most. Updated Dec 30, 2026.**
 
 In South Carolina. [State of South Carolina (Public Health & State Facilities) on NursingJobs.Now](https://nursingjobs.now/employers/south-carolina-state-nursing?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
-| **$3,000** | [Licensed Practical Nurse (LPN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/licensed-practical-nurse-lpn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | Richland County, SC | $52,000-$57,396/yr |  | Dec 22 |
+| **$3,000** | [Licensed Practical Nurse (LPN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/licensed-practical-nurse-lpn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | Richland County, SC | $52,000-$57,396/yr |  | Dec 25 |
 | **$3,000** | [Registered Nurse (RN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | Richland County, SC | $77,500-$85,543/yr |  | Dec 22 |
 | **$3,000** | [Registered Nurse (RN) 3rd Shift: OIDD - Saleeby](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-3rd-shift-oidd-saleeby?utm_source=github&utm_medium=bonus-list) | Darlington County, SC | $61,914-$105,264/yr |  | Dec 11 |
 | **$3,000** | [Registered Nurse (RN) 2nd Shift: OIDD - Saleeby](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-2nd-shift-oidd-saleeby?utm_source=github&utm_medium=bonus-list) | Darlington County, SC | $61,914-$105,264/yr |  | Dec 11 |

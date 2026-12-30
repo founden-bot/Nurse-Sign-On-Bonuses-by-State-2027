@@ -1,20 +1,21 @@
 ---
 title: "Western Missouri Medical Center: Nurse Sign-On Bonuses (2027)"
-description: "11 open nursing jobs at Western Missouri Medical Center with a sign-on bonus, up to $20,000. Updated every day."
+description: "12 open nursing jobs at Western Missouri Medical Center with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Western Missouri Medical Center: Nurse Sign-On Bonuses (2027)
 
-**11 open nursing jobs at Western Missouri Medical Center state a sign-on bonus: $20,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**12 open nursing jobs at Western Missouri Medical Center state a sign-on bonus: $20,000 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Missouri. [Western Missouri Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/western-missouri-medical-center?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **$20,000** | [ED Charge Nurse (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-charge-nurse-nights?utm_source=github&utm_medium=bonus-list) | Warrensburg, MO |  |  | Dec 29 |
 | **$20,000** | [ICU Registered Nurse (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/icu-registered-nurse-nights?utm_source=github&utm_medium=bonus-list) | Warrensburg, MO |  |  | Dec 17 |
 | **$20,000** | [ED RN (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-rn-nights?utm_source=github&utm_medium=bonus-list) | Warrensburg, MO |  |  | Dec 10 |
 | **$20,000** | [ED RN (Midshift)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-rn-midshift?utm_source=github&utm_medium=bonus-list) | Warrensburg, MO |  |  | Dec 10 |

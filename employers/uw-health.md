@@ -5,13 +5,13 @@ description: "13 open nursing jobs at UW Health with a sign-on bonus, up to $75,
 
 # UW Health: Nurse Sign-On Bonuses (2027)
 
-**13 open nursing jobs at UW Health state a sign-on bonus: $2,700 in the middle, $75,000 at most. Updated Dec 29, 2026.**
+**13 open nursing jobs at UW Health state a sign-on bonus: $2,700 in the middle, $75,000 at most. Updated Dec 30, 2026.**
 
 In Illinois, Wisconsin. [UW Health on NursingJobs.Now](https://nursingjobs.now/employers/uw-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|

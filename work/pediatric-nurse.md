@@ -1,32 +1,33 @@
 ---
 title: "Peds nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "42 open Peds nurse jobs with a sign-on bonus, $8,750 in the middle, by employer and amount. Updated every day."
+description: "42 open Peds nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Peds nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**42 open jobs state a sign-on bonus, at 21 employers. The middle bonus is $8,750, half are between $5,000 and $10,000. Updated Dec 29, 2026.**
+**42 open jobs state a sign-on bonus, at 22 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 30, 2026.**
 
 [Peds nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/pediatric-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Pediatric Home Service](../employers/pediatric-home-service.md) | 6 | $5,000 | $5,000 |
-| [BAYADA Home Health Care](../employers/bayada.md) | 5 | $5,000 | $6,000 |
 | [Boys Town](../employers/boys-town.md) | 5 | $10,000 | $10,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 5 | $10,000 | up to $10,000 |
+| [BAYADA Home Health Care](../employers/bayada.md) | 4 | $5,000 | $6,000 |
 | [Avera Health](../employers/avera-health.md) | 3 | $10,000 | $10,000 |
 | [Bronson Healthcare](../employers/bronson-healthcare.md) | 2 | $11,250 | up to $20,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 2 | $11,250 | $15,000 |
 | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
 | [Bassett Healthcare Network](../employers/bassett-healthcare-network.md) | 1 | $20,000 | $20,000 |
 | [Beacon Health System](../employers/beacon-health-system.md) | 1 | $2,500 | $2,500 |
+| [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [CGH Medical Center](../employers/cgh-medical-center.md) | 1 | $15,000 | $15,000 |
 | [Care Options for Kids](https://nursingjobs.now/employers/care-options-for-kids?utm_source=github&utm_medium=bonus-list) | 1 | $1,000 | $1,000 |
 | [ChristianaCare](../employers/christianacare.md) | 1 | $20,000 | $20,000 |
@@ -50,6 +51,7 @@ description: "42 open Peds nurse jobs with a sign-on bonus, $8,750 in the middle
 | **up to $20,000** | [Registered Nurse ( RN ) - Pediatrics Unit ( Peds ) - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-pediatrics-unit-peds-bronson-methodist-hospital-full-time-part-time?utm_source=github&utm_medium=bonus-list) | [Bronson Healthcare](../employers/bronson-healthcare.md) | MI |  |  | Nov 19 |
 | **$15,000** | [Registered Nurse (RN) Pediatric](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pediatric?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Las Cruces, NM |  |  | Dec 10 |
 | **$15,000** | [RN, Surgical/Peds-$$](https://nursingjobs.now/jobs/cgh-medical-center/rn-surgical-peds?utm_source=github&utm_medium=bonus-list) | [CGH Medical Center](../employers/cgh-medical-center.md) | IL | $33.66-$50.49/hr |  | Nov 30 |
+| **$10,000** | [RN Staff - Adolescent Unit FT Day Shift](https://nursingjobs.now/jobs/brattleboro-retreat/rn-staff-adolescent-unit-ft-day-shift?utm_source=github&utm_medium=bonus-list) | [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | Brattleboro, VT | $40.56-$61.59/hr |  | Dec 29 |
 | **$10,000** | [Registered Nurse FT Nights - Pediatric Surgical Unit](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-nights-pediatric-surgical-unit?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 28 |
 | **$10,000** | [Registered Nurse (RN) / Pediatric Cardiology](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-cardiology?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $29.50-$44.25/hr |  | Dec 28 |
 | **$10,000** | [Registered Nurse (RN), Specialty Float (Allergy and Pediatric Ophthalmology)](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-specialty-float-allergy-and-pediatric-ophthalmology?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 22 |
@@ -82,7 +84,6 @@ description: "42 open Peds nurse jobs with a sign-on bonus, $8,750 in the middle
 | **$2,500** | [Pediatric Specialty Registered Nurse](https://nursingjobs.now/jobs/beacon-health-system/pediatric-specialty-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | South Bend, IN |  |  | Dec 4 |
 | **up to $2,500** | [Clinic RN - Part time, 24 hrs/wk - Bronson Pediatrics - Stadium Dr., Kalamazoo](https://nursingjobs.now/jobs/bronson-healthcare/clinic-rn-part-time-24-hrs-wk-bronson-pediatrics-stadium-dr-kalamazoo?utm_source=github&utm_medium=bonus-list) | [Bronson Healthcare](../employers/bronson-healthcare.md) | MI |  |  | Nov 25 |
 | **$1,500** | [Pediatric Registered Nurse (RN) Part Time $1500 Sign on Bonus](https://nursingjobs.now/jobs/agape-care-group/pediatric-registered-nurse-rn-part-time-1500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 8 |
-| **$1,000** | [RN - Pediatric Nurse](https://nursingjobs.now/jobs/bayada/rn-pediatric-nurse?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Philadelphia, PA and 3 more |  |  | Dec 18 |
 | **$1,000** | [Registered Nurse (Pediatric) - $1000 SIGN-ON BONUS - Trach/Vent](https://nursingjobs.now/jobs/care-options-for-kids/registered-nurse-pediatric-1000-sign-on-bonus-trach-vent?utm_source=github&utm_medium=bonus-list) | [Care Options for Kids](https://nursingjobs.now/employers/care-options-for-kids?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL | $31.00-$35.00/hr |  | Dec 18 |
 | **$1,000** | [Pediatric Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Maxim Healthcare Services](../employers/maxim-healthcare-services.md) | Rockford, IL | $35-$38/hr |  | Dec 5 |
 

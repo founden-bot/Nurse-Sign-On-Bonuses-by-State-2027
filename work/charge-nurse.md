@@ -1,17 +1,17 @@
 ---
 title: "Charge nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "50 open Charge nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Charge nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**52 open jobs state a sign-on bonus, at 35 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 29, 2026.**
+**50 open jobs state a sign-on bonus, at 35 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 30, 2026.**
 
 [Charge nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/charge-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,11 +20,10 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | [Caraday Healthcare](../employers/caraday-healthcare.md) | 5 | $3,000 | $6,000 |
 | [AdventHealth](../employers/adventhealth.md) | 4 | $12,500 | $20,000 |
 | [Piedmont Healthcare](../employers/piedmont-healthcare.md) | 4 | $12,500 | up to $15,000 |
-| [TriHealth](../employers/trihealth.md) | 4 | $3,750 | $5,000 |
+| [TriHealth](../employers/trihealth.md) | 3 | $2,500 | $5,000 |
 | [CGH Medical Center](../employers/cgh-medical-center.md) | 2 | $15,000 | $15,000 |
 | [Freeman Health System](../employers/freeman-health-system.md) | 2 | $10,000 | $10,000 |
-| [Mercy](../employers/mercy.md) | 2 | $10,000 | $10,000 |
-| [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,500 |
+| [Western Missouri Medical Center](../employers/western-missouri-medical-center.md) | 2 | $20,000 | $20,000 |
 | [Alaska Native Tribal Health Consortium](../employers/alaska-native-tribal-health-consortium.md) | 1 | $10,000 | $10,000 |
 | [Ardent Health](../employers/ardent-health.md) | 1 | $15,000 | up to $15,000 |
 | [BJC HealthCare](../employers/bjc-healthcare.md) | 1 | $15,000 | up to $15,000 |
@@ -42,6 +41,8 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | [LifePoint Health](../employers/lifepoint-health.md) | 1 | $15,000 | $15,000 |
 | [MU Health Care](../employers/mu-health-care.md) | 1 | $20,000 | $20,000 |
 | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | 1 | $15,000 | $15,000 |
+| [Mercy](../employers/mercy.md) | 1 | $10,000 | $10,000 |
+| [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [PACS Group](../employers/pacs-group.md) | 1 | $3,000 | $3,000 |
 | [PrimeCare Medical](https://nursingjobs.now/employers/primecare-medical?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | $15,000 |
 | [Proliance Surgeons](https://nursingjobs.now/employers/proliance-surgeons?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | $7,500 |
@@ -50,7 +51,6 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | [The Orchards at Big Rapids](https://nursingjobs.now/employers/the-orchards-at-big-rapids?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | $7,500 |
 | [Upson Regional Medical Center](https://nursingjobs.now/employers/upson-regional-medical-center?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | $15,000 |
 | [Wellstar Health System](../employers/wellstar-health-system.md) | 1 | $15,000 | $15,000 |
-| [Western Missouri Medical Center](../employers/western-missouri-medical-center.md) | 1 | $20,000 | $20,000 |
 | [Winfield Senior Living](https://nursingjobs.now/employers/winfield-senior-living?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 
 ## The jobs, the largest bonus first
@@ -58,6 +58,7 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **up to $25,000** | [ICU Charge RN](https://nursingjobs.now/jobs/commonspirit-health/icu-charge-rn?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Sherwood, AR | $37.45-$49.09/hr |  | Nov 24 |
+| **$20,000** | [ED Charge Nurse (Nights)](https://nursingjobs.now/jobs/western-missouri-medical-center/ed-charge-nurse-nights?utm_source=github&utm_medium=bonus-list) | [Western Missouri Medical Center](../employers/western-missouri-medical-center.md) | Warrensburg, MO |  |  | Dec 29 |
 | **$20,000** | [Charge Nurse Ortho FT Nights](https://nursingjobs.now/jobs/adventhealth/charge-nurse-ortho-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $35.39-$65.82/hr |  | Dec 10 |
 | **$20,000** | [Emergency Room Charge RN](https://nursingjobs.now/jobs/chs-community-health-systems/emergency-room-charge-rn?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Las Cruces, NM |  |  | Dec 8 |
 | **$20,000** | [Registered Nurse (RN), Core Charge - Missouri Orthopaedic Institute, In-Patient - Week day nights](https://nursingjobs.now/jobs/mu-health-care/registered-nurse-rn-core-charge-missouri-orthopaedic-institute-in-patient-week-day-nights?utm_source=github&utm_medium=bonus-list) | [MU Health Care](../employers/mu-health-care.md) | Columbia, MO | $36.46-$51.02/hr |  | Dec 1 |
@@ -78,7 +79,6 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | **$10,000** | [Charge Nurse - PICU - $10,000 Sign On](https://nursingjobs.now/jobs/alaska-native-tribal-health-consortium/charge-nurse-picu-10-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Alaska Native Tribal Health Consortium](../employers/alaska-native-tribal-health-consortium.md) | Anchorage, AK |  |  | Dec 21 |
 | **$10,000** | [RN Charge / Behavioral Health / Freeman Springdale / Full - Time Days](https://nursingjobs.now/jobs/freeman-health-system/rn-charge-behavioral-health-freeman-springdale-full-time-days?utm_source=github&utm_medium=bonus-list) | [Freeman Health System](../employers/freeman-health-system.md) | MO |  |  | Dec 18 |
 | **$10,000** | [RN Charge / Behavioral Health / Freeman Springdale / Full - Time Nights](https://nursingjobs.now/jobs/freeman-health-system/rn-charge-behavioral-health-freeman-springdale-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Freeman Health System](../employers/freeman-health-system.md) | MO |  |  | Dec 18 |
-| **$10,000** | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Dec 18 |
 | **$10,000** | [Charge Nurse - ICU, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/charge-nurse-icu-nights?utm_source=github&utm_medium=bonus-list) | [Piedmont Healthcare](../employers/piedmont-healthcare.md) | Fayetteville, GA and 1 more |  |  | Dec 17 |
 | **$10,000** | [Charge Nurse (RN) - Preop/PACU](https://nursingjobs.now/jobs/adventhealth/charge-nurse-rn-preop-pacu?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $35.39-$65.82/hr |  | Dec 17 |
 | **$10,000** | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Dec 17 |
@@ -95,10 +95,9 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | **$6,000** | [RN Charge Nurse $6k Sign On Bonus for Full-Time](https://nursingjobs.now/jobs/caraday-healthcare/rn-charge-nurse-6k-sign-on-bonus-for-full-time?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | San Angelo, TX |  |  | Dec 17 |
 | **up to $5,000** | [Charge RN - Cardiac/Tele, Days](https://nursingjobs.now/jobs/piedmont-healthcare/charge-rn-cardiac-tele-days?utm_source=github&utm_medium=bonus-list) | [Piedmont Healthcare](../employers/piedmont-healthcare.md) | Macon, GA |  |  | Dec 17 |
 | **$5,000** | [Registered Nurse (RN) Charge $5,000 Sign on Bonus](https://nursingjobs.now/jobs/golden-hill-nursing-and-rehabilitation-center/registered-nurse-rn-charge-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Golden Hill Nursing and Rehabilitation Center](https://nursingjobs.now/employers/golden-hill-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Kingston, NY | $38-$47/hr |  | Dec 10 |
-| **$5,000** | [Charge Nurse - Main OR/Surgery](https://nursingjobs.now/jobs/trihealth/charge-nurse-main-or-surgery?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Montgomery, OH | $11/hr |  | Nov 25 |
 | **$5,000** | [Charge Nurse (RN) - Med Surg Urology](https://nursingjobs.now/jobs/trihealth/charge-nurse-rn-med-surg-urology?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Montgomery, OH |  |  | Nov 25 |
 | **$5,000** | [Charge Nurse Behavioral Health NH - $5,000 SIGN ON BONUS](https://nursingjobs.now/jobs/childrens-of-alabama/charge-nurse-behavioral-health-nh-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Children's of Alabama](https://nursingjobs.now/employers/childrens-of-alabama?utm_source=github&utm_medium=bonus-list) | Birmingham, AL |  |  | Nov 20 |
-| **$3,000** | [RN Registered Nurse Charge Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-charge-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Corpus Christi, TX and 1 more |  |  | Dec 22 |
+| **$3,000** | [RN Registered Nurse Charge Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-charge-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Corpus Christi, TX |  |  | Dec 22 |
 | **$3,000** | [RN Charge Nurse $3,000 Sign on Bonus](https://nursingjobs.now/jobs/caraday-healthcare/rn-charge-nurse-3-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | Round Rock, TX | $37-$41/hr |  | Dec 17 |
 | **$3,000** | [RN Charge Nurse Full Time (6am-6pm) $3,000 Sign on Bonus](https://nursingjobs.now/jobs/caraday-healthcare/rn-charge-nurse-full-time-6am-6pm-3-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | Round Rock, TX | $37-$41/hr |  | Dec 17 |
 | **$3,000** | [RN Charge Nurse (DOUBLE WEEKENDS) SAT/SUN 7A-11P $3K SIGN ON BONUS!](https://nursingjobs.now/jobs/caraday-healthcare/rn-charge-nurse-double-weekends-sat-sun-7a-11p-3k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | San Antonio, TX |  |  | Dec 14 |
@@ -107,7 +106,6 @@ description: "52 open Charge nurse jobs with a sign-on bonus, $10,000 in the mid
 | **$2,500** | [Charge Nurse -Clinical Decision Unit](https://nursingjobs.now/jobs/trihealth/charge-nurse-clinical-decision-unit?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Montgomery, OH |  |  | Dec 11 |
 | **$2,500** | [Charge Nurse - Med Surg Urology](https://nursingjobs.now/jobs/trihealth/charge-nurse-med-surg-urology?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Montgomery, OH |  | 12 months | Nov 25 |
 | **$2,500** | [Charge Nurse (RN or LVN) / All Shifts](https://nursingjobs.now/jobs/outfield-healthcare-partners/charge-nurse-rn-or-lvn-all-shifts?utm_source=github&utm_medium=bonus-list) | [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | Phoenix, AZ | $27-$40/hr |  | Nov 18 |
-| **$1,500** | [Charge Nurse (RN or LPN)](https://nursingjobs.now/jobs/outfield-healthcare-partners/charge-nurse-rn-or-lpn?utm_source=github&utm_medium=bonus-list) | [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | Independence, MO and 1 more |  |  | Nov 16 |
 | **$500** | [Charge Nurse - (RN, LPN, or CMA) - CCBHC clinic](https://nursingjobs.now/jobs/family-health-services/charge-nurse-rn-lpn-or-cma-ccbhc-clinic?utm_source=github&utm_medium=bonus-list) | [Family Health Services](../employers/family-health-services.md) | Twin Falls, ID |  |  | Dec 7 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

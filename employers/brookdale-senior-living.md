@@ -1,17 +1,17 @@
 ---
 title: "Brookdale Senior Living: Nurse Sign-On Bonuses (2027)"
-description: "21 open nursing jobs at Brookdale Senior Living with a sign-on bonus, up to $5,000. Updated every day."
+description: "24 open nursing jobs at Brookdale Senior Living with a sign-on bonus, up to $5,000. Updated every day."
 ---
 
 # Brookdale Senior Living: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at Brookdale Senior Living state a sign-on bonus: $1,500 in the middle, $5,000 at most. Updated Dec 29, 2026.**
+**24 open nursing jobs at Brookdale Senior Living state a sign-on bonus: $2,000 in the middle, $5,000 at most. Updated Dec 30, 2026.**
 
 In Arizona, Colorado, Florida, Kansas, Louisiana, New Jersey, New Mexico, New York, North Carolina, Pennsylvania, Rhode Island, South Carolina, Tennessee. [Brookdale Senior Living on NursingJobs.Now](https://nursingjobs.now/employers/brookdale-senior-living?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -23,6 +23,9 @@ In Arizona, Colorado, Florida, Kansas, Louisiana, New Jersey, New Mexico, New Yo
 | **$2,500** | [RN \* $2500 Sign On Bonus \* NOC Shift Full Time](https://nursingjobs.now/jobs/brookdale-senior-living/rn-2500-sign-on-bonus-noc-shift-full-time?utm_source=github&utm_medium=bonus-list) | Greenwood Village, CO |  |  | Dec 18 |
 | **$2,500** | [LPN Supervisor-Sign on Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-supervisor-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Lakeland, FL and 1 more |  |  | Dec 9 |
 | **up to $2,500** | [RAI Coordinator RN - Up To $2500 Signon](https://nursingjobs.now/jobs/brookdale-senior-living/rai-coordinator-rn-up-to-2500-signon?utm_source=github&utm_medium=bonus-list) | Greenwood Village, CO |  |  | Dec 7 |
+| **$2,500** | [LPN - Multiple Shifts - $2500 Sign-On Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-multiple-shifts-2500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Overland Park, KS |  |  | Nov 19 |
+| **$2,500** | [RN - Multiple Shifts - $2500 Sign-On Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/rn-multiple-shifts-2500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Overland Park, KS |  |  | Nov 19 |
+| **$2,500** | [LPN Senior LIving](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-senior-living?utm_source=github&utm_medium=bonus-list) | Sarasota, FL |  |  | Nov 18 |
 | **up to $2,000** | [CNA - Up to $2000 Signon Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/cna-up-to-2000-signon-bonus?utm_source=github&utm_medium=bonus-list) | Shawnee, KS |  |  | Dec 16 |
 | **up to $2,000** | [LPN Multiple Shifts - Up to $2000 Signon Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-multiple-shifts-up-to-2000-signon-bonus?utm_source=github&utm_medium=bonus-list) | Shawnee, KS |  |  | Nov 20 |
 | **$1,500** | [LPN or LVN -$1500 Sign On Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/lpn-or-lvn-1500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Kingsport, TN |  |  | Dec 4 |

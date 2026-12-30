@@ -1,23 +1,23 @@
 ---
 title: "Home health RN Sign-On Bonus Jobs by Hospital (2027)"
-description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the middle, by employer and amount. Updated every day."
+description: "116 open Home health RN jobs with a sign-on bonus, $7,500 in the middle, by employer and amount. Updated every day."
 ---
 
 # Home health RN Sign-On Bonus Jobs by Hospital (2027)
 
-**115 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $7,500, half are between $5,000 and $10,000. Updated Dec 29, 2026.**
+**116 open jobs state a sign-on bonus, at 43 employers. The middle bonus is $7,500, half are between $5,000 and $10,000. Updated Dec 30, 2026.**
 
 [Home health RN jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/home-health-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [BAYADA Home Health Care](../employers/bayada.md) | 12 | $2,750 | $7,500 |
+| [BAYADA Home Health Care](../employers/bayada.md) | 14 | $3,250 | $7,500 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 12 | $10,000 | $20,000 |
 | [Trinity Health](../employers/trinity-health.md) | 11 | $10,000 | $15,000 |
 | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | 10 | $25,000 | $25,000 |
@@ -42,7 +42,6 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | [BJC HealthCare](../employers/bjc-healthcare.md) | 1 | $15,000 | $15,000 |
 | [CoxHealth](../employers/coxhealth.md) | 1 | $4,000 | up to $4,000 |
 | [Deer Meadows](https://nursingjobs.now/employers/deer-meadows?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
-| [Empath Health](https://nursingjobs.now/employers/empath-health?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Erickson Senior Living](../employers/erickson-senior-living.md) | 1 | $5,000 | $5,000 |
 | [Essentia Health](../employers/essentia-health.md) | 1 | $7,500 | up to $7,500 |
 | [EvergreenHealth](https://nursingjobs.now/employers/evergreenhealth?utm_source=github&utm_medium=bonus-list) | 1 | $10,500 | up to $10,500 |
@@ -57,6 +56,7 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | [Oswego Health](../employers/oswego-health.md) | 1 | $5,000 | $5,000 |
 | [Riverside Health](../employers/riverside-health.md) | 1 | $10,000 | $10,000 |
 | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | 1 | $10,000 | $10,000 |
+| [Tanner Health](../employers/tanner-health.md) | 1 | $10,000 | $10,000 |
 
 ## The jobs, the largest bonus first
 
@@ -121,12 +121,16 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | **$7,500** | [Registered Nurse (RN), PT Days, Home Health - Southern Maryland](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-pt-days-home-health-southern-maryland?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Waldorf, MD | $37.00-$55.00/hr |  | Dec 7 |
 | **$7,500** | [Registered Nurse (RN), Weekend Day Shift (EWCO), Home Health - Rockville](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-weekend-day-shift-ewco-home-health-rockville?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Rockville, MD | $37.00-$55.00/hr |  | Dec 7 |
 | **$7,500** | [Registered Nurse (RN), Weekend Day Shift (EWCO), Home Health - Silver Spring](https://nursingjobs.now/jobs/adventist-healthcare/registered-nurse-rn-weekend-day-shift-ewco-home-health-silver-spring?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Silver Spring, MD | $34.58-$55/hr |  | Dec 7 |
+| **$5,000** | [Registered Nurse, (RN) - Home Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-visits?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Monroe, NC and 1 more |  |  | Dec 29 |
+| **$5,000** | [Registered Nurse, (RN) - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health-visits?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Charlotte, NC and 2 more | $53-$63/hr |  | Dec 29 |
+| **$5,000** | [Registered Nurse, (RN) - Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Huntersville, NC and 13 more |  |  | Dec 29 |
+| **$5,000** | [Field RN - Home Care](https://nursingjobs.now/jobs/associated-home-care/field-rn-home-care?utm_source=github&utm_medium=bonus-list) | [Associated Home Care](https://nursingjobs.now/employers/associated-home-care?utm_source=github&utm_medium=bonus-list) | Fall River, MA and 9 more | $40-$49/hr |  | Dec 29 |
+| **$5,000** | [Full-Time Field RN - Home Care](https://nursingjobs.now/jobs/associated-home-care/full-time-field-rn-home-care?utm_source=github&utm_medium=bonus-list) | [Associated Home Care](https://nursingjobs.now/employers/associated-home-care?utm_source=github&utm_medium=bonus-list) | Greenfield, MA and 1 more | $40-$49/hr |  | Dec 29 |
 | **$5,000** | [Registered Nurse - Home Health Visits RN](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits-rn?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Brockton, MA | $60.00-$65.00/hr |  | Dec 22 |
 | **$5,000** | [Private Duty Home Care - RN](https://nursingjobs.now/jobs/bayada/private-duty-home-care-rn?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | West Mifflin, PA and 4 more |  |  | Dec 21 |
 | **$5,000** | [Admission RN- Oswego Health Home Care](https://nursingjobs.now/jobs/oswego-health/admission-rn-oswego-health-home-care?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Fulton, NY | $36.05-$41.20/hr |  | Dec 20 |
 | **up to $5,000** | [Registered Nurse Home Health](https://nursingjobs.now/jobs/adventhealth/registered-nurse-home-health?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Winter Haven, FL | $34.32-$63.84/hr |  | Dec 18 |
 | **$5,000** | [RN Registered Nurse Case Manager for Home Health \*$5000 Sign On Bonus](https://nursingjobs.now/jobs/deer-meadows/rn-registered-nurse-case-manager-for-home-health-5000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Deer Meadows](https://nursingjobs.now/employers/deer-meadows?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA and 1 more |  |  | Dec 17 |
-| **$5,000** | [Registered Nurse RN Home Health](https://nursingjobs.now/jobs/empath-health/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | [Empath Health](https://nursingjobs.now/employers/empath-health?utm_source=github&utm_medium=bonus-list) | Fort Myers, FL and 8 more |  |  | Dec 17 |
 | **up to $5,000** | [Registered Nurse Case Manager - Home Health / King County](https://nursingjobs.now/jobs/signature-healthcare-at-home-federal-way/registered-nurse-case-manager-home-health-king-county?utm_source=github&utm_medium=bonus-list) | [Signature Healthcare at Home Federal Way](https://nursingjobs.now/employers/signature-healthcare-at-home-federal-way?utm_source=github&utm_medium=bonus-list) | Federal Way, Washington | $50-$65/hr |  | Dec 17 |
 | **up to $5,000** | [Registered Nurse Case Manager - Home Health / King County-Bellevue](https://nursingjobs.now/jobs/signature-healthcare-at-home-federal-way/registered-nurse-case-manager-home-health-king-county-bellevue?utm_source=github&utm_medium=bonus-list) | [Signature Healthcare at Home Federal Way](https://nursingjobs.now/employers/signature-healthcare-at-home-federal-way?utm_source=github&utm_medium=bonus-list) | Bellevue, Washington | $50-$65/hr |  | Dec 17 |
 | **$5,000** | [Home Health Start of Care RN $5,000 Sign On Bonus](https://nursingjobs.now/jobs/elara-caring/home-health-start-of-care-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Mentor, OH |  |  | Dec 16 |
@@ -139,7 +143,6 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | **$5,000** | [Home Health RN $15,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-15-000-bonus?utm_source=github&utm_medium=bonus-list) | [Residential Home Health and Hospice](https://nursingjobs.now/employers/residential-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | La Grange, IL and 4 more |  |  | Dec 9 |
 | **$5,000** | [Full-Time RN - Registered Nurse Home Health $5000 SIGN ON BONUS](https://nursingjobs.now/jobs/human-touch-health-care/full-time-rn-registered-nurse-home-health-5000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Human Touch Health Care](https://nursingjobs.now/employers/human-touch-health-care?utm_source=github&utm_medium=bonus-list) | Colorado Springs, CO | $65-$85/visit |  | Dec 7 |
 | **$5,000** | [RN - Registered Nurse Home Health $5000 SIGN ON BONUS - MUST WORK Fri, Sat & Sun Evening Shifts Needed](https://nursingjobs.now/jobs/human-touch-health-care/rn-registered-nurse-home-health-5000-sign-on-bonus-must-work-fri-sat-sun-evening-shifts?utm_source=github&utm_medium=bonus-list) | [Human Touch Health Care](https://nursingjobs.now/employers/human-touch-health-care?utm_source=github&utm_medium=bonus-list) | Colorado Springs, CO | $65-$85/visit |  | Dec 7 |
-| **$5,000** | [Registered Nurse, (RN) - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health-visits?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Monroe, NC and 3 more |  |  | Dec 4 |
 | **$5,000** | [Physical Therapist - Eddy Visiting Nurse & Rehab Assoc.](https://nursingjobs.now/jobs/trinity-health/physical-therapist-eddy-visiting-nurse-rehab-assoc?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Troy, NY | $43.73-$56.58/hr |  | Dec 4 |
 | **$5,000** | [RN Weekends Home Health](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/rn-weekends-home-health?utm_source=github&utm_medium=bonus-list) | [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | Panama City, FL |  |  | Dec 3 |
 | **$5,000** | [Home Health Nurse (RN or LPN) - Offering a 5k Completion Bonus!](https://nursingjobs.now/jobs/giving-home-health-care/home-health-nurse-rn-or-lpn-offering-a-5k-completion-bonus?utm_source=github&utm_medium=bonus-list) | [Giving Home Health Care](https://nursingjobs.now/employers/giving-home-health-care?utm_source=github&utm_medium=bonus-list) | Ohkay Owingeh, NM | $40-$60/hr |  | Dec 2 |
@@ -148,8 +151,6 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | **$5,000** | [Home Health Registered Nurse (RN) - $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/optimal-care/home-health-registered-nurse-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Grand Haven, MI and 1 more | $76,000-$83,000/yr |  | Nov 30 |
 | **$5,000** | [Physical Therapist - Homecare - Eddy Visiting Nurse & Rehab Assoc.](https://nursingjobs.now/jobs/trinity-health/physical-therapist-homecare-eddy-visiting-nurse-rehab-assoc?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Troy, NY | $43.73-$56.58/hr |  | Nov 25 |
 | **$5,000** | [Registered Nurse (RN) - Home Health - $5k Bonus](https://nursingjobs.now/jobs/interim-healthcare-of-the-midlands/registered-nurse-rn-home-health-5k-bonus?utm_source=github&utm_medium=bonus-list) | [Interim HealthCare of the Midlands](https://nursingjobs.now/employers/interim-healthcare-of-the-midlands?utm_source=github&utm_medium=bonus-list) | Columbia, SC | $70,000-$90,000/yr |  | Nov 23 |
-| **$5,000** | [Field RN - Home Care](https://nursingjobs.now/jobs/associated-home-care/field-rn-home-care?utm_source=github&utm_medium=bonus-list) | [Associated Home Care](https://nursingjobs.now/employers/associated-home-care?utm_source=github&utm_medium=bonus-list) | Greenfield, MA and 9 more | $40-$49/hr |  | Nov 23 |
-| **$5,000** | [Full-Time Field RN - Home Care](https://nursingjobs.now/jobs/associated-home-care/full-time-field-rn-home-care?utm_source=github&utm_medium=bonus-list) | [Associated Home Care](https://nursingjobs.now/employers/associated-home-care?utm_source=github&utm_medium=bonus-list) | Greenfield, MA and 1 more | $40-$49/hr |  | Nov 23 |
 | **$5,000** | [Home Health RN](https://nursingjobs.now/jobs/avera-health/home-health-rn?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Le Mars, IA |  |  | Nov 23 |
 | **$5,000** | [Home Health RN (RN - Home Health)](https://nursingjobs.now/jobs/avera-health/home-health-rn-rn-home-health?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Le Mars, IA |  |  | Nov 23 |
 | **$5,000** | [RN Homecare Weekend Admission Nurse (SIGN-ON BONUS)](https://nursingjobs.now/jobs/masonicare/rn-homecare-weekend-admission-nurse-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Masonicare](../employers/masonicare.md) | Wallingford, CT | $40-$54/hr |  | Nov 20 |
@@ -165,12 +166,12 @@ description: "115 open Home health RN jobs with a sign-on bonus, $7,500 in the m
 | **up to $3,000** | [Home Health RN Case Manager- Des Plaines, Mt Prospect, Rosemont, Arlington Heights and surrounding](https://nursingjobs.now/jobs/advocate-health/home-health-rn-case-manager-des-plaines-mt-prospect-rosemont-arlington-heights-and?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Des Plaines, IL | $38.20-$57.30/hr |  | Dec 3 |
 | **up to $3,000** | [Registered Nurse Home Health-Southwest Suburbs](https://nursingjobs.now/jobs/advocate-health/registered-nurse-home-health-southwest-suburbs?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Oak Brook, IL | $38.20-$57.30/hr |  | Nov 30 |
 | **up to $3,000** | [Home Health RN Case Manager- Crystal Lake and surrounding areas](https://nursingjobs.now/jobs/advocate-health/home-health-rn-case-manager-crystal-lake-and-surrounding-areas?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Crystal Lake, IL | $38.20-$57.30/hr |  | Nov 18 |
-| **$2,500** | [Registered Nurse, (RN) - Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Fayetteville, NC and 13 more |  |  | Dec 24 |
 | **$2,500** | [RN (Registered Nurse) Home Health Case Manager](https://nursingjobs.now/jobs/phoenix-home-care-and-hospice/rn-registered-nurse-home-health-case-manager?utm_source=github&utm_medium=bonus-list) | [Phoenix Home Care and Hospice](../employers/phoenix-home-care-and-hospice.md) | Wichita, Kansas and 2 more |  |  | Dec 24 |
 | **$2,500** | [Weekend RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-home-health?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Flagstaff, AZ | $74,560-$111,840/yr |  | Dec 17 |
 | **$2,500** | [In-Home RN (Registered Nurse)](https://nursingjobs.now/jobs/phoenix-home-care-and-hospice/in-home-rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Phoenix Home Care and Hospice](../employers/phoenix-home-care-and-hospice.md) | Springfield, Missouri |  |  | Dec 16 |
 | **$2,500** | [Registered Nurse (RN), Home Health Senior Living](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health-senior-living?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Chambersburg, PA | $55-$65/hr |  | Nov 19 |
 | **$2,000** | [Registered Nurse (RN) - 1:1 Homecare](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-1-1-homecare?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Henrico, VA | up to $42/hr |  | Nov 23 |
+| **$1,500** | [Registered Nurse (RN)- Home care visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-care-visits?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Kansas City, MO |  |  | Dec 7 |
 | **$1,500** | [Registered Nurse In Home Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-in-home-visits?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Osage Beach, MO |  |  | Dec 1 |
 | **$1,000** | [RN - Home Care Nurse](https://nursingjobs.now/jobs/bayada/rn-home-care-nurse?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Quakertown, PA | up to $35/hr |  | Dec 18 |
 | **$1,000** | [Registered Nurse / Home Care Shifts](https://nursingjobs.now/jobs/bayada/registered-nurse-home-care-shifts?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Lumberton, NC and 1 more | $31-$33/hr |  | Dec 16 |

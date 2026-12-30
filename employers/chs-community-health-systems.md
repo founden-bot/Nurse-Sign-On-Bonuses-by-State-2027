@@ -1,17 +1,17 @@
 ---
 title: "CHS (Community Health Systems): Nurse Sign-On Bonuses (2027)"
-description: "49 open nursing jobs at CHS (Community Health Systems) with a sign-on bonus, up to $35,000. Updated every day."
+description: "48 open nursing jobs at CHS (Community Health Systems) with a sign-on bonus, up to $35,000. Updated every day."
 ---
 
 # CHS (Community Health Systems): Nurse Sign-On Bonuses (2027)
 
-**49 open nursing jobs at CHS (Community Health Systems) state a sign-on bonus: $15,000 in the middle, up to $35,000 at most. Updated Dec 29, 2026.**
+**48 open nursing jobs at CHS (Community Health Systems) state a sign-on bonus: $15,000 in the middle, up to $35,000 at most. Updated Dec 30, 2026.**
 
 In Alabama, Arizona, Florida, Georgia, Indiana, Mississippi, Missouri, New Mexico, Oklahoma, Texas. [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -19,13 +19,13 @@ In Alabama, Arizona, Florida, Georgia, Indiana, Mississippi, Missouri, New Mexic
 | **up to $35,000** | [RN Med/Surg FT Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-ft-days?utm_source=github&utm_medium=bonus-list) | Fort Wayne, IN and 1 more |  |  | Dec 22 |
 | **up to $30,000** | [Med/Surg RN Night 6th Floor](https://nursingjobs.now/jobs/chs-community-health-systems/med-surg-rn-night-6th-floor?utm_source=github&utm_medium=bonus-list) | Poplar Bluff, MO |  |  | Dec 23 |
 | **$30,000** | [RN - L&D - Nights - Up to 30k sign on!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-l-d-nights-up-to-30k-sign-on?utm_source=github&utm_medium=bonus-list) | Flowood, MS |  |  | Dec 17 |
-| **up to $30,000** | [RN Med Surg](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg?utm_source=github&utm_medium=bonus-list) | Gadsden, AL and 1 more |  |  | Dec 17 |
 | **$30,000** | [RN - Med Surg - Up to 30k Sign On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-up-to-30k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Flowood, MS |  |  | Dec 15 |
 | **$30,000** | [RN - Med Surg Nights - Up to 30k Sign On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-nights-up-to-30k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Flowood, MS |  |  | Dec 15 |
 | **up to $30,000** | [LPN Swing Bed Night Shift / Sign-On Bonus + Relocation](https://nursingjobs.now/jobs/chs-community-health-systems/lpn-swing-bed-night-shift-sign-on-bonus-relocation?utm_source=github&utm_medium=bonus-list) | Carlsbad, NM |  |  | Dec 11 |
 | **$30,000** | [SICU RN FT Day $30K Sign-on Bonus](https://nursingjobs.now/jobs/chs-community-health-systems/sicu-rn-ft-day-30k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Poplar Bluff, MO |  |  | Dec 10 |
 | **up to $30,000** | [RN Cardiac - Sign on Bonus](https://nursingjobs.now/jobs/chs-community-health-systems/rn-cardiac-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Gadsden, AL |  |  | Dec 9 |
 | **up to $30,000** | [RN Ortho - Sign on Bonus](https://nursingjobs.now/jobs/chs-community-health-systems/rn-ortho-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Gadsden, AL |  |  | Dec 9 |
+| **$25,000** | [Registered Nurse Critical Care Nights](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-critical-care-nights?utm_source=github&utm_medium=bonus-list) | Statesboro, GA |  |  | Dec 29 |
 | **$25,000** | [RN ER Midshift 11am-11pm](https://nursingjobs.now/jobs/chs-community-health-systems/rn-er-midshift-11am-11pm?utm_source=github&utm_medium=bonus-list) | Warsaw, IN |  | 24 months | Dec 28 |
 | **$25,000** | [RN Med Surg Nights / Sign On Bonus + Relocation](https://nursingjobs.now/jobs/chs-community-health-systems/rn-med-surg-nights-sign-on-bonus-relocation?utm_source=github&utm_medium=bonus-list) | Roswell, NM |  |  | Dec 22 |
 | **up to $25,000** | [RN PACU- Sign on Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-pacu-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Durant, OK |  |  | Dec 22 |
@@ -34,7 +34,6 @@ In Alabama, Arizona, Florida, Georgia, Indiana, Mississippi, Missouri, New Mexic
 | **up to $20,000** | [RN CVOR FT Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-cvor-ft-days?utm_source=github&utm_medium=bonus-list) | Tucson, AZ |  |  | Dec 21 |
 | **up to $20,000** | [RN - Dialysis - Up to 20k Sign](https://nursingjobs.now/jobs/chs-community-health-systems/rn-dialysis-up-to-20k-sign?utm_source=github&utm_medium=bonus-list) | Vicksburg, MS |  |  | Dec 16 |
 | **$20,000** | [Cardiac Rehabilitation RN - Part-Time](https://nursingjobs.now/jobs/chs-community-health-systems/cardiac-rehabilitation-rn-part-time?utm_source=github&utm_medium=bonus-list) | Las Cruces, NM |  |  | Dec 16 |
-| **$20,000** | [MedSurg RN - PRN](https://nursingjobs.now/jobs/chs-community-health-systems/medsurg-rn-prn?utm_source=github&utm_medium=bonus-list) | Las Cruces, NM |  |  | Dec 14 |
 | **$20,000** | [RN Sup House - Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-sup-house-nights?utm_source=github&utm_medium=bonus-list) | Vicksburg, MS |  |  | Dec 11 |
 | **up to $20,000** | [RN OR Clinical Coordinator](https://nursingjobs.now/jobs/chs-community-health-systems/rn-or-clinical-coordinator?utm_source=github&utm_medium=bonus-list) | Statesboro, GA |  |  | Dec 10 |
 | **up to $20,000** | [Registered Nurse OR Circulator](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-or-circulator?utm_source=github&utm_medium=bonus-list) | Statesboro, GA |  |  | Dec 9 |

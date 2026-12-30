@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Vermont (2027)"
-description: "19 open nurse jobs in Vermont with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "20 open nurse jobs in Vermont with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Vermont (2027)
 
-**19 open RN and LPN jobs in Vermont state a sign-on bonus, at 8 employers. The middle bonus is $10,000, and the largest is $20,000 (UVM Health). Updated Dec 29, 2026.**
+**20 open RN and LPN jobs in Vermont state a sign-on bonus, at 8 employers. The middle bonus is $10,000, and the largest is $20,000 (UVM Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Vermont, with filters](https://nursingjobs.now/sign-on-bonus-jobs/vermont?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,8 +20,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Central Vermont Medical Center](../employers/central-vermont-medical-center.md) | 7 | $10,000 | $10,000 |
+| [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | 3 | $10,000 | $10,000 |
 | [Porter Medical Center](https://nursingjobs.now/employers/porter-medical-center?utm_source=github&utm_medium=bonus-list) | 3 | $10,000 | up to $10,000 |
-| [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
 | [Premier Rehab & Healthcare at Burlington](https://nursingjobs.now/employers/premier-rehab-and-healthcare-at-burlington?utm_source=github&utm_medium=bonus-list) | 2 | $4,000 | $5,000 |
 | [UVM Health](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=bonus-list) | 2 | $16,000 | $20,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 1 | $3,000 | $3,000 |
@@ -40,6 +40,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$20,000** | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/uvm-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=bonus-list) | [UVM Health](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=bonus-list) | Burlington, VT | $41.39-$69.14/hr |  | Dec 2 |
 | **$12,000** | [Registered Nurse - McClure 5 - Neurosurgery Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-mcclure-5-neurosurgery-unit?utm_source=github&utm_medium=bonus-list) | [UVM Health](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=bonus-list) | Burlington, VT | $41.39-$69.14/hr |  | Dec 11 |
+| **$10,000** | [RN Staff - Adolescent Unit FT Day Shift](https://nursingjobs.now/jobs/brattleboro-retreat/rn-staff-adolescent-unit-ft-day-shift?utm_source=github&utm_medium=bonus-list) | [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | Brattleboro, VT | $40.56-$61.59/hr |  | Dec 29 |
 | **$10,000** | [RN Staff FT - Adult Intensive 2](https://nursingjobs.now/jobs/brattleboro-retreat/rn-staff-ft-adult-intensive-2?utm_source=github&utm_medium=bonus-list) | [Brattleboro Retreat](https://nursingjobs.now/employers/brattleboro-retreat?utm_source=github&utm_medium=bonus-list) | Brattleboro, VT | $40.56-$61.59/hr |  | Dec 24 |
 | **$10,000** | [Registered Nurse - Medical/ Surgical Unit](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-medical-surgical-unit?utm_source=github&utm_medium=bonus-list) | [Central Vermont Medical Center](../employers/central-vermont-medical-center.md) | Berlin, VT | $38.07-$58.79/hr |  | Dec 18 |
 | **$10,000** | [Licensed Practical Nurse (LPN) - Woodridge Rehabilitation and Skilled Nursing Facility](https://nursingjobs.now/jobs/central-vermont-medical-center/licensed-practical-nurse-lpn-woodridge-rehabilitation-and-skilled-nursing-facility?utm_source=github&utm_medium=bonus-list) | [Central Vermont Medical Center](../employers/central-vermont-medical-center.md) | Berlin, VT | $27.25-$42.10/hr |  | Dec 17 |

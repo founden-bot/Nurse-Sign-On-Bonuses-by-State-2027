@@ -1,34 +1,35 @@
 ---
 title: "Providence: Nurse Sign-On Bonuses (2027)"
-description: "77 open nursing jobs at Providence with a sign-on bonus, up to $21,000. Updated every day."
+description: "76 open nursing jobs at Providence with a sign-on bonus, up to $21,000. Updated every day."
 ---
 
 # Providence: Nurse Sign-On Bonuses (2027)
 
-**77 open nursing jobs at Providence state a sign-on bonus: $10,000 in the middle, up to $21,000 at most. Updated Dec 29, 2026.**
+**76 open nursing jobs at Providence state a sign-on bonus: $10,000 in the middle, up to $21,000 at most. Updated Dec 30, 2026.**
 
 In Alaska, California, Montana, New Mexico, Oregon, Texas, Washington. [Providence on NursingJobs.Now](https://nursingjobs.now/employers/providence?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **up to $21,000** | [Acute Care RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/acute-care-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | Hobbs, NM | $38.09-$59.13/hr |  | Dec 22 |
-| **up to $20,000** | [RN - Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=bonus-list) | Spokane, WA and 3 more | $36.08-$94.06/hr |  | Dec 24 |
 | **up to $20,000** | [RN Fellow - Emergency Services](https://nursingjobs.now/jobs/providence/rn-fellow-emergency-services?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $42.72-$79.03/hr |  | Dec 24 |
+| **up to $20,000** | [RN - Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=bonus-list) | Spokane, WA and 2 more | $36.08-$94.06/hr |  | Dec 22 |
 | **up to $20,000** | [RN - Emergency Psych](https://nursingjobs.now/jobs/providence/rn-emergency-psych?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 18 |
 | **up to $20,000** | [RN - Main OR](https://nursingjobs.now/jobs/providence/rn-main-or?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 17 |
 | **up to $20,000** | [RN - Pediatric ICU](https://nursingjobs.now/jobs/providence/rn-pediatric-icu?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 15 |
 | **up to $20,000** | [RN - Cardiac ICU](https://nursingjobs.now/jobs/providence/rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 5 |
-| **up to $15,000** | [Acute Care RN - Renal Medical](https://nursingjobs.now/jobs/providence/acute-care-rn-renal-medical?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 27 |
+| **up to $15,000** | [Acute Care RN - Renal Medical](https://nursingjobs.now/jobs/providence/acute-care-rn-renal-medical?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 29 |
+| **up to $15,000** | [RN - Float Women and Children](https://nursingjobs.now/jobs/providence/rn-float-women-and-children?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 29 |
 | **$15,000** | [RN - Providence Kodiak Specialty Clinic](https://nursingjobs.now/jobs/providence/rn-providence-kodiak-specialty-clinic?utm_source=github&utm_medium=bonus-list) | Kodiak, AK | $47.36-$71.04/hr |  | Dec 24 |
 | **$15,000** | [RN - Family Childbirth Center (LDRP)](https://nursingjobs.now/jobs/providence/rn-family-childbirth-center-ldrp?utm_source=github&utm_medium=bonus-list) | Edmonds, WA | $50.82-$90.77/hr |  | Dec 23 |
 | **up to $15,000** | [Acute Care RN - Surgery General](https://nursingjobs.now/jobs/providence/acute-care-rn-surgery-general?utm_source=github&utm_medium=bonus-list) | Hobbs, NM and 1 more | $36.08-$59.13/hr |  | Dec 21 |
 | **up to $15,000** | [Acute Care RN - Inpatient Rehab](https://nursingjobs.now/jobs/providence/acute-care-rn-inpatient-rehab?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $41.74-$61.16/hr |  | Dec 3 |
 | **$15,000** | [RN - Oncology](https://nursingjobs.now/jobs/providence/rn-oncology?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Dec 2 |
-| **up to $15,000** | [RN - Renal Medical](https://nursingjobs.now/jobs/providence/rn-renal-medical?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $44.51-$85.70/hr |  | Nov 30 |
+| **$10,000** | [RN - CVOR](https://nursingjobs.now/jobs/providence/rn-cvor?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.30-$82.60/hr |  | Dec 29 |
 | **$10,000** | [Acute Care RN - Cardiac ICU](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 24 |
 | **$10,000** | [Acute Care RN - Intermediate Cardiac Care](https://nursingjobs.now/jobs/providence/acute-care-rn-intermediate-cardiac-care?utm_source=github&utm_medium=bonus-list) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 24 |
 | **$10,000** | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | Seattle, WA and 4 more | $42.89-$93.51/hr |  | Dec 23 |
@@ -37,7 +38,6 @@ In Alaska, California, Montana, New Mexico, Oregon, Texas, Washington. [Providen
 | **$10,000** | [Advanced Specialty Staff RN - Forensic Nurse](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-forensic-nurse?utm_source=github&utm_medium=bonus-list) | Anchorage, AK | $45.94-$80.71/hr |  | Dec 17 |
 | **$10,000** | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | Anchorage, AK and 6 more | $38.09-$93.51/hr |  | Dec 17 |
 | **$10,000** | [RN - 3W Orthopedic](https://nursingjobs.now/jobs/providence/rn-3w-orthopedic?utm_source=github&utm_medium=bonus-list) | Anchorage, AK | $45.94-$80.71/hr |  | Dec 17 |
-| **$10,000** | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=bonus-list) | Issaquah, WA and 5 more | $45.04-$94.06/hr |  | Dec 17 |
 | **up to $10,000** | [Acute Care RN - Orthopedics](https://nursingjobs.now/jobs/providence/acute-care-rn-orthopedics?utm_source=github&utm_medium=bonus-list) | Lubbock, TX | $35.50-$55.12/hr |  | Dec 16 |
 | **up to $10,000** | [Acute Care RN - Medical Surgical Tele](https://nursingjobs.now/jobs/providence/acute-care-rn-medical-surgical-tele?utm_source=github&utm_medium=bonus-list) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 15 |
 | **$10,000** | [Acute Care RN - Post Op Acute Care](https://nursingjobs.now/jobs/providence/acute-care-rn-post-op-acute-care?utm_source=github&utm_medium=bonus-list) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 15 |
@@ -62,20 +62,19 @@ In Alaska, California, Montana, New Mexico, Oregon, Texas, Washington. [Providen
 | **$7,500** | [RN - NICU FT Night](https://nursingjobs.now/jobs/providence/rn-nicu-ft-night?utm_source=github&utm_medium=bonus-list) | Apple Valley, CA | $56.34-$85.55/hr |  | Dec 22 |
 | **$7,500** | [RN - PACE](https://nursingjobs.now/jobs/providence/rn-pace?utm_source=github&utm_medium=bonus-list) | Milwaukie, OR | $44.58-$69.21/hr |  | Dec 14 |
 | **up to $7,500** | [Associate Certified Nursing Assistant - IP Rehab](https://nursingjobs.now/jobs/providence/associate-certified-nursing-assistant-ip-rehab?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $17.97-$26.92/hr |  | Nov 26 |
+| **$6,000** | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.90-$84.50/hr |  | Dec 30 |
 | **$6,000** | [Charge RN - IV Therapy](https://nursingjobs.now/jobs/providence/charge-rn-iv-therapy?utm_source=github&utm_medium=bonus-list) | Portland, OR | $64.39-$88.50/hr |  | Dec 28 |
-| **$6,000** | [RN - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | Milwaukie, OR and 5 more | $36.08-$105.50/hr |  | Dec 25 |
-| **$6,000** | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.90-$84.50/hr |  | Dec 23 |
 | **$6,000** | [RN - Cardiology](https://nursingjobs.now/jobs/providence/rn-cardiology?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.90-$84.50/hr |  | Dec 16 |
 | **$6,000** | [RN - Medical Surgical 0.9 Night](https://nursingjobs.now/jobs/providence/rn-medical-surgical-0-9-night?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.30-$82.60/hr |  | Dec 16 |
 | **$6,000** | [RN - Orthopedics](https://nursingjobs.now/jobs/providence/rn-orthopedics?utm_source=github&utm_medium=bonus-list) | Portland, OR and 1 more | $47.69-$94.06/hr |  | Dec 11 |
 | **$6,000** | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=bonus-list) | Portland, OR and 2 more | $42.72-$93.51/hr |  | Dec 9 |
-| **$6,000** | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.30-$82.60/hr |  | Dec 8 |
-| **$6,000** | [LPN LVN - Medical Surgical](https://nursingjobs.now/jobs/providence/lpn-lvn-medical-surgical?utm_source=github&utm_medium=bonus-list) | Plainview, TX | $23.84-$36.47/hr |  | Nov 25 |
 | **$6,000** | [RN - Renal Dialysis](https://nursingjobs.now/jobs/providence/rn-renal-dialysis?utm_source=github&utm_medium=bonus-list) | Portland, OR | $57.90-$84.50/hr |  | Nov 20 |
+| **up to $5,000** | [CNA - Cardiac Medical](https://nursingjobs.now/jobs/providence/cna-cardiac-medical?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $21.88-$31.13/hr |  | Dec 29 |
 | **$5,000** | [Clinic RN - GI Liver and Pancreas Clinic](https://nursingjobs.now/jobs/providence/clinic-rn-gi-liver-and-pancreas-clinic?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $37.41-$58.08/hr |  | Dec 28 |
 | **up to $5,000** | [Certified Nursing Assistant - Float](https://nursingjobs.now/jobs/providence/certified-nursing-assistant-float?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $21.59-$30.80/hr |  | Dec 24 |
 | **up to $5,000** | [CNA - Medical Oncology](https://nursingjobs.now/jobs/providence/cna-medical-oncology?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $21.59-$30.80/hr |  | Dec 23 |
 | **$5,000** | [Clinic RN](https://nursingjobs.now/jobs/providence/clinic-rn?utm_source=github&utm_medium=bonus-list) | Medford, OR and 1 more | $37.41-$60.84/hr |  | Dec 23 |
+| **up to $5,000** | [CNA - Float Pool Multiple Positions](https://nursingjobs.now/jobs/providence/cna-float-pool-multiple-positions?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $21.88-$31.13/hr |  | Dec 20 |
 | **up to $5,000** | [CNA - Emergency Psych](https://nursingjobs.now/jobs/providence/cna-emergency-psych?utm_source=github&utm_medium=bonus-list) | Spokane, WA | $21.88-$31.13/hr |  | Dec 17 |
 | **$5,000** | [RN - Neuro Spine Surgery](https://nursingjobs.now/jobs/providence/rn-neuro-spine-surgery?utm_source=github&utm_medium=bonus-list) | Seattle, WA | $50.80-$93.51/hr |  | Dec 16 |
 | **up to $5,000** | [RN - Medical ICU 6S Night](https://nursingjobs.now/jobs/providence/rn-medical-icu-6s-night?utm_source=github&utm_medium=bonus-list) | Everett, WA | $47.73-$89.59/hr |  | Dec 15 |

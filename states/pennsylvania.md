@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Pennsylvania (2027)"
-description: "304 open nurse jobs in Pennsylvania with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "302 open nurse jobs in Pennsylvania with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Pennsylvania (2027)
 
-**304 open RN and LPN jobs in Pennsylvania state a sign-on bonus, at 46 employers. The middle bonus is $10,000, and the largest is up to $50,000 (Guthrie). Updated Dec 29, 2026.**
+**302 open RN and LPN jobs in Pennsylvania state a sign-on bonus, at 46 employers. The middle bonus is $10,000, and the largest is up to $50,000 (Guthrie). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Pennsylvania, with filters](https://nursingjobs.now/sign-on-bonus-jobs/pennsylvania?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,11 +20,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [UPMC](../employers/upmc.md) | 62 | $15,000 | $20,000 |
-| [Penn State Health](../employers/penn-state-health.md) | 60 | $10,000 | $10,000 |
+| [Penn State Health](../employers/penn-state-health.md) | 59 | $10,000 | $10,000 |
 | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | 27 | $15,000 | $25,000 |
-| [Guthrie](../employers/guthrie.md) | 24 | $25,000 | up to $50,000 |
+| [Guthrie](../employers/guthrie.md) | 23 | $25,000 | up to $50,000 |
 | [Geisinger](../employers/geisinger.md) | 20 | $5,000 | up to $25,000 |
-| [BAYADA Home Health Care](../employers/bayada.md) | 16 | $1,000 | $5,000 |
+| [BAYADA Home Health Care](../employers/bayada.md) | 14 | $1,000 | $5,000 |
+| [Jefferson Health](../employers/jefferson-health.md) | 8 | $8,000 | $25,000 |
 | [Trinity Health](../employers/trinity-health.md) | 8 | $10,000 | $10,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 8 | $5,000 | $20,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 6 | $15,000 | $20,000 |
@@ -32,12 +33,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Tel Hai Retirement Community](../employers/tel-hai-retirement-community.md) | 5 | $1,000 | $5,000 |
 | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=bonus-list) | 4 | $30,000 | up to $30,000 |
 | [Caring Hospice Services](../employers/caring-hospice-services.md) | 4 | $8,000 | $10,000 |
-| [Jefferson Health](https://nursingjobs.now/employers/jefferson-health?utm_source=github&utm_medium=bonus-list) | 4 | $6,000 | $6,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 4 | $15,000 | up to $15,000 |
 | [St. Luke's University Health Network](https://nursingjobs.now/employers/st-lukes-university-health-network?utm_source=github&utm_medium=bonus-list) | 4 | $20,000 | up to $20,000 |
 | [Deer Meadows](https://nursingjobs.now/employers/deer-meadows?utm_source=github&utm_medium=bonus-list) | 3 | $3,750 | $5,000 |
 | [Children's Hospital of Philadelphia](https://nursingjobs.now/employers/childrens-hospital-of-philadelphia?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $2,500 |
 | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $7,500 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 2 | $15,000 | up to $15,000 |
 | [Lifespace Communities](https://nursingjobs.now/employers/lifespace-communities?utm_source=github&utm_medium=bonus-list) | 2 | $1,750 | $2,000 |
 | [Loyalhanna Care Center](https://nursingjobs.now/employers/loyalhanna-care-center?utm_source=github&utm_medium=bonus-list) | 2 | $8,750 | $10,000 |
 | [Mon Valley Healthcare](https://nursingjobs.now/employers/mon-valley-healthcare?utm_source=github&utm_medium=bonus-list) | 2 | $4,500 | $5,000 |
@@ -107,8 +107,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$12,000** | [Certified Nursing Assistant CNA all shifts 12000 sign on bonus](https://nursingjobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/certified-nursing-assistant-cna-all-shifts-12000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Bradford Hills Nursing & Rehabilitation Center](https://nursingjobs.now/employers/bradford-hills-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Canton, PA |  |  | Dec 17 |
-| **$12,000** | [CNA Certified Nursing Assistant 12000 sign on bonus](https://nursingjobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/cna-certified-nursing-assistant-12000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Bradford Hills Nursing & Rehabilitation Center](https://nursingjobs.now/employers/bradford-hills-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Troy, PA |  |  | Dec 17 |
+| **$12,000** | [Certified Nursing Assistant CNA all shifts 12000 sign on bonus](https://nursingjobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/certified-nursing-assistant-cna-all-shifts-12000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Bradford Hills Nursing & Rehabilitation Center](https://nursingjobs.now/employers/bradford-hills-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Canton, PA |  |  | Dec 29 |
+| **$12,000** | [CNA Certified Nursing Assistant 12000 sign on bonus](https://nursingjobs.now/jobs/bradford-hills-nursing-and-rehabilitation-center/cna-certified-nursing-assistant-12000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Bradford Hills Nursing & Rehabilitation Center](https://nursingjobs.now/employers/bradford-hills-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Troy, PA |  |  | Dec 29 |
 | **$8,000** | [CNA - $5,000 signing BONUS!](https://nursingjobs.now/jobs/caring-hospice-services/cna-5-000-signing-bonus?utm_source=github&utm_medium=bonus-list) | [Caring Hospice Services](../employers/caring-hospice-services.md) | Bucks County, PA | $23/hr |  | Nov 24 |
 | **$5,000** | [Patient Care Partner - 6NW - Full Time](https://nursingjobs.now/jobs/guthrie/patient-care-partner-6nw-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 23 |
 | **up to $5,000** | [Unit Clerk/Care Partner - ICU/CCU - Full Time](https://nursingjobs.now/jobs/guthrie/unit-clerk-care-partner-icu-ccu-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 16 |
@@ -130,7 +130,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [CNA All Shifts FT- Sign On Bonus $3,000](https://nursingjobs.now/jobs/mon-valley-healthcare/cna-all-shifts-ft-sign-on-bonus-3-000?utm_source=github&utm_medium=bonus-list) | [Mon Valley Healthcare](https://nursingjobs.now/employers/mon-valley-healthcare?utm_source=github&utm_medium=bonus-list) | Monongahela, PA |  |  | Dec 3 |
 | **$3,000** | [CNA - (12 hours shifts)](https://nursingjobs.now/jobs/riddle-village/cna-12-hours-shifts?utm_source=github&utm_medium=bonus-list) | [Riddle Village](https://nursingjobs.now/employers/riddle-village?utm_source=github&utm_medium=bonus-list) | Media, PA | $21.11-$22.06/hr |  | Nov 30 |
 | **$3,000** | [Certified Nurse Aide (CNA) \*\*$3000 Sign On Bonus!!](https://nursingjobs.now/jobs/saunders-nursing-and-rehabilitation-center/certified-nurse-aide-cna-3000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Saunders Nursing and Rehabilitation Center](https://nursingjobs.now/employers/saunders-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Penn Wynne, PA |  |  | Nov 27 |
-| **$3,000** | [Hospice CNA Adams County PA](https://nursingjobs.now/jobs/ocean-healthcare/hospice-cna-adams-county-pa?utm_source=github&utm_medium=bonus-list) | [Ocean Healthcare](../employers/ocean-healthcare.md) | Gettysburg, PA | $19-$22/hr |  | Nov 15 |
 | **$2,500** | [Certified Nursing Assistant ( CNA )](https://nursingjobs.now/jobs/concordia-lutheran-ministries/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Concordia Lutheran Ministries](https://nursingjobs.now/employers/concordia-lutheran-ministries?utm_source=github&utm_medium=bonus-list) | Cabot, PA and 3 more |  |  | Dec 16 |
 | **$2,500** | [CNA Hospice Aide- Uniontown- Part Time](https://nursingjobs.now/jobs/unitedhealth-group/cna-hospice-aide-uniontown-part-time?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Uniontown, PA | $19.00-$22.00/hr |  | Dec 16 |
 | **$2,500** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/west-chester-rehabilitation-and-healthcare-center/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [West Chester Rehabilitation and Healthcare Center](https://nursingjobs.now/employers/west-chester-rehabilitation-and-healthcare-center?utm_source=github&utm_medium=bonus-list) | West Chester, PA | $19-$24.50/hr |  | Dec 8 |
@@ -143,12 +142,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$1,500** | [CNA - Weekend Warrior E/O Weekend Sign On Bonus $1,500](https://nursingjobs.now/jobs/mon-valley-healthcare/cna-weekend-warrior-e-o-weekend-sign-on-bonus-1-500?utm_source=github&utm_medium=bonus-list) | [Mon Valley Healthcare](https://nursingjobs.now/employers/mon-valley-healthcare?utm_source=github&utm_medium=bonus-list) | Monongahela, PA | $20-$23/hr |  | Dec 17 |
 | **$1,500** | [Patient Care Technician (PACU) - No CNA Cert Required - Day/Eve Shift](https://nursingjobs.now/jobs/geisinger/patient-care-technician-pacu-no-cna-cert-required-day-eve-shift?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Danville, PA |  |  | Nov 24 |
 | **$1,000** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/quarryville-presbyterian-retirement-community/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Quarryville Presbyterian Retirement Community](https://nursingjobs.now/employers/quarryville-presbyterian-retirement-community?utm_source=github&utm_medium=bonus-list) | Quarryville, PA |  |  | Dec 17 |
-| **$1,000** | [Certified Nursing Assistant - $1,000 signing BONUS!!](https://nursingjobs.now/jobs/caring-hospice-services/certified-nursing-assistant-1-000-signing-bonus?utm_source=github&utm_medium=bonus-list) | [Caring Hospice Services](../employers/caring-hospice-services.md) | Lancaster, PA |  |  | Dec 17 |
 | **$1,000** | [CNA York PA 1000 dollar Sign on Bonus](https://nursingjobs.now/jobs/ocean-healthcare/cna-york-pa-1000-dollar-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Ocean Healthcare](../employers/ocean-healthcare.md) | York, PA | $18-$22/hr |  | Dec 15 |
 | **$1,000** | [Hospice CNA Sign on Bonus](https://nursingjobs.now/jobs/ocean-healthcare/hospice-cna-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Ocean Healthcare](../employers/ocean-healthcare.md) | Tunkhannock, PA and 2 more | $19-$22/hr |  | Dec 14 |
 | **$750** | [Certified Medication Technician - FT Nights $750 sign on bonus](https://nursingjobs.now/jobs/residence-at-village-greens/certified-medication-technician-ft-nights-750-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Residence at Village Greens](https://nursingjobs.now/employers/residence-at-village-greens?utm_source=github&utm_medium=bonus-list) | Sinking Spring, PA |  |  | Dec 19 |
+| **$750** | [Certified Medication Technician- FT 2nd Shift $750 Sign on Bonus](https://nursingjobs.now/jobs/residence-at-village-greens/certified-medication-technician-ft-2nd-shift-750-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Residence at Village Greens](https://nursingjobs.now/employers/residence-at-village-greens?utm_source=github&utm_medium=bonus-list) | Sinking Spring, PA |  |  | Dec 17 |
+| **$750** | [Certified Medication Technician - FT Day Shift - $750 Sign on Bonus](https://nursingjobs.now/jobs/residence-at-village-greens/certified-medication-technician-ft-day-shift-750-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Residence at Village Greens](https://nursingjobs.now/employers/residence-at-village-greens?utm_source=github&utm_medium=bonus-list) | Sinking Spring, PA |  |  | Dec 17 |
 
-The 40 largest of 44.
+The 40 largest of 42.
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -161,6 +161,7 @@ The 40 largest of 44.
 | **up to $30,000** | [RN Registered Nurse, Rotational, ARU, AVH, Full Time - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-registered-nurse-rotational-aru-avh-full-time-natrona-heights-pa?utm_source=github&utm_medium=bonus-list) | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=bonus-list) | Natrona Heights, PA |  |  | Dec 4 |
 | **up to $30,000** | [RN Registered Nurse, ARU, AVH, Full Time - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-registered-nurse-aru-avh-full-time-natrona-heights-pa?utm_source=github&utm_medium=bonus-list) | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=bonus-list) | Natrona Heights, PA |  |  | Dec 4 |
 | **up to $30,000** | [RN Registered Nurse, ARU, Part Time, AVH - Natrona Heights, PA](https://nursingjobs.now/jobs/allegheny-health-network/rn-registered-nurse-aru-part-time-avh-natrona-heights-pa?utm_source=github&utm_medium=bonus-list) | [Allegheny Health Network](https://nursingjobs.now/employers/allegheny-health-network?utm_source=github&utm_medium=bonus-list) | Natrona Heights, PA |  |  | Dec 4 |
+| **$25,000** | [Hospice Case Manager Registered Nurse RN $25,000 Sign on Bonus Schuylkill or Carbon County](https://nursingjobs.now/jobs/jefferson-health/hospice-case-manager-registered-nurse-rn-25-000-sign-on-bonus-schuylkill-or-carbon-county?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Allentown, PA |  |  | Dec 29 |
 | **$25,000** | [Supv, Asst Clinical Manager RN - Behavioral Sciences - Full Time](https://nursingjobs.now/jobs/guthrie/supv-asst-clinical-manager-rn-behavioral-sciences-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 24 |
 | **$25,000** | [RN - Family Practice Office](https://nursingjobs.now/jobs/guthrie/rn-family-practice-office?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 17 |
 | **$25,000** | [Hospice Case Manager Registered Nurse RN $25,000 Sign on Bonus Schuylkill or Carbon County](https://nursingjobs.now/jobs/lehigh-valley-health-network/hospice-case-manager-registered-nurse-rn-25-000-sign-on-bonus-schuylkill-or-carbon-county?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | Allentown, PA |  |  | Dec 15 |
@@ -186,7 +187,6 @@ The 40 largest of 44.
 | **$25,000** | [Weekend Hospice Visit Registered Nurse $25,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/weekend-hospice-visit-registered-nurse-25-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | East Stroudsburg, PA |  |  | Dec 2 |
 | **$25,000** | [RN - Occupational Health - FT](https://nursingjobs.now/jobs/guthrie/rn-occupational-health-ft?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Corning, NY and 2 more | $34.25-$46.16/hr |  | Dec 1 |
 | **$25,000** | [Supv, Pulse Ctr Clinical RN - Pulse Center - Full Time](https://nursingjobs.now/jobs/guthrie/supv-pulse-ctr-clinical-rn-pulse-center-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 1 |
-| **$25,000** | [RN - Float Pool - Days](https://nursingjobs.now/jobs/guthrie/rn-float-pool-days?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Nov 30 |
 | **$25,000** | [Registered Nurse - Acute Care - Full Time, Nights](https://nursingjobs.now/jobs/guthrie/registered-nurse-acute-care-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Cortland, NY and 2 more |  |  | Nov 30 |
 | **up to $25,000** | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Lewistown, PA |  |  | Nov 23 |
 | **$20,000** | [Clinician, 4IU Medical Respiratory Intermediate Unit](https://nursingjobs.now/jobs/upmc/clinician-4iu-medical-respiratory-intermediate-unit?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Erie, PA | $49.59-$63.12/hr |  | Dec 22 |
@@ -211,7 +211,9 @@ The 40 largest of 44.
 | **up to $20,000** | [Professional Staff Nurse - 5 South Cardiac Acute Care](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-5-south-cardiac-acute-care?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Erie, PA | $39.50-$46.39/hr |  | Nov 24 |
 | **$20,000** | [Registered Nurse (RN) - $20k SIGN-ON](https://nursingjobs.now/jobs/acadia-healthcare/registered-nurse-rn-20k-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Williamsburg, PA |  |  | Nov 18 |
 | **up to $20,000** | [Registered Nurse (RN) - Acute Care/Telemetry](https://nursingjobs.now/jobs/upmc/registered-nurse-rn-acute-care-telemetry?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $39.50-$46.39/hr |  | Nov 17 |
+| **$15,000** | [Registered Nurse RN Hospice Case Manager $15,000 Sign on Bonus Bethlehem and Center Valley Area](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-hospice-case-manager-15-000-sign-on-bonus-bethlehem-and-center-valley?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Allentown, PA |  |  | Dec 29 |
 | **up to $15,000** | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ and 36 more |  |  | Dec 28 |
+| **$15,000** | [Registered Nurse (Union) - Acute Care](https://nursingjobs.now/jobs/upmc/registered-nurse-union-acute-care?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Somerset, PA |  | 24 months | Dec 28 |
 | **$15,000** | [Staff Nurse, Addiction Medicine](https://nursingjobs.now/jobs/upmc/staff-nurse-addiction-medicine?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | McKeesport, PA |  |  | Dec 23 |
 | **up to $15,000** | [Professional Staff Nurse, Expert - NICU - York Memorial](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-expert-nicu-york-memorial?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | York, PA | $55.04-$59.81/hr |  | Dec 23 |
 | **$15,000** | [Psychiatric Staff Nurse - 90% Integrated Health and Aging Program (IHAP, 12th Floor) Day/Evening (3) 12-hour shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-90-integrated-health-and-aging-program-ihap-12th-floor-day?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA |  | 24 months | Dec 23 |
@@ -226,7 +228,6 @@ The 40 largest of 44.
 | **up to $15,000** | [Professional Staff Nurse, OR (Flex - FT) UPMC Lititz](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-or-flex-ft-upmc-lititz?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Lititz, PA | $41-$53.28/hr |  | Dec 18 |
 | **up to $15,000** | [Professional Staff Nurse, OR UPMC Lititz](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-or-upmc-lititz?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Lititz, PA | $41-$53.28/hr |  | Dec 18 |
 | **$15,000** | [RN - Registered Nurse - Cardiac Catherization](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-cardiac-catherization?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Scranton, PA |  |  | Dec 18 |
-| **$15,000** | [Registered Nurse (RN) House Supervisor](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-house-supervisor?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Athens, TN and 9 more |  |  | Dec 17 |
 | **$15,000** | [Registered Nurse / Electrophysiology (EP) Lab](https://nursingjobs.now/jobs/upmc/registered-nurse-electrophysiology-ep-lab?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $41.75-$49.66/hr |  | Dec 17 |
 | **$15,000** | [RN](https://nursingjobs.now/jobs/universal-health-services/rn?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Aiken, SC and 8 more |  |  | Dec 16 |
 | **up to $15,000** | [Registered Nurse Hospice](https://nursingjobs.now/jobs/upmc/registered-nurse-hospice?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Greensburg, PA and 1 more | $39.50-$46.39/hr | 24 months | Dec 16 |
@@ -266,7 +267,9 @@ The 40 largest of 44.
 | **up to $15,000** | [Sr. Professional Staff Nurse, Vascular Access](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-vascular-access?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Erie, PA | $43.63-$53.75/hr |  | Nov 17 |
 | **up to $15,000** | [Professional Staff Nurse - UPMC Muncy Emergency Dept - FT Nights](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-upmc-muncy-emergency-dept-ft-nights?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Muncy, PA | $41-$53.28/hr |  | Nov 16 |
 | **up to $12,500** | [Licensed Practical Nurse - 4C Innovation Unit](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-4c-innovation-unit?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Washington, PA | $25.80-$41.76/hr | 24 months | Nov 17 |
-| **up to $10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Oak Creek, WI and 40 more |  |  | Dec 28 |
+| **$10,000** | [Emergency Dept. Registered Nurse FT Eves, Pocono Creek $10,000 Sign on Bonus](https://nursingjobs.now/jobs/jefferson-health/emergency-dept-registered-nurse-ft-eves-pocono-creek-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Bartonsville, PA |  |  | Dec 29 |
+| **$10,000** | [Registered Nurse - PACU $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-pacu-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Allentown, PA |  |  | Dec 29 |
+| **$10,000** | [RN Registered Nurse - Perianesthesia](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-perianesthesia?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Hershey, PA |  |  | Dec 29 |
 | **$10,000** | [Graduate Nurse - IP Telemetry Care Unit 8 West](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-ip-telemetry-care-unit-8-west?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Camp Hill, PA |  |  | Dec 28 |
 | **$10,000** | [Graduate Nurse - Womens Services](https://nursingjobs.now/jobs/penn-state-health/graduate-nurse-womens-services?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Enola, PA |  |  | Dec 28 |
 | **$10,000** | [RN Registered Nurse - ICU](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-icu?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Lancaster, PA |  |  | Dec 28 |
@@ -330,7 +333,6 @@ The 40 largest of 44.
 | **$10,000** | [RN Registered Nurse Behavioral Health Inpatient Float - Resource Management Center](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-behavioral-health-inpatient-float-resource-management-center?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Camp Hill, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse Inpatient - 6 Orthopedics](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-6-orthopedics?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Camp Hill, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse Inpatient Neuro/Trauma - Medical Surgery](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-neuro-trauma-medical-surgery?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Camp Hill, PA |  |  | Nov 30 |
-| **$10,000** | [RN Registered Nurse - Perianesthesia](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-perianesthesia?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Hershey, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse - Progressive Care](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-progressive-care?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Reading, PA |  |  | Nov 30 |
 | **$10,000** | [RN Registered Nurse - ST Joe's Operating Room](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-st-joe-s-operating-room?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Reading, PA |  |  | Nov 30 |
 | **$10,000** | [Expert Discharge Plan Manager (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/expert-discharge-plan-manager-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $37.13-$62.34/hr | 24 months | Nov 29 |
@@ -343,14 +345,10 @@ The 40 largest of 44.
 | **up to $8,700** | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/trinity-health/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN and 2 more |  |  | Dec 20 |
 | **$8,000** | [Patient Care Manager RN](https://nursingjobs.now/jobs/caring-hospice-services/patient-care-manager-rn?utm_source=github&utm_medium=bonus-list) | [Caring Hospice Services](../employers/caring-hospice-services.md) | Lancaster, PA | $100,000/yr |  | Dec 4 |
 | **$8,000** | [RN](https://nursingjobs.now/jobs/caring-hospice-services/rn?utm_source=github&utm_medium=bonus-list) | [Caring Hospice Services](../employers/caring-hospice-services.md) | Lancaster, PA | $38/hr |  | Dec 4 |
+| **$7,500** | [Licensed Practical Nurse - LPN](https://nursingjobs.now/jobs/the-verland-foundation/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [The Verland Foundation](https://nursingjobs.now/employers/the-verland-foundation?utm_source=github&utm_medium=bonus-list) | Sewickley, PA and 2 more |  |  | Dec 29 |
 | **up to $7,500** | [Professional Staff Nurse, BSN - Inpatient Behavioral Health - PT Nights](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-bsn-inpatient-behavioral-health-pt-nights?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Williamsport, PA | $42.75-$53.28/hr |  | Dec 28 |
-| **$7,500** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/primecare-medical/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [PrimeCare Medical](https://nursingjobs.now/employers/primecare-medical?utm_source=github&utm_medium=bonus-list) | Butler, PA and 12 more |  |  | Dec 23 |
-| **$7,500** | [Licensed Practical Nurse, OP (Horizon Urology)](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-op-horizon-urology?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | New Castle, PA | $19.76-$28.18/hr |  | Dec 21 |
-| **$7,500** | [Licensed Practical Nurse Night Shift](https://nursingjobs.now/jobs/loyalhanna-care-center/licensed-practical-nurse-night-shift?utm_source=github&utm_medium=bonus-list) | [Loyalhanna Care Center](https://nursingjobs.now/employers/loyalhanna-care-center?utm_source=github&utm_medium=bonus-list) | Latrobe, PA | $27-$30/hr |  | Dec 17 |
-| **up to $7,500** | [Sr. Professional Staff Nurse II, BSN - Inpatient Behavioral Health - PT Nights](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-ii-bsn-inpatient-behavioral-health-pt-nights?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Williamsport, PA | $51.21-$55.78/hr |  | Dec 15 |
-| **$7,500** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/william-penn-care-center/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [William Penn Care Center](https://nursingjobs.now/employers/william-penn-care-center?utm_source=github&utm_medium=bonus-list) | Jeannette, PA |  |  | Dec 15 |
 
-The 195 largest of 304. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/pennsylvania?utm_source=github&utm_medium=bonus-list).
+The 193 largest of 302. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/pennsylvania?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

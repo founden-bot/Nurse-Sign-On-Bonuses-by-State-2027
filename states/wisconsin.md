@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Wisconsin (2027)"
-description: "76 open nurse jobs in Wisconsin with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "79 open nurse jobs in Wisconsin with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Wisconsin (2027)
 
-**76 open RN and LPN jobs in Wisconsin state a sign-on bonus, at 27 employers. The middle bonus is $10,000, and the largest is up to $40,000 (Sanford Health). Updated Dec 29, 2026.**
+**79 open RN and LPN jobs in Wisconsin state a sign-on bonus, at 27 employers. The middle bonus is $10,000, and the largest is up to $40,000 (Sanford Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Wisconsin, with filters](https://nursingjobs.now/sign-on-bonus-jobs/wisconsin?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,8 +20,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Sanford Health](../employers/sanford-health.md) | 28 | $25,000 | up to $40,000 |
+| [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 5 | $20,000 | up to $40,000 |
+| [Ascension](../employers/ascension.md) | 4 | $10,000 | up to $15,000 |
 | [Complete Care at Nazareth](https://nursingjobs.now/employers/complete-care-at-nazareth?utm_source=github&utm_medium=bonus-list) | 4 | $6,250 | $7,500 |
-| [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 4 | $30,000 | up to $40,000 |
 | [Atrium Centers](../employers/atrium-centers.md) | 3 | $5,000 | $7,500 |
 | [Complete Care at Care Age](https://nursingjobs.now/employers/complete-care-at-care-age?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | $10,000 |
 | [Aspirus Health](../employers/aspirus.md) | 2 | $3,750 | $5,000 |
@@ -34,16 +35,15 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Complete Care at Jefferson Meadows](https://nursingjobs.now/employers/complete-care-at-jefferson-meadows?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $7,500 |
 | [Complete Care at Kensington](https://nursingjobs.now/employers/complete-care-at-kensington?utm_source=github&utm_medium=bonus-list) | 2 | $3,125 | $3,750 |
 | [Complete Care at Manitowoc](https://nursingjobs.now/employers/complete-care-at-manitowoc?utm_source=github&utm_medium=bonus-list) | 2 | $7,000 | $7,500 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 2 | $10,000 | up to $10,000 |
 | [Lifespace Communities](https://nursingjobs.now/employers/lifespace-communities?utm_source=github&utm_medium=bonus-list) | 2 | $1,750 | $2,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 1 | $7,500 | $7,500 |
 | [AdventHealth](../employers/adventhealth.md) | 1 | $10,000 | $10,000 |
-| [Ascension](../employers/ascension.md) | 1 | $10,000 | up to $10,000 |
 | [Avina of Pewaukee](https://nursingjobs.now/employers/avina-of-pewaukee?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | $20,000 |
 | [ClearSky Health](../employers/clearsky-health.md) | 1 | $10,000 | up to $10,000 |
 | [Complete Care at Glendale West](https://nursingjobs.now/employers/complete-care-at-glendale-west?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Essentia Health](../employers/essentia-health.md) | 1 | $7,500 | up to $7,500 |
 | [Humana](../employers/humana.md) | 1 | $10,000 | $10,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 1 | $10,000 | $10,000 |
 | [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $500 | $500 |
 | [VitalCore Health Strategies](https://nursingjobs.now/employers/vitalcore-health-strategies?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 
@@ -55,11 +55,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$75,000** | [Certified Registered Nurse Anesthetist - W2 - Full-Time - Anesthesiology - $75K Sign On Bonus! - Froedtert Pleasant Prairie Hospital](https://nursingjobs.now/jobs/vituity/certified-registered-nurse-anesthetist-w2-full-time-anesthesiology-75k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Vituity](../employers/vituity.md) | Pleasant Prairie, WI |  |  | Dec 8 |
 | **$30,000** | [Nurse Practitioner, HouseCalls - Regional Traveler - WI, MO, ND, SD](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-regional-traveler-wi-mo-nd-sd?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Milwaukee, WI |  |  | Dec 7 |
 | **$25,000** | [Family Nurse Practitioner](https://nursingjobs.now/jobs/premise-health/family-nurse-practitioner?utm_source=github&utm_medium=bonus-list) | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | Elko, Nevada and 4 more |  |  | Nov 16 |
+| **$5,000** | [Occupational Medicine NP/PA](https://nursingjobs.now/jobs/ascension/occupational-medicine-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Mount Pleasant, WI and 1 more |  |  | Dec 29 |
 | **$5,000** | [Per Assessment NP or PA, Patient Connect - Washington, Ozaukee, Milwaukee Counties, WI](https://nursingjobs.now/jobs/unitedhealth-group/per-assessment-np-or-pa-patient-connect-washington-ozaukee-milwaukee-counties-wi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | West Bend, WI | $53-$79/hr |  | Dec 22 |
 | **$5,000** | [Pulmonary Medicine NP/PA](https://nursingjobs.now/jobs/ascension/pulmonary-medicine-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Appleton, WI and 1 more |  |  | Dec 18 |
 | **$5,000** | [Adult Psychiatry NP/PA](https://nursingjobs.now/jobs/ascension/adult-psychiatry-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Oshkosh, WI and 1 more |  |  | Dec 18 |
 | **$5,000** | [Child & Adolescent Psychiatry NP/PA](https://nursingjobs.now/jobs/ascension/child-adolescent-psychiatry-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Appleton, WI |  |  | Dec 18 |
-| **$5,000** | [Orthopedic Surgery NP/PA](https://nursingjobs.now/jobs/ascension/orthopedic-surgery-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Mount Pleasant, WI and 2 more |  |  | Dec 2 |
 | **$5,000** | [Surgical Oncology NP/PA](https://nursingjobs.now/jobs/ascension/surgical-oncology-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Milwaukee, WI |  |  | Nov 20 |
 | **$2,500** | [Internal Medicine NP/PA](https://nursingjobs.now/jobs/ascension/internal-medicine-np-pa?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Franklin, WI and 3 more |  |  | Dec 3 |
 | **$2,000** | [Advanced Practice Provider - Hematology/Oncology - Inpatient Nocturnist](https://nursingjobs.now/jobs/medical-college-of-wisconsin/advanced-practice-provider-hematology-oncology-inpatient-nocturnist?utm_source=github&utm_medium=bonus-list) | [Medical College of Wisconsin](https://nursingjobs.now/employers/medical-college-of-wisconsin?utm_source=github&utm_medium=bonus-list) | Milwaukee, WI |  |  | Dec 3 |
@@ -76,7 +76,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Nursing Assistant, Sleep Lab](https://nursingjobs.now/jobs/uw-health/nursing-assistant-sleep-lab?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Madison, WI | $20.02-$27.73/hr |  | Dec 10 |
 | **$3,000** | [Certified Nursing Assistant CNA](https://nursingjobs.now/jobs/complete-care-at-christian-home/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Complete Care at Christian Home](https://nursingjobs.now/employers/complete-care-at-christian-home?utm_source=github&utm_medium=bonus-list) | Waupun, WI | $19.50-$23.50/hr |  | Nov 20 |
 | **$2,700** | [Nursing Assistant - Intermediate Care Unit, 90% Evening/Night](https://nursingjobs.now/jobs/uw-health/nursing-assistant-intermediate-care-unit-90-evening-night?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Madison, WI | $20.02-$27.73/hr |  | Dec 14 |
-| **up to $2,500** | [Dialysis Patient Care Technician](https://nursingjobs.now/jobs/innovative-renal-care/dialysis-patient-care-technician?utm_source=github&utm_medium=bonus-list) | [Innovative Renal Care](https://nursingjobs.now/employers/innovative-renal-care?utm_source=github&utm_medium=bonus-list) | Lafayette, CO and 7 more | $20-$30/hr |  | Dec 11 |
 | **$2,400** | [Nursing Assistant- Operating Room](https://nursingjobs.now/jobs/uw-health/nursing-assistant-operating-room?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Madison, WI | $20.02-$27.73/hr |  | Dec 23 |
 | **$2,400** | [Nursing Assistant, PACU](https://nursingjobs.now/jobs/uw-health/nursing-assistant-pacu?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Madison, WI | $20.02-$27.73/hr |  | Dec 10 |
 | **$2,000** | [Nursing Assistant Inpatient - Cardiac/Vascular/Thoracic](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-inpatient-cardiac-vascular-thoracic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $18.00-$24.00/hr |  | Dec 15 |
@@ -131,11 +130,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [Nurse Manager (RN)](https://nursingjobs.now/jobs/avina-of-pewaukee/nurse-manager-rn?utm_source=github&utm_medium=bonus-list) | [Avina of Pewaukee](https://nursingjobs.now/employers/avina-of-pewaukee?utm_source=github&utm_medium=bonus-list) | Waukesha, WI | $93,000-$97,000/yr |  | Dec 10 |
 | **$20,000** | [RN - Surgical Services - PT Nights](https://nursingjobs.now/jobs/sanford-health/rn-surgical-services-pt-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $35.00-$48.00/hr |  | Nov 30 |
 | **$20,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/avina-of-kenosha/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Avina of Kenosha](https://nursingjobs.now/employers/avina-of-kenosha?utm_source=github&utm_medium=bonus-list) | Kenosha, WI |  |  | Nov 23 |
+| **up to $15,000** | [Registered Nurse ICU Stepdown](https://nursingjobs.now/jobs/ascension/registered-nurse-icu-stepdown?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Evansville, IN and 3 more | $38.39-$60.90/hr |  | Dec 29 |
+| **up to $15,000** | [Registered Nurse (RN) Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Effingham, IL and 5 more | $30.50-$56.50/hr |  | Dec 29 |
 | **$15,000** | [RN Inpatient - Oncology - PT](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-pt?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 11 |
 | **$15,000** | [RN Inpatient (Straight Weekends) - Oncology](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-straight-weekends-oncology?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 11 |
 | **$15,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/avina-of-kenosha/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Avina of Kenosha](https://nursingjobs.now/employers/avina-of-kenosha?utm_source=github&utm_medium=bonus-list) | Kenosha, WI | $33-$37/hr |  | Nov 23 |
-| **up to $10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Oak Creek, WI and 40 more |  |  | Dec 28 |
-| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 28 |
+| **up to $10,000** | [Registered Nurse PACU](https://nursingjobs.now/jobs/ascension/registered-nurse-pacu?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 13 more | $35.29-$57.05/hr |  | Dec 29 |
+| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 29 |
 | **up to $10,000** | [Registered Nurse, RN - Nights (Full Time)](https://nursingjobs.now/jobs/clearsky-health/registered-nurse-rn-nights-full-time?utm_source=github&utm_medium=bonus-list) | [ClearSky Health](../employers/clearsky-health.md) | Cleveland, WI |  |  | Dec 23 |
 | **$10,000** | [Admissions Wound Nurse](https://nursingjobs.now/jobs/complete-care-at-care-age/admissions-wound-nurse?utm_source=github&utm_medium=bonus-list) | [Complete Care at Care Age](https://nursingjobs.now/employers/complete-care-at-care-age?utm_source=github&utm_medium=bonus-list) | Brookfield, WI | $90,000-$100,000/yr |  | Dec 21 |
 | **$10,000** | [RN for Skilled Home Health Visits](https://nursingjobs.now/jobs/humana/rn-for-skilled-home-health-visits?utm_source=github&utm_medium=bonus-list) | [Humana](../employers/humana.md) | West Allis, WI | $77,200-$106,200/yr |  | Dec 15 |
@@ -146,6 +147,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/autumn-lake-healthcare-at-greenfield/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Autumn Lake Healthcare at Greenfield](https://nursingjobs.now/employers/autumn-lake-healthcare-at-greenfield?utm_source=github&utm_medium=bonus-list) | Milwaukee, WI | $36-$43/hr |  | Nov 23 |
 | **$10,000** | [Registered Nurse RN Sign On Bonus](https://nursingjobs.now/jobs/complete-care-at-glendale-west/registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Complete Care at Glendale West](https://nursingjobs.now/employers/complete-care-at-glendale-west?utm_source=github&utm_medium=bonus-list) | Glendale, WI | $40-$45/hr |  | Nov 19 |
 | **$8,000** | [Licensed Practical Nurse LPN - SIGN ON Bonus](https://nursingjobs.now/jobs/complete-care-at-germantown/licensed-practical-nurse-lpn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Complete Care at Germantown](https://nursingjobs.now/employers/complete-care-at-germantown?utm_source=github&utm_medium=bonus-list) | Germantown, WI | $33-$38/hr |  | Dec 7 |
+| **up to $7,500** | [Registered Nurse Cath Lab](https://nursingjobs.now/jobs/ascension/registered-nurse-cath-lab?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 14 more | $37.16-$60.90/hr |  | Dec 29 |
 | **$7,500** | [Nurse Lead RN Sign On Bonus](https://nursingjobs.now/jobs/complete-care-at-nazareth/nurse-lead-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Complete Care at Nazareth](https://nursingjobs.now/employers/complete-care-at-nazareth?utm_source=github&utm_medium=bonus-list) | Stoughton, WI | $41-$45.50/hr |  | Dec 26 |
 | **$7,500** | [RN/LPN $7500 Sign on Bonus (Full Time)](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-7500-sign-on-bonus-full-time?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Kalamazoo, MI and 1 more |  |  | Dec 23 |
 | **$7,500** | [RN Registered Nurse - SIGN ON Bonus](https://nursingjobs.now/jobs/complete-care-at-nazareth/rn-registered-nurse-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Complete Care at Nazareth](https://nursingjobs.now/employers/complete-care-at-nazareth?utm_source=github&utm_medium=bonus-list) | Stoughton, WI | $40-$44.50/hr |  | Dec 23 |
@@ -167,7 +169,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/complete-care-at-christian-home/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Christian Home](https://nursingjobs.now/employers/complete-care-at-christian-home?utm_source=github&utm_medium=bonus-list) | Waupun, WI | $30-$34.75/hr |  | Nov 19 |
 | **$3,750** | [Weekend Nurse Lead Registered Nurse RN Sign On Bonus](https://nursingjobs.now/jobs/complete-care-at-nazareth/weekend-nurse-lead-registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Complete Care at Nazareth](https://nursingjobs.now/employers/complete-care-at-nazareth?utm_source=github&utm_medium=bonus-list) | Stoughton, WI | $42-$46.50/hr |  | Dec 26 |
 | **$3,750** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/complete-care-at-kensington/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Kensington](https://nursingjobs.now/employers/complete-care-at-kensington?utm_source=github&utm_medium=bonus-list) | Waukesha, WI | $40-$47/hr |  | Nov 19 |
-| **$3,000** | [RN/LPN AM and PM](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-am-and-pm?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Prescott, WI |  |  | Dec 2 |
+| **$3,000** | [RN/LPN AM and PM](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-am-and-pm?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Prescott, WI |  |  | Dec 29 |
 | **$3,000** | [Biolife Licensed Practical Nurse](https://nursingjobs.now/jobs/biolife-plasma-services/biolife-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | Bossier City, LA and 1 more | $23-$35.20/hr |  | Nov 25 |
 | **$2,500** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/complete-care-at-kensington/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Kensington](https://nursingjobs.now/employers/complete-care-at-kensington?utm_source=github&utm_medium=bonus-list) | Waukesha, WI | $32-$37/hr |  | Dec 13 |
 | **$2,500** | [RN - Poison Info Specialist - Hybrid - Part Time](https://nursingjobs.now/jobs/childrens-wisconsin/rn-poison-info-specialist-hybrid-part-time?utm_source=github&utm_medium=bonus-list) | [Children's Wisconsin](https://nursingjobs.now/employers/childrens-wisconsin?utm_source=github&utm_medium=bonus-list) | Milwaukee, WI |  |  | Nov 29 |

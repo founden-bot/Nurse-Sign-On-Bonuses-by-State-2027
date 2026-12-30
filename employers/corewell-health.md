@@ -1,25 +1,28 @@
 ---
 title: "Corewell Health: Nurse Sign-On Bonuses (2027)"
-description: "53 open nursing jobs at Corewell Health with a sign-on bonus, up to $20,000. Updated every day."
+description: "57 open nursing jobs at Corewell Health with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Corewell Health: Nurse Sign-On Bonuses (2027)
 
-**53 open nursing jobs at Corewell Health state a sign-on bonus: $1,500 in the middle, up to $20,000 at most. Updated Dec 29, 2026.**
+**57 open nursing jobs at Corewell Health state a sign-on bonus: $1,500 in the middle, up to $20,000 at most. Updated Dec 30, 2026.**
 
 In Michigan. [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **up to $20,000** | [RN PACU](https://nursingjobs.now/jobs/corewell-health/rn-pacu?utm_source=github&utm_medium=bonus-list) | Royal Oak, MI |  |  | Dec 10 |
 | **up to $20,000** | [RN Endoscopy](https://nursingjobs.now/jobs/corewell-health/rn-endoscopy?utm_source=github&utm_medium=bonus-list) | Wayne, MI |  |  | Dec 4 |
 | **up to $20,000** | [RN Post Surgical](https://nursingjobs.now/jobs/corewell-health/rn-post-surgical?utm_source=github&utm_medium=bonus-list) | St. Joseph, MI and 1 more |  |  | Dec 3 |
 | **up to $15,000** | [RN or LPN Long Term Care Kentridge](https://nursingjobs.now/jobs/corewell-health/rn-or-lpn-long-term-care-kentridge?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 2 |
 | **up to $15,000** | [RN or LPN Weekends Sub Acute Rehab Kentridge](https://nursingjobs.now/jobs/corewell-health/rn-or-lpn-weekends-sub-acute-rehab-kentridge?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 2 |
+| **up to $12,000** | [RN Med Surg Neuro](https://nursingjobs.now/jobs/corewell-health/rn-med-surg-neuro?utm_source=github&utm_medium=bonus-list) | Dearborn, MI |  |  | Dec 28 |
 | **up to $12,000** | [RN Post Surgical Part Time](https://nursingjobs.now/jobs/corewell-health/rn-post-surgical-part-time?utm_source=github&utm_medium=bonus-list) | St. Joseph, MI |  |  | Dec 3 |
+| **$10,000** | [RN Med Surg Sign On Bonus Eligible](https://nursingjobs.now/jobs/corewell-health/rn-med-surg-sign-on-bonus-eligible?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 29 |
 | **up to $10,000** | [RN Ortho Neuro](https://nursingjobs.now/jobs/corewell-health/rn-ortho-neuro?utm_source=github&utm_medium=bonus-list) | St. Joseph, MI |  |  | Dec 23 |
 | **$10,000** | [RN ED Full-time Nights](https://nursingjobs.now/jobs/corewell-health/rn-ed-full-time-nights?utm_source=github&utm_medium=bonus-list) | Greenville, MI |  | 24 months | Dec 22 |
 | **up to $10,000** | [Advanced Care at Home RN](https://nursingjobs.now/jobs/corewell-health/advanced-care-at-home-rn?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 20 |
@@ -37,6 +40,7 @@ In Michigan. [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employ
 | **up to $7,500** | [RN or LPN Sub Acute Rehab Kentridge](https://nursingjobs.now/jobs/corewell-health/rn-or-lpn-sub-acute-rehab-kentridge?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Nov 24 |
 | **$5,000** | [CRNA - Anesthesia - Greenville](https://nursingjobs.now/jobs/corewell-health/crna-anesthesia-greenville?utm_source=github&utm_medium=bonus-list) | Greenville, MI |  |  | Dec 14 |
 | **$5,000** | [APP - Pediatric CRNA - Helen DeVos Children's Hospital](https://nursingjobs.now/jobs/corewell-health/app-pediatric-crna-helen-devos-children-s-hospital?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 3 |
+| **up to $1,500** | [Medical Observation Nursing Assistant](https://nursingjobs.now/jobs/corewell-health/medical-observation-nursing-assistant?utm_source=github&utm_medium=bonus-list) | Royal Oak, MI |  |  | Dec 29 |
 | **up to $1,500** | [Nursing Assistant Preop Post Recovery North Tower](https://nursingjobs.now/jobs/corewell-health/nursing-assistant-preop-post-recovery-north-tower?utm_source=github&utm_medium=bonus-list) | Royal Oak, MI |  |  | Dec 20 |
 | **up to $1,500** | [Nursing Assistant Surgical 5NW](https://nursingjobs.now/jobs/corewell-health/nursing-assistant-surgical-5nw?utm_source=github&utm_medium=bonus-list) | Royal Oak, MI |  |  | Dec 20 |
 | **up to $1,500** | [Nurse Assistant Surgical Acuity Adaptable 7C](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-surgical-acuity-adaptable-7c?utm_source=github&utm_medium=bonus-list) | Royal Oak, MI |  |  | Dec 18 |

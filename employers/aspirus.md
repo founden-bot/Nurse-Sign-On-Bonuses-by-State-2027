@@ -5,17 +5,17 @@ description: "16 open nursing jobs at Aspirus Health with a sign-on bonus, up to
 
 # Aspirus Health: Nurse Sign-On Bonuses (2027)
 
-**16 open nursing jobs at Aspirus Health state a sign-on bonus: $10,000 in the middle, up to $10,000 at most. Updated Dec 29, 2026.**
+**16 open nursing jobs at Aspirus Health state a sign-on bonus: $10,000 in the middle, up to $10,000 at most. Updated Dec 30, 2026.**
 
 In Minnesota, Wisconsin. [Aspirus Health on NursingJobs.Now](https://nursingjobs.now/employers/aspirus?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
-| **up to $10,000** | [Registered Nurse - 7W Med](https://nursingjobs.now/jobs/aspirus/registered-nurse-7w-med?utm_source=github&utm_medium=bonus-list) | Duluth, MN | $45.02-$68.87/hr |  | Dec 23 |
+| **up to $10,000** | [Registered Nurse - 7W Med](https://nursingjobs.now/jobs/aspirus/registered-nurse-7w-med?utm_source=github&utm_medium=bonus-list) | Duluth, MN | $45.02-$68.87/hr |  | Dec 29 |
 | **up to $10,000** | [Registered Nurse - Cardiac Unit](https://nursingjobs.now/jobs/aspirus/registered-nurse-cardiac-unit?utm_source=github&utm_medium=bonus-list) | Duluth, MN | $45.02-$68.87/hr |  | Dec 17 |
 | **up to $10,000** | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/aspirus/registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | Duluth, MN | $45.02-$68.87/hr |  | Dec 14 |
 | **up to $10,000** | [Registered Nurse - 2W-Oncology](https://nursingjobs.now/jobs/aspirus/registered-nurse-2w-oncology?utm_source=github&utm_medium=bonus-list) | Duluth, MN | $45.02-$68.87/hr |  | Dec 11 |

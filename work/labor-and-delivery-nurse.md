@@ -1,30 +1,30 @@
 ---
 title: "L&D nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "92 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
+description: "90 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # L&D nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**92 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 29, 2026.**
+**90 open jobs state a sign-on bonus, at 42 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
 
 [L&D nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/labor-and-delivery-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [AdventHealth](../employers/adventhealth.md) | 7 | $20,000 | $25,000 |
+| [AdventHealth](../employers/adventhealth.md) | 8 | $15,000 | $25,000 |
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 7 | $20,000 | $20,000 |
 | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 6 | $20,000 | up to $25,000 |
-| [United Health Services (New York)](../employers/united-health-services-new-york.md) | 5 | $15,000 | up to $15,000 |
 | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 4 | $10,000 | $10,000 |
-| [Mercy](../employers/mercy.md) | 4 | $10,000 | up to $15,000 |
+| [Mercy](../employers/mercy.md) | 4 | $12,500 | up to $20,000 |
 | [Providence](../employers/providence.md) | 4 | $12,500 | up to $21,000 |
 | [UPMC](../employers/upmc.md) | 4 | $15,000 | up to $15,000 |
+| [United Health Services (New York)](../employers/united-health-services-new-york.md) | 4 | $15,000 | up to $15,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 4 | $10,000 | up to $10,000 |
 | [GBMC HealthCare](../employers/gbmc-healthcare.md) | 3 | $10,000 | $10,000 |
 | [MUSC Health](../employers/musc-health.md) | 3 | $30,000 | $30,000 |
@@ -46,17 +46,17 @@ description: "92 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle
 | [Endeavor Health](../employers/endeavor-health.md) | 1 | $25,000 | $25,000 |
 | [Essentia Health](../employers/essentia-health.md) | 1 | $7,500 | up to $7,500 |
 | [Great River Health](../employers/great-river-health.md) | 1 | $10,000 | $10,000 |
-| [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 1 | $20,000 | up to $20,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 1 | $15,000 | $15,000 |
-| [McPherson Hospital](https://nursingjobs.now/employers/mcpherson-hospital?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
+| [McPherson Hospital](../employers/mcpherson-hospital.md) | 1 | $5,000 | $5,000 |
 | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | 1 | $5,000 | $5,000 |
-| [MultiCare Health System](../employers/multicare-health-system.md) | 1 | $10,000 | up to $10,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 1 | $10,000 | $10,000 |
 | [Sentara Health](../employers/sentara-health.md) | 1 | $7,500 | up to $7,500 |
 | [Sharp HealthCare](../employers/sharp-healthcare.md) | 1 | $2,500 | $2,500 |
 | [SolutionHealth](../employers/solutionhealth.md) | 1 | $20,000 | up to $20,000 |
 | [Sutter Health](../employers/sutter-health.md) | 1 | $35,000 | $35,000 |
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 1 | $15,000 | $15,000 |
+| [UVA Health](../employers/uva-health.md) | 1 | $15,000 | $15,000 |
+| [Vail Health](https://nursingjobs.now/employers/vail-health?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 
 ## The jobs, the largest bonus first
 
@@ -75,13 +75,13 @@ description: "92 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle
 | **up to $25,000** | [Registered Nurse, Labor and Delivery, $25,000 Bonus, FT, 6:30P-7A, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-labor-and-delivery-25-000-bonus-ft-6-30p-7a-specialized?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boca Raton, FL | $39.65-$51.15/hr |  | Nov 25 |
 | **$25,000** | [Registered Nurse Labor and Delivery $25,000 sign on bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-25-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Intermountain Health](../employers/intermountain-health.md) | Brighton, CO | $37.45-$57.29/hr |  | Nov 25 |
 | **up to $21,000** | [Acute Care RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/acute-care-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Hobbs, NM | $38.09-$59.13/hr |  | Dec 22 |
+| **up to $20,000** | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Dec 29 |
 | **up to $20,000** | [RN Resource Nurse - Labor and Delivery - Full Time - Nights](https://nursingjobs.now/jobs/solutionhealth/rn-resource-nurse-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=bonus-list) | [SolutionHealth](../employers/solutionhealth.md) | Manchester, NH |  |  | Dec 17 |
 | **up to $20,000** | [RN Registered Nurse Labor and Delivery Nights Sign On and Relocation Bonus available](https://nursingjobs.now/jobs/adventhealth/rn-registered-nurse-labor-and-delivery-nights-sign-on-and-relocation-bonus-available?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Winter Park, FL | $31.85-$52.76/hr |  | Dec 16 |
 | **$20,000** | [Registered Nurse Labor & Delivery](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-labor-delivery?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Colorado Springs, CO and 1 more | $35.01-$59/hr |  | Dec 16 |
 | **up to $20,000** | [Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Largo, MD and 1 more | $37.75-$54.90/hr |  | Dec 16 |
 | **$20,000** | [Registered Nurse Labor and Delivery Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-labor-and-delivery-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Shawnee Mission, KS and 2 more | $31.85-$61.05/hr |  | Dec 15 |
 | **up to $20,000** | [Registered Nurse RN Labor and Delivery Nights Sign on Available](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-labor-and-delivery-nights-sign-on-available?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Altamonte Springs, FL | $31.85-$52.76/hr |  | Dec 11 |
-| **up to $20,000** | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Springfield, IL | $34.00-$51.00/hr |  | Dec 10 |
 | **$20,000** | [RN - Specialty II - Labor & Delivery - FT - Nights - $20K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-labor-delivery-ft-nights-20k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Pembroke Pines, FL |  |  | Dec 9 |
 | **$20,000** | [RN - Specialty II - Labor & Delivery - FT - Days - $20K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-labor-delivery-ft-days-20k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Hollywood, FL |  |  | Dec 8 |
 | **$20,000** | [Registered Nurse RN Labor and Delivery Night](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-labor-and-delivery-night?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO | $33.77-$58.26/hr |  | Dec 7 |
@@ -106,14 +106,13 @@ description: "92 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle
 | **up to $15,000** | [Registered Nurse - L&D](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 14 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.6 FTE /Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-6-fte-night?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.75FTE / Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-75fte-night?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY |  |  | Dec 9 |
-| **up to $15,000** | [Registered Nurse - L&D / 0.8FTE / Day Rotational](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-8fte-day-rotational?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **$15,000** | [Registered Nurse (RN), Labor & Delivery, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-labor-delivery-nights?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Bel Air, MD and 1 more | $37.75-$56.21/hr |  | Dec 8 |
 | **up to $15,000** | [Registered Nurse, Labor & Delivery, $15000 Bonus, FT, 7A-7P, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-labor-delivery-15000-bonus-ft-7a-7p-specialized?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Nov 30 |
 | **up to $15,000** | [Registered Nurse, Labor & Delivery, $15000 Bonus, FT, 07A-7:30P Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-labor-delivery-15000-bonus-ft-07a-7-30p-specialized?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Nov 30 |
 | **$15,000** | [Professional Staff Nurse, Labor & Delivery (Harrisburg)](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-labor-delivery-harrisburg?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Harrisburg, PA | $41-$53.28/hr |  | Nov 23 |
 | **up to $15,000** | [Registered Nurse Labor and Delivery, $15,000 Bonus, Bethesda East, FT, 7A-7:30P, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-labor-and-delivery-15-000-bonus-bethesda-east-ft-7a-7-30p-specialized?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boynton Beach, FL | $40.84-$51.15/hr |  | Nov 23 |
 | **$15,000** | [Registered Nurse (RN) / Women's Center - Labor and Delivery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-women-s-center-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $33.00-$49.50/hr |  | Nov 23 |
-| **up to $10,000** | [Registered Nurse (RN) - Birth Center](https://nursingjobs.now/jobs/multicare-health-system/registered-nurse-rn-birth-center?utm_source=github&utm_medium=bonus-list) | [MultiCare Health System](../employers/multicare-health-system.md) | Puyallup, Washington and 1 more | $48.15-$93.53/hr |  | Dec 28 |
+| **$10,000** | [Registered Nurse Labor and Delivery Full Time Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $34.60-$59.83/hr |  | Dec 29 |
 | **$10,000** | [RN LABOR & DELIVERY, Full-time Days](https://nursingjobs.now/jobs/memorial-community-hospital-and-health-system/rn-labor-delivery-full-time-days?utm_source=github&utm_medium=bonus-list) | [Memorial Community Hospital & Health System](https://nursingjobs.now/employers/memorial-community-hospital-and-health-system?utm_source=github&utm_medium=bonus-list) | Blair, NE |  |  | Dec 24 |
 | **up to $10,000** | [Labor and Delivery RN](https://nursingjobs.now/jobs/adventhealth/labor-and-delivery-rn?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Riverview, FL | $31.85-$52.76/hr |  | Dec 22 |
 | **$10,000** | [RN Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-labor-delivery?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Lancaster, PA |  |  | Dec 22 |
@@ -143,14 +142,13 @@ description: "92 open L&D nurse jobs with a sign-on bonus, $15,000 in the middle
 | **$10,000** | [RN - Obstetric Staffer](https://nursingjobs.now/jobs/providence/rn-obstetric-staffer?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Nov 18 |
 | **up to $8,000** | [Registered Nurse / Birth Center](https://nursingjobs.now/jobs/centracare/registered-nurse-birth-center?utm_source=github&utm_medium=bonus-list) | [CentraCare](../employers/centracare.md) | St. Cloud, MN | $44.57-$74.37/hr |  | Dec 21 |
 | **up to $7,500** | [Registered Nurse - OB - Moose Lake, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-ob-moose-lake-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Moose Lake, MN |  |  | Dec 14 |
-| **up to $7,500** | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Harrisonburg, VA and 1 more | $41.93-$61.01/hr |  | Dec 1 |
+| **up to $7,500** | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Harrisonburg, VA | $41.93-$61.01/hr |  | Dec 1 |
 | **$5,000** | [Registered Nurse (RN) - Labor & Delivery, Full time Nights - Exeter Hospital](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-labor-delivery-full-time-nights-exeter-hospital?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 28 |
-| **$5,000** | [Registered Nurse (RN) Labor and Delivery Days](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-days?utm_source=github&utm_medium=bonus-list) | [McPherson Hospital](https://nursingjobs.now/employers/mcpherson-hospital?utm_source=github&utm_medium=bonus-list) | McPherson, KS |  |  | Dec 17 |
+| **$5,000** | [Registered Nurse (RN) Labor and Delivery Days](https://nursingjobs.now/jobs/mcpherson-hospital/registered-nurse-rn-labor-and-delivery-days?utm_source=github&utm_medium=bonus-list) | [McPherson Hospital](../employers/mcpherson-hospital.md) | McPherson, KS |  |  | Dec 17 |
 | **$5,000** | [Registered Nurse - Labor & Delivery - Exeter Hospital - Full time Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-labor-delivery-exeter-hospital-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 17 |
 | **$5,000** | [Registered Nurse, L&D, Part-time Nights, VOLOL - Sign on Bonus](https://nursingjobs.now/jobs/virtua-health/registered-nurse-l-d-part-time-nights-volol-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Virtua Health](https://nursingjobs.now/employers/virtua-health?utm_source=github&utm_medium=bonus-list) | Camden, NJ |  | 18 months | Dec 12 |
 | **$5,000** | [Labor & Delivery Registered Nurse 2 7p-7a with SIGN-ON BONUS!](https://nursingjobs.now/jobs/gbmc-healthcare/labor-delivery-registered-nurse-2-7p-7a-with-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GBMC HealthCare](../employers/gbmc-healthcare.md) | Baltimore, MD | $32.18-$49.46/hr |  | Dec 10 |
 | **$5,000** | [Registered Nurse FT - Nights - Labor & Delivery - $5K Sign-On Bonus.](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-nights-labor-delivery-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Mansfield, Texas |  |  | Dec 9 |
-| **up to $5,000** | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Dec 2 |
 | **$2,500** | [Clinical Nurse II - Labor/Delivery - Night Shift - Part-time 0.6 FTE - Eligible for up to $5K in New Hire Incentives](https://nursingjobs.now/jobs/sharp-healthcare/clinical-nurse-ii-labor-delivery-night-shift-part-time-0-6-fte-eligible-for-up-to-5k-in?utm_source=github&utm_medium=bonus-list) | [Sharp HealthCare](../employers/sharp-healthcare.md) | Oceanside, CA | $61.000-$70.740/hr |  | Nov 18 |
 | **$645** | [Travel Registered Nurse - OB - Labor & Delivery - Fort Defiance, AZ](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-fort-defiance-az?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Fort Defiance, AZ | $3,399/wk |  | Dec 15 |
 | **$500** | [Travel Registered Nurse - OB - Labor & Delivery - Des Moines, IA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-des-moines-ia?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Des Moines, IA | $2,134/wk |  | Dec 10 |

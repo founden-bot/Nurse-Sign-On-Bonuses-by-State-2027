@@ -5,13 +5,13 @@ description: "15 open nurse jobs in Mississippi with a sign-on bonus, $15,000 in
 
 # Nurse Sign-On Bonuses in Mississippi (2027)
 
-**15 open RN and LPN jobs in Mississippi state a sign-on bonus, at 7 employers. The middle bonus is $15,000, and the largest is $30,000 (CHS (Community Health Systems)). Updated Dec 29, 2026.**
+**15 open RN and LPN jobs in Mississippi state a sign-on bonus, at 7 employers. The middle bonus is $15,000, and the largest is $30,000 (CHS (Community Health Systems)). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Mississippi, with filters](https://nursingjobs.now/sign-on-bonus-jobs/mississippi?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -22,8 +22,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 6 | $27,500 | $30,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 3 | $10,000 | $10,000 |
 | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $10,000 |
+| [Carpenter Health Network](../employers/carpenter-health-network.md) | 1 | $5,000 | $5,000 |
 | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
-| [Humana](../employers/humana.md) | 1 | $5,000 | $5,000 |
 | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | up to $15,000 |
 | [ScionHealth](../employers/scionhealth.md) | 1 | $20,000 | $20,000 |
 
@@ -32,6 +32,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **$25,000** | [House Calls: Nurse Practitioner- Statewide Traveler- MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Biloxi, MS |  |  | Dec 28 |
+| **$10,000** | [House Calls: Nurse Practitioner - Panola, Tallahatchie, and Yalobusha Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-panola-tallahatchie-and-yalobusha-counties-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Batesville, MS |  |  | Dec 29 |
+| **$10,000** | [HouseCalls: Part Time: Nurse Practitioner - Harrison and Jackson Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-harrison-and-jackson-counties-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Biloxi, MS |  |  | Dec 29 |
 | **$10,000** | [House Calls: Nurse Practitioner- Grenada, Carroll, LeFlore and Montgomery Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-grenada-carroll-leflore-and-montgomery-counties-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Grenada, MS |  |  | Dec 28 |
 | **$10,000** | [House Calls: Nurse Practitioner- Lauderdale, Neshoba and Newton Counties - MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-lauderdale-neshoba-and-newton-counties-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Meridian, MS |  |  | Dec 28 |
 | **$10,000** | [House Calls: Nurse Practitioner- Leake, Neshoba, and Newton Counties-MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-leake-neshoba-and-newton-counties-ms?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Carthage, MS |  |  | Dec 28 |
@@ -63,7 +65,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse (RN) $10,000 Sign On Bonus](https://nursingjobs.now/jobs/agape-care-group/registered-nurse-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Vicksburg, MS and 4 more |  |  | Nov 24 |
 | **$10,000** | [Registered Nurse - 7p - 7a Acute](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-7p-7a-acute?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Meridian, MS | $27/hr |  | Nov 17 |
 | **$10,000** | [Registered Nurse - 7p - 7a Adolescents](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-7p-7a-adolescents?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Meridian, MS | $27/hr |  | Nov 17 |
-| **$5,000** | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Humana](../employers/humana.md) | Washington, NC and 102 more | $47,700-$87,600/yr |  | Dec 28 |
+| **$5,000** | [On-Call Registered Nurse (RN) - $5k Sign On Bonus](https://nursingjobs.now/jobs/carpenter-health-network/on-call-registered-nurse-rn-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Carpenter Health Network](../employers/carpenter-health-network.md) | Gulfport, MS |  |  | Dec 17 |
 | **$5,000** | [Registered Nurse (RN) $5,000 Sign On Bonus!](https://nursingjobs.now/jobs/agape-care-group/registered-nurse-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Muskogee, OK and 2 more |  |  | Dec 16 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

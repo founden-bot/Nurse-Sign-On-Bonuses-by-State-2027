@@ -1,17 +1,17 @@
 ---
 title: "Baylor Scott & White Health: Nurse Sign-On Bonuses (2027)"
-description: "43 open nursing jobs at Baylor Scott & White Health with a sign-on bonus, up to $75,000. Updated every day."
+description: "44 open nursing jobs at Baylor Scott & White Health with a sign-on bonus, up to $75,000. Updated every day."
 ---
 
 # Baylor Scott & White Health: Nurse Sign-On Bonuses (2027)
 
-**43 open nursing jobs at Baylor Scott & White Health state a sign-on bonus: $10,000 in the middle, $75,000 at most. Updated Dec 29, 2026.**
+**44 open nursing jobs at Baylor Scott & White Health state a sign-on bonus: $10,000 in the middle, $75,000 at most. Updated Dec 30, 2026.**
 
 In Texas. [Baylor Scott & White Health on NursingJobs.Now](https://nursingjobs.now/employers/baylor-scott-and-white-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -31,9 +31,10 @@ In Texas. [Baylor Scott & White Health on NursingJobs.Now](https://nursingjobs.n
 | **$15,000** | [CVOR RN 15k Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/cvor-rn-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Irving, TX |  |  | Nov 18 |
 | **$15,000** | [RN Med Oncology Nights 15K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-oncology-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Grapevine, TX |  |  | Nov 18 |
 | **$15,000** | [RN Medical Surgical Telemetry Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-medical-surgical-telemetry-nights?utm_source=github&utm_medium=bonus-list) | Rowlett, TX |  |  | Nov 17 |
+| **$10,000** | [RN Neuro ICU FT Day](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu-ft-day?utm_source=github&utm_medium=bonus-list) | Dallas, TX |  |  | Dec 29 |
+| **$10,000** | [RN ED](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 2 more |  |  | Dec 29 |
+| **$10,000** | [RN Emergency Department](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 2 more |  |  | Dec 29 |
 | **$10,000** | [RN ED FT Evening](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed-ft-evening?utm_source=github&utm_medium=bonus-list) | Irving, TX |  |  | Dec 22 |
-| **$10,000** | [RN ED](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 2 more |  |  | Dec 21 |
-| **$10,000** | [RN Emergency Department](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 2 more |  |  | Dec 18 |
 | **$10,000** | [RN ICU FT Nights 10K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-ft-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Worth, TX |  |  | Dec 17 |
 | **$10,000** | [RN Neuro ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 1 more |  |  | Dec 16 |
 | **$10,000** | [RN Internal Medicine](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-internal-medicine?utm_source=github&utm_medium=bonus-list) | Dallas, TX |  |  | Dec 16 |
@@ -55,9 +56,9 @@ In Texas. [Baylor Scott & White Health on NursingJobs.Now](https://nursingjobs.n
 | **$5,000** | [Nurse Practitioner - Vascular](https://nursingjobs.now/jobs/baylor-scott-and-white-health/nurse-practitioner-vascular?utm_source=github&utm_medium=bonus-list) | Temple, TX |  |  | Dec 10 |
 | **$5,000** | [RN Neuro Tele Nights 5K Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-tele-nights-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Grapevine, TX |  |  | Nov 23 |
 | **$5,000** | [RN Neuro PCU Nights 5K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-pcu-nights-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Grapevine, TX |  |  | Nov 23 |
+| **$1,000** | [ED Support Tech](https://nursingjobs.now/jobs/baylor-scott-and-white-health/ed-support-tech?utm_source=github&utm_medium=bonus-list) | Dallas, TX and 3 more |  |  | Dec 29 |
 | **$1,000** | [Patient Care Technician PCT - Nights - Lake Pointe](https://nursingjobs.now/jobs/baylor-scott-and-white-health/patient-care-technician-pct-nights-lake-pointe?utm_source=github&utm_medium=bonus-list) | Rowlett, TX |  |  | Dec 9 |
 | **$1,000** | [Patient Care Technician PCT - Days - Lake Pointe](https://nursingjobs.now/jobs/baylor-scott-and-white-health/patient-care-technician-pct-days-lake-pointe?utm_source=github&utm_medium=bonus-list) | Rowlett, TX |  |  | Dec 9 |
-| **$1,000** | [Patient Care Tech PCT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/patient-care-tech-pct-nights?utm_source=github&utm_medium=bonus-list) | Dallas, TX |  |  | Nov 25 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

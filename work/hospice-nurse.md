@@ -1,23 +1,23 @@
 ---
 title: "Hospice nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "78 open Hospice nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Hospice nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**76 open jobs state a sign-on bonus, at 30 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 29, 2026.**
+**78 open jobs state a sign-on bonus, at 31 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 30, 2026.**
 
 [Hospice nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/hospice-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [UnitedHealth Group](../employers/unitedhealth-group.md) | 17 | $7,500 | $10,000 |
+| [UnitedHealth Group](../employers/unitedhealth-group.md) | 18 | $7,500 | $10,000 |
 | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | 12 | $15,000 | $25,000 |
 | [Trinity Health](../employers/trinity-health.md) | 6 | $10,000 | $10,000 |
 | [Elara Caring](../employers/elara-caring.md) | 3 | $5,000 | $5,000 |
@@ -27,9 +27,9 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | [Baystate Health](../employers/baystate-health.md) | 2 | $3,000 | up to $3,000 |
 | [Essentia Health](../employers/essentia-health.md) | 2 | $7,500 | up to $7,500 |
 | [Guthrie](../employers/guthrie.md) | 2 | $37,500 | up to $50,000 |
+| [Jefferson Health](../employers/jefferson-health.md) | 2 | $20,000 | $25,000 |
 | [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | 2 | $10,000 | $10,000 |
-| [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | 2 | $6,000 | $7,000 |
-| [Saint Francis Healthcare System](../employers/saint-francis-healthcare-system.md) | 2 | $15,000 | $20,000 |
+| [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | 2 | $7,000 | $7,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 2 | $10,000 | up to $10,000 |
 | [AdventHealth](../employers/adventhealth.md) | 1 | $10,000 | up to $10,000 |
 | [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -44,6 +44,7 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | [Monument Health](../employers/monument-health.md) | 1 | $10,000 | up to $10,000 |
 | [National Church Residences](https://nursingjobs.now/employers/national-church-residences?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Rochester Regional Health](../employers/rochester-regional-health.md) | 1 | $20,000 | up to $20,000 |
+| [Saint Francis Healthcare System](../employers/saint-francis-healthcare-system.md) | 1 | $10,000 | $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $5,000 | $5,000 |
 | [Shalom Hospice of Washington](https://nursingjobs.now/employers/shalom-hospice-of-washington?utm_source=github&utm_medium=bonus-list) | 1 | $7,000 | $7,000 |
 | [Signature Healthcare at Home Eugene](https://nursingjobs.now/employers/signature-healthcare-at-home-eugene?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | up to $5,000 |
@@ -53,6 +54,7 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **up to $50,000** | [Registered Nurse - Palliative/Pulmonary - Full Time - Nights](https://nursingjobs.now/jobs/guthrie/registered-nurse-palliative-pulmonary-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 14 |
+| **$25,000** | [Hospice Case Manager Registered Nurse RN $25,000 Sign on Bonus Schuylkill or Carbon County](https://nursingjobs.now/jobs/jefferson-health/hospice-case-manager-registered-nurse-rn-25-000-sign-on-bonus-schuylkill-or-carbon-county?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Allentown, PA |  |  | Dec 29 |
 | **$25,000** | [Hospice Case Manager Registered Nurse RN $25,000 Sign on Bonus Schuylkill or Carbon County](https://nursingjobs.now/jobs/lehigh-valley-health-network/hospice-case-manager-registered-nurse-rn-25-000-sign-on-bonus-schuylkill-or-carbon-county?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | Allentown, PA |  |  | Dec 15 |
 | **$25,000** | [Hospice On Call Registered Nurse RN Weekend Nights $25,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/hospice-on-call-registered-nurse-rn-weekend-nights-25-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | East Stroudsburg, PA |  |  | Dec 8 |
 | **$25,000** | [Hospice Case Manager Registered Nurse RN $25,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/hospice-case-manager-registered-nurse-rn-25-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | East Stroudsburg, PA |  |  | Dec 2 |
@@ -60,7 +62,7 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | **$25,000** | [Hospice RN - Case Manager](https://nursingjobs.now/jobs/guthrie/hospice-rn-case-manager?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Vestal, NY | $39.00-$54.12/hr |  | Nov 25 |
 | **$20,000** | [Weekend Hospice Admissions Registered Nurse $20,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/weekend-hospice-admissions-registered-nurse-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | Allentown, PA |  |  | Dec 8 |
 | **up to $20,000** | [Registered Nurse (R.N.) Palliative Case Manager - Home Care (Full-Time, Days) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-r-n-palliative-case-manager-home-care-full-time-days-rochester-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Rochester, NY | $80,322-$107,024/yr |  | Dec 3 |
-| **$20,000** | [Hospice Registered Nurse (RN) Sign On Bonus](https://nursingjobs.now/jobs/saint-francis-healthcare-system/hospice-registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Saint Francis Healthcare System](../employers/saint-francis-healthcare-system.md) | Cape Girardeau, MO |  |  | Dec 1 |
+| **$15,000** | [Registered Nurse RN Hospice Case Manager $15,000 Sign on Bonus Bethlehem and Center Valley Area](https://nursingjobs.now/jobs/jefferson-health/registered-nurse-rn-hospice-case-manager-15-000-sign-on-bonus-bethlehem-and-center-valley?utm_source=github&utm_medium=bonus-list) | [Jefferson Health](../employers/jefferson-health.md) | Allentown, PA |  |  | Dec 29 |
 | **up to $15,000** | [Registered Nurse Hospice](https://nursingjobs.now/jobs/upmc/registered-nurse-hospice?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Greensburg, PA and 1 more | $39.50-$46.39/hr | 24 months | Dec 16 |
 | **$15,000** | [Hospice Registered Nurse - $15k Hiring Bonus](https://nursingjobs.now/jobs/corsocare/hospice-registered-nurse-15k-hiring-bonus?utm_source=github&utm_medium=bonus-list) | [CorsoCare](https://nursingjobs.now/employers/corsocare?utm_source=github&utm_medium=bonus-list) | Martinsville, IN |  |  | Dec 16 |
 | **$15,000** | [Weekend Home Hospice Visit Nurse RN $15,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/weekend-home-hospice-visit-nurse-rn-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | Allentown, PA |  |  | Dec 14 |
@@ -74,6 +76,7 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | **$15,000** | [Weekend Hospice Visit Registered Nurse $15,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/weekend-hospice-visit-registered-nurse-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Lehigh Valley Health Network](../employers/lehigh-valley-health-network.md) | Allentown, PA |  |  | Dec 2 |
 | **up to $15,000** | [Hospice RN Case Manager - IL - Sign on Bonus Eligible](https://nursingjobs.now/jobs/bjc-healthcare/hospice-rn-case-manager-il-sign-on-bonus-eligible?utm_source=github&utm_medium=bonus-list) | [BJC HealthCare](../employers/bjc-healthcare.md) | Glen Carbon, IL | $71,760-$116,688/yr |  | Dec 1 |
 | **up to $15,000** | [Hospice RN Case Manager - MO - Sign on Bonus Eligible](https://nursingjobs.now/jobs/bjc-healthcare/hospice-rn-case-manager-mo-sign-on-bonus-eligible?utm_source=github&utm_medium=bonus-list) | [BJC HealthCare](../employers/bjc-healthcare.md) | St. Louis, MO | $71,760-$116,688/yr |  | Nov 17 |
+| **$10,000** | [RN Hospice Admission Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admission-nurse?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | East Hartford, CT | $87,560-$131,340/yr |  | Dec 29 |
 | **$10,000** | [RN Hospice Admissions Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admissions-nurse?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | East Hartford, CT | $87,560-$131,340/yr |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Respiratory Specialty and Palliative Care Unit - 50%-90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-respiratory-specialty-and-palliative-care-unit-50-90?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Respiratory Specialty and Palliative Care Unit - 60% - WEO](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-respiratory-specialty-and-palliative-care-unit-60-weo?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
@@ -104,6 +107,7 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | **$7,500** | [Hospice RN Case Manager After Hours Weekends- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-after-hours-weekends-flagstaff-az?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Flagstaff, AZ | $74,560-$111,840/yr |  | Dec 1 |
 | **$7,000** | [Hospice After Hours Registered Nurse - 7 On / 7 Off - $7,000 Sign on Bonus](https://nursingjobs.now/jobs/optimal-care/hospice-after-hours-registered-nurse-7-on-7-off-7-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Kalamazoo, MI | $85,000-$90,000/yr |  | Dec 28 |
 | **$7,000** | [RN Case Manager Hospice](https://nursingjobs.now/jobs/shalom-hospice-of-washington/rn-case-manager-hospice?utm_source=github&utm_medium=bonus-list) | [Shalom Hospice of Washington](https://nursingjobs.now/employers/shalom-hospice-of-washington?utm_source=github&utm_medium=bonus-list) | Bremerton, WA | $50-$55/hr |  | Dec 26 |
+| **$7,000** | [Hospice After Hours Registered Nurse - Lansing - $7,000 Sign On](https://nursingjobs.now/jobs/optimal-care/hospice-after-hours-registered-nurse-lansing-7-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Lansing, MI |  |  | Dec 2 |
 | **$5,000** | [New Grad Nurse (RN)-Hospice Residency Program](https://nursingjobs.now/jobs/empath-health/new-grad-nurse-rn-hospice-residency-program?utm_source=github&utm_medium=bonus-list) | [Empath Health](https://nursingjobs.now/employers/empath-health?utm_source=github&utm_medium=bonus-list) | Bradenton, FL |  |  | Dec 28 |
 | **$5,000** | [RN (Registered Nurse) Hospice Case Manager](https://nursingjobs.now/jobs/phoenix-home-care-and-hospice/rn-registered-nurse-hospice-case-manager?utm_source=github&utm_medium=bonus-list) | [Phoenix Home Care and Hospice](../employers/phoenix-home-care-and-hospice.md) | Joplin, Missouri and 1 more |  |  | Dec 23 |
 | **$5,000** | [Hospice RN - Fayetteville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-fayetteville-nc-full-time?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Fayetteville, NC | $79,000-$84,000/yr |  | Dec 23 |
@@ -118,13 +122,12 @@ description: "76 open Hospice nurse jobs with a sign-on bonus, $10,000 in the mi
 | **$5,000** | [Hospice Registered Nurse Case Manager $5,000 SIGN ON BONUS](https://nursingjobs.now/jobs/elara-caring/hospice-registered-nurse-case-manager-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Leawood, KS and 1 more |  |  | Dec 9 |
 | **$5,000** | [Hospice On Call RN Part Time](https://nursingjobs.now/jobs/trinity-health/hospice-on-call-rn-part-time?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Monticello, IA |  |  | Dec 8 |
 | **$5,000** | [Hospice RN - Wytheville, VA - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-wytheville-va-full-time?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Wytheville, VA | $71,640-$107,460/yr |  | Dec 8 |
-| **$5,000** | [Hospice After Hours Registered Nurse - Lansing - $5,000 Sign On](https://nursingjobs.now/jobs/optimal-care/hospice-after-hours-registered-nurse-lansing-5-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Lansing, MI |  |  | Dec 2 |
 | **$5,000** | [$5,000 Sign On Bonus FT Hospice RN Case Manager](https://nursingjobs.now/jobs/national-church-residences/5-000-sign-on-bonus-ft-hospice-rn-case-manager?utm_source=github&utm_medium=bonus-list) | [National Church Residences](https://nursingjobs.now/employers/national-church-residences?utm_source=github&utm_medium=bonus-list) | Central Ohio Hospice, OH and 4 more |  |  | Dec 2 |
 | **$5,000** | [RN Case Manager - Full Time / Elite Home Health & Hospice / LC Valley Area](https://nursingjobs.now/jobs/elite-home-health-and-hospice/rn-case-manager-full-time-elite-home-health-hospice-lc-valley-area?utm_source=github&utm_medium=bonus-list) | [Elite Home Health and Hospice](https://nursingjobs.now/employers/elite-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | Elite-WA-Clarkston | $85,000-$110,000/yr |  | Nov 30 |
 | **$5,000** | [RN Hospice $5,000 Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Fort Worth, TX | $79,600-$119,400/yr |  | Nov 25 |
 | **$5,000** | [RN Case Manager - Full Time Days - Hospice](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-full-time-days-hospice?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Nisswa, MN | $36.50-$51.00/hr |  | Nov 19 |
 | **$3,500** | [RN Visiting Care Coordinator / Hospice](https://nursingjobs.now/jobs/centracare/rn-visiting-care-coordinator-hospice?utm_source=github&utm_medium=bonus-list) | [CentraCare](../employers/centracare.md) | Redwood Falls, MN | $41.46-$69.18/hr |  | Dec 17 |
-| **$3,000** | [Registered Nurse Hospice Case Manager $3000 sign on bonus!](https://nursingjobs.now/jobs/buckeye-hospice-and-palliative-care-services/registered-nurse-hospice-case-manager-3000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Buckeye Hospice and Palliative Care Services](https://nursingjobs.now/employers/buckeye-hospice-and-palliative-care-services?utm_source=github&utm_medium=bonus-list) | Medina, OH and 3 more | $78,000-$84,000/yr |  | Dec 17 |
+| **$3,000** | [Registered Nurse Case Manager (Hospice)](https://nursingjobs.now/jobs/buckeye-hospice-and-palliative-care-services/registered-nurse-case-manager-hospice?utm_source=github&utm_medium=bonus-list) | [Buckeye Hospice and Palliative Care Services](https://nursingjobs.now/employers/buckeye-hospice-and-palliative-care-services?utm_source=github&utm_medium=bonus-list) | Medina, OH | $78,000-$84,000/yr |  | Dec 29 |
 | **up to $3,000** | [Hospice Registered Nurse](https://nursingjobs.now/jobs/baystate-health/hospice-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Baystate Health](../employers/baystate-health.md) | Springfield, Massachusetts | $37.05-$50.36/hr |  | Nov 20 |
 | **up to $3,000** | [Hospice RN](https://nursingjobs.now/jobs/baystate-health/hospice-rn?utm_source=github&utm_medium=bonus-list) | [Baystate Health](../employers/baystate-health.md) | Springfield, Massachusetts | $37.05-$50.36/hr |  | Nov 20 |
 | **$2,500** | [Registered Nurse - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Clarksville, TN |  |  | Dec 4 |

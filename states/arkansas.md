@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Arkansas (2027)"
-description: "55 open nurse jobs in Arkansas with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "56 open nurse jobs in Arkansas with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Arkansas (2027)
 
-**55 open RN and LPN jobs in Arkansas state a sign-on bonus, at 8 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 29, 2026.**
+**56 open RN and LPN jobs in Arkansas state a sign-on bonus, at 9 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Arkansas, with filters](https://nursingjobs.now/sign-on-bonus-jobs/arkansas?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -21,11 +21,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|
 | [Baxter Health](../employers/baxter-health.md) | 12 | $10,000 | up to $15,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 11 | $25,000 | up to $25,000 |
-| [Mercy](../employers/mercy.md) | 11 | $10,000 | $10,000 |
+| [Mercy](../employers/mercy.md) | 10 | $10,000 | $10,000 |
 | [Arkansas Children's](../employers/arkansas-childrens.md) | 6 | $10,000 | $10,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 5 | $10,000 | up to $12,000 |
 | [Unity Health](../employers/unity-health.md) | 5 | $15,000 | $15,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 4 | $12,500 | $20,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 3 | $15,000 | $20,000 |
+| [StoneBridge Senior Living](https://nursingjobs.now/employers/stonebridge-senior-living?utm_source=github&utm_medium=bonus-list) | 3 | $2,500 | $7,500 |
 | [Perimeter Healthcare](../employers/perimeter-healthcare.md) | 1 | $10,000 | $10,000 |
 
 ## Nurse practitioners
@@ -63,19 +64,16 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Clyde, NC and 4 more |  | 24 months | Dec 10 |
 | **$20,000** | [Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND and 2 more | $26.14-$41.60/hr |  | Dec 3 |
 | **up to $15,000** | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ and 36 more |  |  | Dec 28 |
-| **$15,000** | [Registered Nurse RN, FT, $15,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-ft-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | AR and 1 more |  |  | Dec 16 |
-| **$15,000** | [Registered Nurse RN, FT, Compass, $15,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-ft-compass-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR and 2 more |  |  | Dec 15 |
+| **$15,000** | [Registered Nurse RN, FT, $15,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-ft-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | AR |  |  | Dec 16 |
+| **$15,000** | [Registered Nurse RN, FT, Compass, $15,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-ft-compass-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR and 1 more |  |  | Dec 15 |
 | **up to $15,000** | [Registered Nurse (RN) Staff - 2 South Progressive Care Unit (PCU)](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-2-south-progressive-care-unit-pcu?utm_source=github&utm_medium=bonus-list) | [Baxter Health](../employers/baxter-health.md) | Mountain Home, AR |  |  | Dec 2 |
 | **$15,000** | [Clinical Supervisor Behavior Health RN, FT, $15 K sign-on-bonus](https://nursingjobs.now/jobs/unity-health/clinical-supervisor-behavior-health-rn-ft-15-k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Newport, AR |  |  | Nov 16 |
 | **$15,000** | [Registered Nurse RN, FT, Courage, $15,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-rn-ft-courage-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR |  |  | Nov 16 |
 | **up to $12,000** | [RN Registered Nurse Sign On](https://nursingjobs.now/jobs/acadia-healthcare/rn-registered-nurse-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Barling, AR |  |  | Nov 30 |
-| **up to $10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Oak Creek, WI and 40 more |  |  | Dec 28 |
-| **$10,000** | [RN II](https://nursingjobs.now/jobs/arkansas-childrens/rn-ii?utm_source=github&utm_medium=bonus-list) | [Arkansas Children's](../employers/arkansas-childrens.md) | Little Rock, AR and 1 more |  |  | Dec 28 |
 | **$10,000** | [Registered Nurse RN](https://nursingjobs.now/jobs/perimeter-healthcare/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Perimeter Healthcare](../employers/perimeter-healthcare.md) | St. Robert, MO and 2 more |  |  | Dec 28 |
-| **$10,000** | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Raleigh, NC and 36 more |  |  | Dec 27 |
+| **$10,000** | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Winchester, KY and 3 more |  |  | Dec 24 |
 | **$10,000** | [Registered Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Dec 21 |
 | **$10,000** | [RN III](https://nursingjobs.now/jobs/arkansas-childrens/rn-iii?utm_source=github&utm_medium=bonus-list) | [Arkansas Children's](../employers/arkansas-childrens.md) | Little Rock, AR |  |  | Dec 18 |
-| **$10,000** | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Dec 18 |
 | **$10,000** | [Registered Nurse - Medical 4 (4200/4300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-days?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Dec 18 |
 | **$10,000** | [RN II CVICU](https://nursingjobs.now/jobs/arkansas-childrens/rn-ii-cvicu?utm_source=github&utm_medium=bonus-list) | [Arkansas Children's](../employers/arkansas-childrens.md) | Little Rock, AR |  |  | Dec 17 |
 | **$10,000** | [RN II NICU](https://nursingjobs.now/jobs/arkansas-childrens/rn-ii-nicu?utm_source=github&utm_medium=bonus-list) | [Arkansas Children's](../employers/arkansas-childrens.md) | Little Rock, AR |  |  | Dec 17 |
@@ -100,8 +98,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN Day Shift - $10,000 Sign On](https://nursingjobs.now/jobs/acadia-healthcare/rn-day-shift-10-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Texarkana, AR | $38/hr |  | Nov 23 |
 | **$10,000** | [RN - ICU Stepdown 3300 (Weekend Only - Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-stepdown-3300-weekend-only-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Fort Smith, AR |  |  | Nov 23 |
 | **up to $10,000** | [Registered Nurse (RN) Staff - Float](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-float?utm_source=github&utm_medium=bonus-list) | [Baxter Health](../employers/baxter-health.md) | Mountain Home, AR |  |  | Nov 18 |
+| **$7,500** | [LPN- Day Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/lpn-day-shift?utm_source=github&utm_medium=bonus-list) | [StoneBridge Senior Living](https://nursingjobs.now/employers/stonebridge-senior-living?utm_source=github&utm_medium=bonus-list) | Jefferson City, MO and 6 more |  |  | Dec 29 |
+| **$5,000** | [RN II](https://nursingjobs.now/jobs/arkansas-childrens/rn-ii?utm_source=github&utm_medium=bonus-list) | [Arkansas Children's](../employers/arkansas-childrens.md) | Little Rock, AR and 1 more |  |  | Dec 29 |
 | **$5,000** | [Registered Nurse (RN), Clinic - Baxter Health College Street Family Clinic](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-clinic-baxter-health-college-street-family-clinic?utm_source=github&utm_medium=bonus-list) | [Baxter Health](../employers/baxter-health.md) | Mountain Home, AR |  |  | Dec 16 |
 | **$5,000** | [FT LPN Sign On](https://nursingjobs.now/jobs/acadia-healthcare/ft-lpn-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Barling, AR |  |  | Nov 30 |
+| **$2,500** | [Certified Nursing Asst.- Day Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-day-shift?utm_source=github&utm_medium=bonus-list) | [StoneBridge Senior Living](https://nursingjobs.now/employers/stonebridge-senior-living?utm_source=github&utm_medium=bonus-list) | Jefferson City, MO and 7 more |  |  | Dec 29 |
+| **$2,500** | [Certified Nursing Asst- Night Shift](https://nursingjobs.now/jobs/stonebridge-senior-living/certified-nursing-asst-night-shift?utm_source=github&utm_medium=bonus-list) | [StoneBridge Senior Living](https://nursingjobs.now/employers/stonebridge-senior-living?utm_source=github&utm_medium=bonus-list) | Jefferson City, MO and 5 more |  |  | Dec 29 |
 | **$2,500** | [LPN Home Health](https://nursingjobs.now/jobs/commonspirit-health/lpn-home-health?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Richmond, IN and 6 more | $24.27-$38/hr |  | Dec 16 |
 | **$2,000** | [LPN, LTACH, Nights, FT, $2000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/lpn-ltach-nights-ft-2000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR |  |  | Dec 24 |
 | **$1,000** | [Licensed Practical Nurse (LPN) Clinic - Baxter Health Meds-Peds Clinic](https://nursingjobs.now/jobs/baxter-health/licensed-practical-nurse-lpn-clinic-baxter-health-meds-peds-clinic?utm_source=github&utm_medium=bonus-list) | [Baxter Health](../employers/baxter-health.md) | Mountain Home, AR |  |  | Dec 16 |

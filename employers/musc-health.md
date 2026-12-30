@@ -1,21 +1,25 @@
 ---
 title: "MUSC Health: Nurse Sign-On Bonuses (2027)"
-description: "54 open nursing jobs at MUSC Health with a sign-on bonus, up to $50,000. Updated every day."
+description: "59 open nursing jobs at MUSC Health with a sign-on bonus, up to $50,000. Updated every day."
 ---
 
 # MUSC Health: Nurse Sign-On Bonuses (2027)
 
-**54 open nursing jobs at MUSC Health state a sign-on bonus: $30,000 in the middle, $50,000 at most. Updated Dec 29, 2026.**
+**59 open nursing jobs at MUSC Health state a sign-on bonus: $30,000 in the middle, $50,000 at most. Updated Dec 30, 2026.**
 
 In South Carolina. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/employers/musc-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$50,000** | [Certified Registered Nurse Anesthetist (CRNA) - Charleston](https://nursingjobs.now/jobs/musc-health/certified-registered-nurse-anesthetist-crna-charleston?utm_source=github&utm_medium=bonus-list) | Charleston, SC and 3 more |  |  | Dec 16 |
+| **$30,000** | [Registered Nurse II - ED- Downtown](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-ed-downtown?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse- Newborn Nursery Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse -Weekend Work Plan Days NE Medsurg](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-days-ne-medsurg?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse - Weekend Work Plan - Medsurg NE Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-medsurg-ne-days?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 29 |
 | **$30,000** | [Registered Nurse EP Lab 7-5:30p](https://nursingjobs.now/jobs/musc-health/registered-nurse-ep-lab-7-5-30p?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 28 |
 | **$30,000** | [Registered Nurse - PCU Weekend Work Plan](https://nursingjobs.now/jobs/musc-health/registered-nurse-pcu-weekend-work-plan?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 22 |
 | **$30,000** | [Registered Nurse - ICU - Camden](https://nursingjobs.now/jobs/musc-health/registered-nurse-icu-camden?utm_source=github&utm_medium=bonus-list) | Camden, SC |  |  | Dec 21 |
@@ -36,7 +40,6 @@ In South Carolina. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/empl
 | **$30,000** | [Registered Nurse - Labor & Delivery- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-labor-delivery-northeast-nights?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast-Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-days?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-nights?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 3 |
-| **$30,000** | [Registered Nurse- Newborn Nursery- Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse - Newborn Nursery- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-nights?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse II - ED NE](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-ed-ne?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 2 |
 | **$30,000** | [Registered Nurse - Medsurg NE](https://nursingjobs.now/jobs/musc-health/registered-nurse-medsurg-ne?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 2 |
@@ -49,6 +52,7 @@ In South Carolina. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/empl
 | **$30,000** | [Registered Nurse II - RN Cath Lab](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Nov 18 |
 | **$30,000** | [Registered Nurse - MedTele](https://nursingjobs.now/jobs/musc-health/registered-nurse-medtele?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Nov 18 |
 | **$30,000** | [Registered Nurse - Weekend Work Plan - CSSU](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-cssu?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Nov 18 |
+| **up to $20,000** | [Registered Nurse II - Periop Float Team (Operating Room)](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-periop-float-team-operating-room?utm_source=github&utm_medium=bonus-list) | Charleston, SC |  | 24 months | Dec 29 |
 | **up to $20,000** | [Registered Nurse II - SJCH Peds OR](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-sjch-peds-or?utm_source=github&utm_medium=bonus-list) | North Charleston, SC and 1 more |  | 24 months | Dec 22 |
 | **$20,000** | [Registered Nurse (RN) / Emergency Days - $20,000 Sign-on](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-emergency-days-20-000-sign-on?utm_source=github&utm_medium=bonus-list) | Lancaster, SC |  |  | Dec 15 |
 | **$20,000** | [Registered Nurse / Progressive Care / $20k Sign On](https://nursingjobs.now/jobs/musc-health/registered-nurse-progressive-care-20k-sign-on?utm_source=github&utm_medium=bonus-list) | Lancaster, SC |  |  | Dec 14 |
@@ -67,6 +71,7 @@ In South Carolina. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/empl
 | **$10,000** | [New Grad RN - Medsurg Camden-Nights](https://nursingjobs.now/jobs/musc-health/new-grad-rn-medsurg-camden-nights?utm_source=github&utm_medium=bonus-list) | Camden, SC |  |  | Dec 17 |
 | **$10,000** | [Registered Nurse - RN EMPATH Unit (Emergency Psychiatric Assessment Treatment and Healing)](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-empath-unit-emergency-psychiatric-assessment-treatment-and-healing?utm_source=github&utm_medium=bonus-list) | Camden, SC |  |  | Dec 15 |
 | **$10,000** | [Registered Nurse II- Complex Intervention Unit](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-complex-intervention-unit?utm_source=github&utm_medium=bonus-list) | SC |  | 24 months | Dec 9 |
+| **$2,000** | [Registered Nurse- Chemotherapy Infusion (Bluffton)](https://nursingjobs.now/jobs/musc-health/registered-nurse-chemotherapy-infusion-bluffton?utm_source=github&utm_medium=bonus-list) | Bluffton, SC |  |  | Dec 29 |
 | **$2,000** | [Registered Nurse II- Breast Oncology Clinic](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-breast-oncology-clinic?utm_source=github&utm_medium=bonus-list) | Charleston, SC |  |  | Dec 21 |
 | **$2,000** | [Registered Nurse II - Cardio-Oncology Clinic](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-cardio-oncology-clinic?utm_source=github&utm_medium=bonus-list) | Charleston, SC |  |  | Dec 21 |
 

@@ -1,17 +1,17 @@
 ---
 title: "Riverside Health: Nurse Sign-On Bonuses (2027)"
-description: "39 open nursing jobs at Riverside Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "38 open nursing jobs at Riverside Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Riverside Health: Nurse Sign-On Bonuses (2027)
 
-**39 open nursing jobs at Riverside Health state a sign-on bonus: $7,000 in the middle, up to $15,000 at most. Updated Dec 29, 2026.**
+**38 open nursing jobs at Riverside Health state a sign-on bonus: $7,000 in the middle, up to $15,000 at most. Updated Dec 30, 2026.**
 
 In Virginia. [Riverside Health on NursingJobs.Now](https://nursingjobs.now/employers/riverside-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -31,7 +31,6 @@ In Virginia. [Riverside Health on NursingJobs.Now](https://nursingjobs.now/emplo
 | **$7,500** | [Registered Nurse (RN) - Full-time, Nights - Saluda - $7,500 Sign-on Bonus Offered!](https://nursingjobs.now/jobs/riverside-health/registered-nurse-rn-full-time-nights-saluda-7-500-sign-on-bonus-offered?utm_source=github&utm_medium=bonus-list) | Saluda, Virginia | $34.40-$47.30/hr |  | Dec 9 |
 | **up to $7,000** | [Registered Nurse General Surgery Part Time-Flexible Hours](https://nursingjobs.now/jobs/riverside-health/registered-nurse-general-surgery-part-time-flexible-hours?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 24 |
 | **up to $7,000** | [Registered Nurse (RN)-Cardiac Telemetry (CVT)-Full Time](https://nursingjobs.now/jobs/riverside-health/registered-nurse-rn-cardiac-telemetry-cvt-full-time?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 22 |
-| **up to $7,000** | [Registered Nurse (RN) - Med Surg - Full Time - Nights](https://nursingjobs.now/jobs/riverside-health/registered-nurse-rn-med-surg-full-time-nights?utm_source=github&utm_medium=bonus-list) | Williamsburg, Virginia | $38.60-$53.08/hr |  | Dec 22 |
 | **up to $7,000** | [Registered Nurse Med Surg Medical 4 (3-East) Part Time-Nights](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-4-3-east-part-time-nights?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 18 |
 | **up to $7,000** | [Registered Nurse Overflow Unit (4 South) Part Time-Days](https://nursingjobs.now/jobs/riverside-health/registered-nurse-overflow-unit-4-south-part-time-days?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 18 |
 | **up to $7,000** | [Registered Nurse Overflow Unit (4 South) Part-Time-Nights](https://nursingjobs.now/jobs/riverside-health/registered-nurse-overflow-unit-4-south-part-time-nights?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 18 |

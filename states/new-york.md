@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in New York (2027)"
-description: "270 open nurse jobs in New York with a sign-on bonus, $9,500 in the middle, by hospital and amount. Updated every day."
+description: "276 open nurse jobs in New York with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in New York (2027)
 
-**270 open RN and LPN jobs in New York state a sign-on bonus, at 45 employers. The middle bonus is $9,500, and the largest is $35,000 (Pathways Nursing and Rehabilitation Center). Updated Dec 29, 2026.**
+**276 open RN and LPN jobs in New York state a sign-on bonus, at 44 employers. The middle bonus is $10,000, and the largest is $35,000 (Pathways Nursing and Rehabilitation Center). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in New York, with filters](https://nursingjobs.now/sign-on-bonus-jobs/new-york?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -20,23 +20,23 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Centers Health Care](../employers/centers-health-care.md) | 58 | $5,000 | $10,000 |
-| [United Health Services (New York)](../employers/united-health-services-new-york.md) | 46 | $25,000 | $25,000 |
-| [Guthrie](../employers/guthrie.md) | 38 | $25,000 | $30,000 |
-| [Oswego Health](../employers/oswego-health.md) | 24 | $15,000 | $15,000 |
+| [United Health Services (New York)](../employers/united-health-services-new-york.md) | 44 | $25,000 | $25,000 |
+| [Guthrie](../employers/guthrie.md) | 39 | $25,000 | $30,000 |
+| [Oswego Health](../employers/oswego-health.md) | 30 | $15,000 | $15,000 |
 | [Trinity Health](../employers/trinity-health.md) | 11 | $6,000 | up to $10,000 |
+| [UnitedHealth Group](../employers/unitedhealth-group.md) | 10 | $6,250 | $20,000 |
 | [Van Duyn Center for Rehabilitation and Nursing](../employers/van-duyn-center-for-rehabilitation-and-nursing.md) | 10 | $8,000 | $8,000 |
-| [UnitedHealth Group](../employers/unitedhealth-group.md) | 9 | $5,000 | $20,000 |
 | [Rochester Regional Health](../employers/rochester-regional-health.md) | 8 | $20,000 | up to $20,000 |
 | [Champlain Valley Physicians Hospital](../employers/champlain-valley-physicians-hospital.md) | 7 | $10,000 | $10,000 |
 | [Bassett Healthcare Network](../employers/bassett-healthcare-network.md) | 6 | $20,000 | $20,000 |
 | [Alice Hyde Medical Center](https://nursingjobs.now/employers/alice-hyde-medical-center?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | up to $7,500 |
+| [Cooperstown Center](https://nursingjobs.now/employers/cooperstown-center?utm_source=github&utm_medium=bonus-list) | 3 | $5,000 | $5,000 |
 | [Crouse Hospital](https://nursingjobs.now/employers/crouse-hospital?utm_source=github&utm_medium=bonus-list) | 3 | $3,000 | $5,000 |
 | [Finger Lakes Health](https://nursingjobs.now/employers/finger-lakes-health?utm_source=github&utm_medium=bonus-list) | 3 | $10,000 | $10,000 |
 | [Golden Hill Nursing and Rehabilitation Center](https://nursingjobs.now/employers/golden-hill-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | 3 | $5,000 | $7,500 |
 | [The Grand Rehabilitation and Nursing at Rome](https://nursingjobs.now/employers/the-grand-rehabilitation-and-nursing-at-rome?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | $7,500 |
 | [UPMC](../employers/upmc.md) | 3 | $15,000 | up to $15,000 |
 | [Access: Supports for Living](https://nursingjobs.now/employers/access-supports-for-living?utm_source=github&utm_medium=bonus-list) | 2 | $6,250 | $7,500 |
-| [Cooperstown Center](https://nursingjobs.now/employers/cooperstown-center?utm_source=github&utm_medium=bonus-list) | 2 | $5,000 | $5,000 |
 | [Cortland Park Rehabilitation and Nursing Center](https://nursingjobs.now/employers/cortland-park-rehabilitation-and-nursing-center?utm_source=github&utm_medium=bonus-list) | 2 | $4,500 | up to $6,000 |
 | [Newfane Rehab and Health Care Center](https://nursingjobs.now/employers/newfane-rehab-and-health-care-center?utm_source=github&utm_medium=bonus-list) | 2 | $11,000 | $12,000 |
 | [Pathways Nursing and Rehabilitation Center](../employers/pathways-nursing-and-rehabilitation-center.md) | 2 | $25,000 | $35,000 |
@@ -46,7 +46,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [BriteLife Recovery](https://nursingjobs.now/employers/britelife-recovery?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | 1 | $5,000 | $5,000 |
 | [Claxton-Hepburn Medical Center](https://nursingjobs.now/employers/claxton-hepburn-medical-center?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | up to $10,000 |
-| [Corning Center](https://nursingjobs.now/employers/corning-center?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Delaware Oaks](https://nursingjobs.now/employers/delaware-oaks?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | up to $7,500 |
 | [Ditmas Children's Nursing & Rehab](https://nursingjobs.now/employers/ditmas-childrens-nursing-and-rehab?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Ellenville Regional Hospital](https://nursingjobs.now/employers/ellenville-regional-hospital?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -118,8 +117,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [CNA $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pathways-nursing-and-rehabilitation-center/cna-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Pathways Nursing and Rehabilitation Center](../employers/pathways-nursing-and-rehabilitation-center.md) | Niskayuna, NY | $20-$24/hr |  | Dec 6 |
 | **$5,000** | [Patient Care Partner - 2 East - Full Time Nights](https://nursingjobs.now/jobs/guthrie/patient-care-partner-2-east-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Corning, NY and 1 more | $17.57-$25.32/hr |  | Dec 1 |
 | **$5,000** | [Patient Care Partner - 2 Ross - Full Time Evenings](https://nursingjobs.now/jobs/guthrie/patient-care-partner-2-ross-full-time-evenings?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Binghamton, NY | $17.34-$24.32/hr |  | Nov 25 |
+| **up to $4,500** | [Certified Nursing Assistant (CNA) - Long Term Care (Full-Time, Days) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-long-term-care-full-time-days-newark-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Newark, NY |  |  | Dec 28 |
+| **up to $4,500** | [Certified Nursing Assistant (CNA) - Long Term Care (Full-Time/Nights) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-long-term-care-full-time-nights-clifton-springs-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Clifton Springs, NY |  |  | Dec 28 |
 | **up to $4,500** | [Certified Nursing Assistant (CNA) - Clifton Springs Nursing Home (Full Time, Days) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-clifton-springs-nursing-home-full-time-days-clifton?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Clifton Springs, NY | $20.00-$22.00/hr |  | Dec 15 |
-| **up to $4,500** | [Certified Nursing Assistant (CNA), Long Term Care (Full-time, Days) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-long-term-care-full-time-days-newark-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Newark, NY | $19.50-$22.50/hr |  | Dec 7 |
 | **up to $4,500** | [Certified Nursing Assistant (CNA) Clifton Springs Nursing Home (Full Time, Evenings) - Clifton Springs, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-clifton-springs-nursing-home-full-time-evenings-clifton?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Clifton Springs, NY | $19.50-$22/hr |  | Dec 3 |
 | **up to $4,500** | [Certified Nursing Assistant (CNA), DeMay (Full-Time, Days) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-demay-full-time-days-newark-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Newark, NY | $19.50-$22.00/hr |  | Dec 3 |
 | **up to $4,500** | [Certified Nursing Assistant (CNA) (Full Time, Days) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/certified-nursing-assistant-cna-full-time-days-newark-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Newark, NY | $20.00-$22.00/hr |  | Nov 23 |
@@ -133,9 +133,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Certified Nursing Assistant (CNA) - Glens Falls, NY](https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-glens-falls-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Glens Falls, NY |  |  | Dec 18 |
 | **$3,000** | [Certified Nursing Assistant (CNA) - Elmira, NY](https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-elmira-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Elmira, NY |  |  | Dec 18 |
 | **$3,000** | [Certified Nursing Assistant (CNA) - Corning, NY](https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-corning-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Corning, NY |  |  | Dec 18 |
-| **$3,000** | [CNA - Skilled Nursing](https://nursingjobs.now/jobs/alice-hyde-medical-center/cna-skilled-nursing?utm_source=github&utm_medium=bonus-list) | [Alice Hyde Medical Center](https://nursingjobs.now/employers/alice-hyde-medical-center?utm_source=github&utm_medium=bonus-list) | Malone, NY | $23.19-$29.75/hr | 12 months | Dec 18 |
 
-The 40 largest of 65.
+The 40 largest of 69.
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -211,6 +210,11 @@ The 40 largest of 65.
 | **up to $20,000** | [Registered Nurse (RN), Community Health Nurse (Full-Time, Days/Evenings) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-community-health-nurse-full-time-days-evenings-rochester-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Rochester, NY | $78,005-$104,044/yr |  | Nov 22 |
 | **$20,000** | [Licensed Practical Nurse - Acute Care - Medical Inpatient Unit](https://nursingjobs.now/jobs/bassett-healthcare-network/licensed-practical-nurse-acute-care-medical-inpatient-unit?utm_source=github&utm_medium=bonus-list) | [Bassett Healthcare Network](../employers/bassett-healthcare-network.md) | Delhi, NY | $26.77/hr |  | Nov 20 |
 | **up to $20,000** | [Registered Nurse (RN), Community Health Nurse (Full-Time, Days) - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-community-health-nurse-full-time-days-rochester-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Rochester, NY | $78,005-$104,044/yr |  | Nov 19 |
+| **$15,000** | [RN, Fulton PrimeCare North](https://nursingjobs.now/jobs/oswego-health/rn-fulton-primecare-north?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Fulton, NY | $34.15-$36.77/hr |  | Dec 30 |
+| **$15,000** | [RN Unit Manager-Seneca Hill Manor](https://nursingjobs.now/jobs/oswego-health/rn-unit-manager-seneca-hill-manor?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $90,000-$102,000/yr |  | Dec 30 |
+| **$15,000** | [RN Utility Nurse, Seneca Hill Manor](https://nursingjobs.now/jobs/oswego-health/rn-utility-nurse-seneca-hill-manor?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 30 |
+| **$15,000** | [Women's Services RN, FT 7p-7a](https://nursingjobs.now/jobs/oswego-health/women-s-services-rn-ft-7p-7a?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 30 |
+| **up to $15,000** | [Licensed Practical Nurse- Nursing Unit 2 West - Full Time](https://nursingjobs.now/jobs/guthrie/licensed-practical-nurse-nursing-unit-2-west-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Corning, NY | $27.58-$40.58/hr |  | Dec 29 |
 | **up to $15,000** | [Staff Nurse CMH - Infusion](https://nursingjobs.now/jobs/united-health-services-new-york/staff-nurse-cmh-infusion?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Norwich, NY | $42.24-$59.92/hr |  | Dec 28 |
 | **up to $15,000** | [LPN Licensed Practical Nurse - Acute Care (Medical/Surgical 2S) - Full Time](https://nursingjobs.now/jobs/guthrie/lpn-licensed-practical-nurse-acute-care-medical-surgical-2s-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Cortland, NY | $27-$39.27/hr |  | Dec 22 |
 | **up to $15,000** | [LPN Licensed Practical Nurse - RCF (Resident Care Facility) - Full Time](https://nursingjobs.now/jobs/guthrie/lpn-licensed-practical-nurse-rcf-resident-care-facility-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Cortland, NY | $27.00-$39.27/hr |  | Dec 22 |
@@ -226,6 +230,7 @@ The 40 largest of 65.
 | **$15,000** | [Registered Nurse, Inpatient Psych FT Nights](https://nursingjobs.now/jobs/oswego-health/registered-nurse-inpatient-psych-ft-nights?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN, Cardiology](https://nursingjobs.now/jobs/oswego-health/rn-cardiology?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$41.62/hr |  | Dec 17 |
 | **$15,000** | [RN, Gynecology Office](https://nursingjobs.now/jobs/oswego-health/rn-gynecology-office?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Fulton, NY | $34.15-$36.77/hr |  | Dec 17 |
+| **$15,000** | [RN-ICU FT DAYS](https://nursingjobs.now/jobs/oswego-health/rn-icu-ft-days?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN-Med Surg FT 7a-7p](https://nursingjobs.now/jobs/oswego-health/rn-med-surg-ft-7a-7p?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN-Med Surg FT 7p-7a](https://nursingjobs.now/jobs/oswego-health/rn-med-surg-ft-7p-7a?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN NURSING SUPERVISOR, Full Time](https://nursingjobs.now/jobs/oswego-health/rn-nursing-supervisor-full-time?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $41.00-$53.31/hr |  | Dec 17 |
@@ -244,13 +249,13 @@ The 40 largest of 65.
 | **$15,000** | [LPN (Licensed Practical Nurse) $15,000 SIGN ON BONUS (3-11, 11-7a)](https://nursingjobs.now/jobs/pathways-nursing-and-rehabilitation-center/lpn-licensed-practical-nurse-15-000-sign-on-bonus-3-11-11-7a?utm_source=github&utm_medium=bonus-list) | [Pathways Nursing and Rehabilitation Center](../employers/pathways-nursing-and-rehabilitation-center.md) | Niskayuna, NY | $28-$32/hr |  | Dec 9 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.6 FTE /Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-6-fte-night?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $15,000** | [Registered Nurse - L&D / 0.75FTE / Night](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-75fte-night?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY |  |  | Dec 9 |
-| **up to $15,000** | [Registered Nurse - L&D / 0.8FTE / Day Rotational](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-l-d-0-8fte-day-rotational?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $15,000** | [Sr. Professional Staff Nurse, BSN](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-bsn?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Farrell, PA and 2 more | $44.36-$53.75/hr |  | Dec 7 |
 | **up to $15,000** | [LPN Staff I - Long Term Care (FT, Days) - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/lpn-staff-i-long-term-care-ft-days-newark-ny?utm_source=github&utm_medium=bonus-list) | [Rochester Regional Health](../employers/rochester-regional-health.md) | Newark, NY | $30.31-$36.48/hr |  | Nov 30 |
 | **up to $15,000** | [Sr. Professional Staff Nurse II - Wound Care](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-ii-wound-care?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Jamestown, NY | $47.21-$53.75/hr |  | Nov 27 |
 | **up to $15,000** | [Licensed Practical Nurse - OB/GYN - Full Time](https://nursingjobs.now/jobs/guthrie/licensed-practical-nurse-ob-gyn-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Owego, NY and 3 more | $22.24-$34.70/hr |  | Nov 25 |
 | **up to $15,000** | [LPN Licensed Practical Nurse - Walk-in Care (Shippers Rd) - Full Time](https://nursingjobs.now/jobs/guthrie/lpn-licensed-practical-nurse-walk-in-care-shippers-rd-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Vestal, NY | $22.24-$34.70/hr |  | Nov 21 |
 | **$12,000** | [RN (Registered Nurse)](https://nursingjobs.now/jobs/newfane-rehab-and-health-care-center/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Newfane Rehab and Health Care Center](https://nursingjobs.now/employers/newfane-rehab-and-health-care-center?utm_source=github&utm_medium=bonus-list) | East Amherst, NY and 1 more | $40-$45/hr |  | Dec 14 |
+| **$10,000** | [Registered Nurse - $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Kingston, NY | $38.09-$57.13/hr |  | Dec 29 |
 | **up to $10,000** | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/saratoga-hospital/registered-nurse-rn-icu?utm_source=github&utm_medium=bonus-list) | [Saratoga Hospital](https://nursingjobs.now/employers/saratoga-hospital?utm_source=github&utm_medium=bonus-list) | Saratoga Springs, NY | $38-$60/hr |  | Dec 28 |
 | **$10,000** | [Dialysis Nurse Manager ($10,000 Sign On Bonus)](https://nursingjobs.now/jobs/stony-brook-southampton-hospital/dialysis-nurse-manager-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Stony Brook Southampton Hospital](https://nursingjobs.now/employers/stony-brook-southampton-hospital?utm_source=github&utm_medium=bonus-list) | Southampton, NY | $125,000-$130,000/yr |  | Dec 26 |
 | **$10,000** | [LPN The Homestead LTC Skilled Nursing Facility](https://nursingjobs.now/jobs/finger-lakes-health/lpn-the-homestead-ltc-skilled-nursing-facility?utm_source=github&utm_medium=bonus-list) | [Finger Lakes Health](https://nursingjobs.now/employers/finger-lakes-health?utm_source=github&utm_medium=bonus-list) | Penn Yan, NY |  |  | Dec 24 |
@@ -268,7 +273,6 @@ The 40 largest of 65.
 | **$10,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/newfane-rehab-and-health-care-center/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Newfane Rehab and Health Care Center](https://nursingjobs.now/employers/newfane-rehab-and-health-care-center?utm_source=github&utm_medium=bonus-list) | Lockport, NY and 2 more | $25.25-$33/hr |  | Dec 12 |
 | **$10,000** | [Registered Nurse - Inpatient Behavioral Health - Night Shift](https://nursingjobs.now/jobs/trinity-health/registered-nurse-inpatient-behavioral-health-night-shift?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Syracuse, NY | $38.75-$54.85/hr |  | Dec 11 |
 | **$10,000** | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/champlain-valley-physicians-hospital/registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | [Champlain Valley Physicians Hospital](../employers/champlain-valley-physicians-hospital.md) | Plattsburgh, NY | $38.31-$58.40/hr |  | Dec 9 |
-| **$10,000** | [Licensed Practical Nurse (LPN), UHS Wilson and UHS BGH](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-lpn-uhs-wilson-and-uhs-bgh?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Binghamton, NY and 1 more | $27.80-$41.69/hr |  | Dec 9 |
 | **up to $10,000** | [Licensed Practical Nurse - Med Surg Ortho - MEM6](https://nursingjobs.now/jobs/united-health-services-new-york/licensed-practical-nurse-med-surg-ortho-mem6?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Binghamton, NY | $27.80-$41.69/hr |  | Dec 9 |
 | **$10,000** | [Pediatric Registered Nurse (RN) - PICU, NICU, or Pediatric ER](https://nursingjobs.now/jobs/ditmas-childrens-nursing-and-rehab/pediatric-registered-nurse-rn-picu-nicu-or-pediatric-er?utm_source=github&utm_medium=bonus-list) | [Ditmas Children's Nursing & Rehab](https://nursingjobs.now/employers/ditmas-childrens-nursing-and-rehab?utm_source=github&utm_medium=bonus-list) | Brooklyn, NY | $55-$65/hr |  | Dec 7 |
 | **up to $10,000** | [CAH - RN-ED](https://nursingjobs.now/jobs/claxton-hepburn-medical-center/cah-rn-ed?utm_source=github&utm_medium=bonus-list) | [Claxton-Hepburn Medical Center](https://nursingjobs.now/employers/claxton-hepburn-medical-center?utm_source=github&utm_medium=bonus-list) | Carthage, NY | $41.19-$58.37/hr |  | Dec 4 |
@@ -314,6 +318,7 @@ The 40 largest of 65.
 | **up to $6,000** | [Unit Manager RN](https://nursingjobs.now/jobs/cortland-park-rehabilitation-and-nursing-center/unit-manager-rn?utm_source=github&utm_medium=bonus-list) | [Cortland Park Rehabilitation and Nursing Center](https://nursingjobs.now/employers/cortland-park-rehabilitation-and-nursing-center?utm_source=github&utm_medium=bonus-list) | Cortland, NY | $80,000-$85,800/yr |  | Dec 17 |
 | **$6,000** | [Registered Nurse Supervisor](https://nursingjobs.now/jobs/evergreen-commons-rehabilitation-and-nursing-center/registered-nurse-supervisor?utm_source=github&utm_medium=bonus-list) | [Evergreen Commons Rehabilitation and Nursing Center](https://nursingjobs.now/employers/evergreen-commons-rehabilitation-and-nursing-center?utm_source=github&utm_medium=bonus-list) | East Greenbush, NY | $40-$42/hr |  | Dec 16 |
 | **up to $6,000** | [Registered Nurse - Cardiovascular Intensive Care Unit](https://nursingjobs.now/jobs/trinity-health/registered-nurse-cardiovascular-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Syracuse, NY | $39.90-$55.85/hr |  | Dec 10 |
+| **$5,000** | [LPN - Center for Orthopedics](https://nursingjobs.now/jobs/oswego-health/lpn-center-for-orthopedics?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Fulton, NY | $23.72-$27.90/hr |  | Dec 30 |
 | **$5,000** | [Licensed Practical Nurse (LPN) - Pulmonology, Crystal Run Healthcare](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-pulmonology-crystal-run-healthcare?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Middletown, NY | $20.00-$36.00/hr |  | Dec 22 |
 | **$5,000** | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Fishkill, NY and 1 more | $29.00-$52.00/hr |  | Dec 21 |
 | **$5,000** | [Admission RN- Oswego Health Home Care](https://nursingjobs.now/jobs/oswego-health/admission-rn-oswego-health-home-care?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Fulton, NY | $36.05-$41.20/hr |  | Dec 20 |
@@ -328,12 +333,8 @@ The 40 largest of 65.
 | **$5,000** | [RN Cart Nurse - Rochester, NY](https://nursingjobs.now/jobs/centers-health-care/rn-cart-nurse-rochester-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Rochester, NY |  |  | Dec 18 |
 | **$5,000** | [RN Weekend Supervisor - Overnight - Schenectady, NY](https://nursingjobs.now/jobs/centers-health-care/rn-weekend-supervisor-overnight-schenectady-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Schenectady, NY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN) - Granville, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-granville-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Granville, NY |  |  | Dec 18 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Whitehall, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-whitehall-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Whitehall, NY |  |  | Dec 18 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Fort Ann, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-fort-ann-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Fort Ann, NY |  |  | Dec 18 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Canandaigua, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-canandaigua-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Canandaigua, NY |  |  | Dec 18 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Newark, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-newark-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Newark, NY |  |  | Dec 18 |
 
-The 191 largest of 270. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/new-york?utm_source=github&utm_medium=bonus-list).
+The 193 largest of 276. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/new-york?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

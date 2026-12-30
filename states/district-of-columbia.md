@@ -5,11 +5,11 @@ description: "2 open nurse jobs in District of Columbia with a sign-on bonus, $1
 
 # Nurse Sign-On Bonuses in District of Columbia (2027)
 
-**2 open RN and LPN jobs in District of Columbia state a sign-on bonus, at 2 employers. The middle bonus is $11,000, and the largest is $15,000 (Universal Health Services). Updated Dec 29, 2026.**
+**2 open RN and LPN jobs in District of Columbia state a sign-on bonus, at 2 employers. The middle bonus is $11,000, and the largest is $15,000 (Universal Health Services). Updated Dec 30, 2026.**
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 

@@ -1,17 +1,17 @@
 ---
 title: "SolutionHealth: Nurse Sign-On Bonuses (2027)"
-description: "28 open nursing jobs at SolutionHealth with a sign-on bonus, up to $20,000. Updated every day."
+description: "27 open nursing jobs at SolutionHealth with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # SolutionHealth: Nurse Sign-On Bonuses (2027)
 
-**28 open nursing jobs at SolutionHealth state a sign-on bonus: $10,000 in the middle, up to $20,000 at most. Updated Dec 29, 2026.**
+**27 open nursing jobs at SolutionHealth state a sign-on bonus: $10,000 in the middle, up to $20,000 at most. Updated Dec 30, 2026.**
 
 In New Hampshire. [SolutionHealth on NursingJobs.Now](https://nursingjobs.now/employers/solutionhealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -24,7 +24,6 @@ In New Hampshire. [SolutionHealth on NursingJobs.Now](https://nursingjobs.now/em
 | **up to $15,000** | [Registered Nurse - CICU- Full Time- NIGHTS ONLY!](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-cicu-full-time-nights-only?utm_source=github&utm_medium=bonus-list) | NH |  |  | Dec 15 |
 | **up to $15,000** | [Registered Nurse- Adult Step Down Unit- Full Time- Nights](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-adult-step-down-unit-full-time-nights?utm_source=github&utm_medium=bonus-list) | NH |  |  | Dec 4 |
 | **up to $10,000** | [Clinical Nurse Manager- Cardiac Intermediate Care Unit- Full Time- Days](https://nursingjobs.now/jobs/solutionhealth/clinical-nurse-manager-cardiac-intermediate-care-unit-full-time-days?utm_source=github&utm_medium=bonus-list) | Manchester, NH |  |  | Dec 18 |
-| **up to $10,000** | [ED RN Registered Nurse - Emergency Department - Nights](https://nursingjobs.now/jobs/solutionhealth/ed-rn-registered-nurse-emergency-department-nights?utm_source=github&utm_medium=bonus-list) | Nashua, NH |  |  | Dec 15 |
 | **up to $10,000** | [Graduate Nurse - CICU - Full Time (January 2027 Cohort)](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-cicu-full-time-january-2027-cohort?utm_source=github&utm_medium=bonus-list) | NH |  |  | Dec 15 |
 | **up to $10,000** | [Graduate Nurse- FITCH- Full Time](https://nursingjobs.now/jobs/solutionhealth/graduate-nurse-fitch-full-time?utm_source=github&utm_medium=bonus-list) | Manchester, NH |  |  | Dec 15 |
 | **up to $10,000** | [Registered Nurse - Emergency Department - Full Time - Nights](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-emergency-department-full-time-nights?utm_source=github&utm_medium=bonus-list) | Nashua, NH |  |  | Dec 15 |

@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in South Carolina (2027)"
-description: "110 open nurse jobs in South Carolina with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "111 open nurse jobs in South Carolina with a sign-on bonus, $12,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in South Carolina (2027)
 
-**110 open RN and LPN jobs in South Carolina state a sign-on bonus, at 22 employers. The middle bonus is $10,000, and the largest is $30,000 (MUSC Health). Updated Dec 29, 2026.**
+**111 open RN and LPN jobs in South Carolina state a sign-on bonus, at 20 employers. The middle bonus is $12,000, and the largest is $30,000 (MUSC Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in South Carolina, with filters](https://nursingjobs.now/sign-on-bonus-jobs/south-carolina?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,28 +19,26 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [MUSC Health](../employers/musc-health.md) | 53 | $30,000 | $30,000 |
+| [MUSC Health](../employers/musc-health.md) | 58 | $30,000 | $30,000 |
 | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | 10 | $3,000 | $3,000 |
 | [Bon Secours](../employers/bon-secours.md) | 8 | $7,500 | up to $7,500 |
-| [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | 7 | $7,500 | $15,000 |
+| [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | 6 | $7,500 | $15,000 |
+| [PACS Group](../employers/pacs-group.md) | 4 | $5,000 | $5,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 3 | $10,000 | $10,000 |
-| [BAYADA Home Health Care](../employers/bayada.md) | 3 | $1,000 | $2,500 |
-| [PACS Group](../employers/pacs-group.md) | 3 | $5,000 | $5,000 |
 | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | 2 | $5,750 | $10,000 |
 | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | 2 | $6,250 | $7,500 |
 | [Greens at Hendersonville](https://nursingjobs.now/employers/greens-at-hendersonville?utm_source=github&utm_medium=bonus-list) | 2 | $12,000 | $12,000 |
 | [Interim HealthCare of the Midlands](https://nursingjobs.now/employers/interim-healthcare-of-the-midlands?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $10,000 |
-| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 2 | $5,250 | $7,500 |
 | [PruittHealth](../employers/pruitthealth.md) | 2 | $7,500 | $10,000 |
+| [TRS Healthcare](../employers/trs-healthcare.md) | 2 | $500 | $500 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 2 | $6,250 | $10,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 2 | $10,000 | $15,000 |
 | [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Autumn Care of Shallotte](https://nursingjobs.now/employers/autumn-care-of-shallotte?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
+| [BAYADA Home Health Care](../employers/bayada.md) | 1 | $5,000 | $5,000 |
 | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | 1 | $3,000 | $3,000 |
-| [Humana](../employers/humana.md) | 1 | $5,000 | $5,000 |
 | [McLeod Health](https://nursingjobs.now/employers/mcleod-health?utm_source=github&utm_medium=bonus-list) | 1 | $25,000 | $25,000 |
 | [Saber Health Group](https://nursingjobs.now/employers/saber-health-group?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $500 | $500 |
 
 ## Nurse practitioners
 
@@ -81,6 +79,10 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$30,000** | [Registered Nurse II - ED- Downtown](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-ed-downtown?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse- Newborn Nursery Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse -Weekend Work Plan Days NE Medsurg](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-days-ne-medsurg?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 29 |
+| **$30,000** | [Registered Nurse - Weekend Work Plan - Medsurg NE Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-medsurg-ne-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 29 |
 | **$30,000** | [Registered Nurse EP Lab 7-5:30p](https://nursingjobs.now/jobs/musc-health/registered-nurse-ep-lab-7-5-30p?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 28 |
 | **$30,000** | [Registered Nurse - PCU Weekend Work Plan](https://nursingjobs.now/jobs/musc-health/registered-nurse-pcu-weekend-work-plan?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 22 |
 | **$30,000** | [Registered Nurse - ICU - Camden](https://nursingjobs.now/jobs/musc-health/registered-nurse-icu-camden?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Camden, SC |  |  | Dec 21 |
@@ -101,7 +103,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$30,000** | [Registered Nurse - Labor & Delivery- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-labor-delivery-northeast-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast-Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
-| **$30,000** | [Registered Nurse- Newborn Nursery- Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse - Newborn Nursery- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse II - ED NE](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-ed-ne?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 2 |
 | **$30,000** | [Registered Nurse - Medsurg NE](https://nursingjobs.now/jobs/musc-health/registered-nurse-medsurg-ne?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 2 |
@@ -115,6 +116,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$30,000** | [Registered Nurse - MedTele](https://nursingjobs.now/jobs/musc-health/registered-nurse-medtele?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Nov 18 |
 | **$30,000** | [Registered Nurse - Weekend Work Plan - CSSU](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-work-plan-cssu?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Nov 18 |
 | **$25,000** | [Staff Nurse - Day Shift - Neuro Endovascular (Sign On Available!)](https://nursingjobs.now/jobs/mcleod-health/staff-nurse-day-shift-neuro-endovascular-sign-on-available?utm_source=github&utm_medium=bonus-list) | [McLeod Health](https://nursingjobs.now/employers/mcleod-health?utm_source=github&utm_medium=bonus-list) | Florence, SC |  |  | Dec 10 |
+| **up to $20,000** | [Registered Nurse II - Periop Float Team (Operating Room)](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-periop-float-team-operating-room?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Charleston, SC |  | 24 months | Dec 29 |
 | **up to $20,000** | [Registered Nurse II - SJCH Peds OR](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-sjch-peds-or?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | North Charleston, SC and 1 more |  | 24 months | Dec 22 |
 | **$20,000** | [Registered Nurse (RN) / Emergency Days - $20,000 Sign-on](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-emergency-days-20-000-sign-on?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Lancaster, SC |  |  | Dec 15 |
 | **$20,000** | [Registered Nurse / Progressive Care / $20k Sign On](https://nursingjobs.now/jobs/musc-health/registered-nurse-progressive-care-20k-sign-on?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Lancaster, SC |  |  | Dec 14 |
@@ -135,7 +137,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$12,000** | [RN/LPN Weekend Unit Manager](https://nursingjobs.now/jobs/greens-at-hendersonville/rn-lpn-weekend-unit-manager?utm_source=github&utm_medium=bonus-list) | [Greens at Hendersonville](https://nursingjobs.now/employers/greens-at-hendersonville?utm_source=github&utm_medium=bonus-list) | Transylvania County, NC and 2 more |  |  | Dec 29 |
 | **$12,000** | [Assistant Director of Nursing (ADON)](https://nursingjobs.now/jobs/greens-at-hendersonville/assistant-director-of-nursing-adon?utm_source=github&utm_medium=bonus-list) | [Greens at Hendersonville](https://nursingjobs.now/employers/greens-at-hendersonville?utm_source=github&utm_medium=bonus-list) | Hendersonville, NC and 2 more |  |  | Nov 23 |
 | **$10,000** | [Home Health Registered Nurse RN](https://nursingjobs.now/jobs/pruitthealth/home-health-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [PruittHealth](../employers/pruitthealth.md) | Rock Hill, SC and 1 more |  |  | Dec 24 |
-| **$10,000** | [Clinical RN II](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/clinical-rn-ii?utm_source=github&utm_medium=bonus-list) | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | Spartanburg, SC |  |  | Dec 23 |
 | **$10,000** | [MDS RN](https://nursingjobs.now/jobs/saber-health-group/mds-rn?utm_source=github&utm_medium=bonus-list) | [Saber Health Group](https://nursingjobs.now/employers/saber-health-group?utm_source=github&utm_medium=bonus-list) | Beaver Falls, PA and 26 more |  |  | Dec 19 |
 | **$10,000** | [RN Behavioral Health Psych Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-behavioral-health-psych-home-health?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Clinton, SC | $34.46-$51.69/hr |  | Dec 18 |
 | **$10,000** | [New Grad RN - Medsurg Camden-Nights](https://nursingjobs.now/jobs/musc-health/new-grad-rn-medsurg-camden-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Camden, SC |  |  | Dec 17 |
@@ -146,7 +147,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN Admissions Sign On](https://nursingjobs.now/jobs/acadia-healthcare/rn-admissions-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Lancaster, SC | $35-$43/hr |  | Dec 1 |
 | **$10,000** | [Registered Nurse (RN) $10,000 Sign On Bonus](https://nursingjobs.now/jobs/agape-care-group/registered-nurse-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Vicksburg, MS and 4 more |  |  | Nov 24 |
 | **$10,000** | [Registered Nurse (RN) Weekend Shift - Home Health - $10k Bonus](https://nursingjobs.now/jobs/interim-healthcare-of-the-midlands/registered-nurse-rn-weekend-shift-home-health-10k-bonus?utm_source=github&utm_medium=bonus-list) | [Interim HealthCare of the Midlands](https://nursingjobs.now/employers/interim-healthcare-of-the-midlands?utm_source=github&utm_medium=bonus-list) | Columbia, SC | $70,000-$90,000/yr |  | Nov 23 |
-| **$7,500** | [LPN Licensed Practical Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Grandview, MO and 138 more |  |  | Dec 28 |
 | **up to $7,500** | [New Grad Registered Nurse (RN) - Med Surg - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/new-grad-registered-nurse-rn-med-surg-st-francis-downtown?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Greenville, SC |  |  | Dec 16 |
 | **up to $7,500** | [Registered Nurse (RN) - Med-Surg - Oncology - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-med-surg-oncology-st-francis-downtown?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Greenville, SC |  |  | Dec 16 |
 | **up to $7,500** | [Registered Nurse (RN) - Med Surg Ortho Trauma - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-med-surg-ortho-trauma-st-francis-downtown?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Greenville, SC |  |  | Dec 16 |
@@ -158,20 +158,20 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $7,500** | [Registered Nurse (RN) - Med Surg - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-med-surg-st-francis-downtown?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Greenville, SC |  |  | Nov 19 |
 | **$7,500** | [Operating Room Nurse (RN)-ASC](https://nursingjobs.now/jobs/atlas-healthcare-partners/operating-room-nurse-rn-asc?utm_source=github&utm_medium=bonus-list) | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | Lexington, SC |  |  | Nov 17 |
 | **$7,500** | [Registered Nurse (RN)- 3 Main](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-3-main?utm_source=github&utm_medium=bonus-list) | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | Spartanburg, SC |  |  | Nov 16 |
+| **$5,000** | [Registered Nurse, (RN) - Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Huntersville, NC and 13 more |  |  | Dec 29 |
+| **$5,000** | [LPN Nights $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/lpn-nights-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | Orangeburg, SC | $31-$35/hr |  | Dec 29 |
 | **$5,000** | [Registered Nurse (RN) - ICU - Mary Black](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-icu-mary-black?utm_source=github&utm_medium=bonus-list) | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | Spartanburg, SC |  |  | Dec 28 |
 | **$5,000** | [PreOp/PACU Nurse (RN)-Surgery Center](https://nursingjobs.now/jobs/atlas-healthcare-partners/preop-pacu-nurse-rn-surgery-center?utm_source=github&utm_medium=bonus-list) | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | Greeley, CO and 3 more |  |  | Dec 28 |
-| **$5,000** | [Home Health Licensed Practical Nurse](https://nursingjobs.now/jobs/humana/home-health-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Humana](../employers/humana.md) | Washington, NC and 102 more | $47,700-$87,600/yr |  | Dec 28 |
 | **$5,000** | [RN Unit manager/Infection Control- $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/rn-unit-manager-infection-control-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | Union, SC | $85,000/yr |  | Dec 22 |
 | **$5,000** | [RN Nurse Educator](https://nursingjobs.now/jobs/pruitthealth/rn-nurse-educator?utm_source=github&utm_medium=bonus-list) | [PruittHealth](../employers/pruitthealth.md) | Columbia, SC and 1 more |  |  | Dec 22 |
 | **$5,000** | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/universal-health-services/rn-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Aiken, SC |  |  | Dec 15 |
 | **$5,000** | [LPN Sign on Bonus](https://nursingjobs.now/jobs/acadia-healthcare/lpn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Lancaster, SC | $23.93-$31.71/hr |  | Dec 15 |
 | **$5,000** | [Experienced Night LPN- $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/experienced-night-lpn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | Columbia, SC | $32-$36/hr |  | Dec 15 |
-| **$5,000** | [Nurse Manager](https://nursingjobs.now/jobs/aids-healthcare-foundation/nurse-manager?utm_source=github&utm_medium=bonus-list) | [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | Miami, FL and 5 more | $85,000-$120,000/yr |  | Dec 10 |
+| **$5,000** | [Nurse Manager](https://nursingjobs.now/jobs/aids-healthcare-foundation/nurse-manager?utm_source=github&utm_medium=bonus-list) | [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | Miami, FL and 4 more | $85,000-$120,000/yr |  | Dec 10 |
 | **$5,000** | [MDS RN](https://nursingjobs.now/jobs/autumn-care-of-shallotte/mds-rn?utm_source=github&utm_medium=bonus-list) | [Autumn Care of Shallotte](https://nursingjobs.now/employers/autumn-care-of-shallotte?utm_source=github&utm_medium=bonus-list) | Whiteville, NC and 2 more |  |  | Nov 25 |
 | **$5,000** | [Registered Nurse (RN) - CMC Emergency Center Nights](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-cmc-emergency-center-nights?utm_source=github&utm_medium=bonus-list) | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | Gaffney, SC |  |  | Nov 24 |
 | **$5,000** | [Registered Nurse (RN) - Home Health - $5k Bonus](https://nursingjobs.now/jobs/interim-healthcare-of-the-midlands/registered-nurse-rn-home-health-5k-bonus?utm_source=github&utm_medium=bonus-list) | [Interim HealthCare of the Midlands](https://nursingjobs.now/employers/interim-healthcare-of-the-midlands?utm_source=github&utm_medium=bonus-list) | Columbia, SC | $70,000-$90,000/yr |  | Nov 23 |
-| **$3,000** | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Athens, TN and 132 more |  |  | Dec 29 |
-| **$3,000** | [Licensed Practical Nurse (LPN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/licensed-practical-nurse-lpn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Richland County, SC | $52,000-$57,396/yr |  | Dec 22 |
+| **$3,000** | [Licensed Practical Nurse (LPN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/licensed-practical-nurse-lpn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Richland County, SC | $52,000-$57,396/yr |  | Dec 25 |
 | **$3,000** | [Registered Nurse (RN), Institutional: OIDD - Midlands](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-institutional-oidd-midlands?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Richland County, SC | $77,500-$85,543/yr |  | Dec 22 |
 | **$3,000** | [Registered Nurse (RN) 3rd Shift: OIDD - Saleeby](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-3rd-shift-oidd-saleeby?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Darlington County, SC | $61,914-$105,264/yr |  | Dec 11 |
 | **$3,000** | [Registered Nurse (RN) 2nd Shift: OIDD - Saleeby](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-2nd-shift-oidd-saleeby?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Darlington County, SC | $61,914-$105,264/yr |  | Dec 11 |
@@ -182,14 +182,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Registered Nurse (RN): OIDD - Pee Dee](https://nursingjobs.now/jobs/south-carolina-state-nursing/registered-nurse-rn-oidd-pee-dee?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Florence County, SC | $77,500-$85,543/yr |  | Dec 2 |
 | **$3,000** | [Licensed Practical Nurse (LPN): OIDD - Pee Dee](https://nursingjobs.now/jobs/south-carolina-state-nursing/licensed-practical-nurse-lpn-oidd-pee-dee?utm_source=github&utm_medium=bonus-list) | [State of South Carolina (Public Health & State Facilities)](../employers/south-carolina-state-nursing.md) | Florence County, SC | $52,000-$57,396/yr |  | Dec 2 |
 | **$3,000** | [RN / LPN Resident Care Director - $3,000 Hiring Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/rn-lpn-resident-care-director-3-000-hiring-bonus?utm_source=github&utm_medium=bonus-list) | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | Conway, SC |  |  | Nov 16 |
-| **$2,500** | [Registered Nurse, (RN) - Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Fayetteville, NC and 13 more |  |  | Dec 24 |
 | **$2,500** | [RN (nights)- $2,500 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/rn-nights-2-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | Iva, SC and 3 more | $36-$38/hr |  | Dec 23 |
 | **$2,500** | [RN Field Case Manager - Part-Time - Georgetown County SC](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-case-manager-part-time-georgetown-county-sc?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Georgetown, SC | $60,200-$107,400/yr |  | Dec 4 |
+| **$2,000** | [Registered Nurse- Chemotherapy Infusion (Bluffton)](https://nursingjobs.now/jobs/musc-health/registered-nurse-chemotherapy-infusion-bluffton?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Bluffton, SC |  |  | Dec 29 |
 | **$2,000** | [Registered Nurse II- Breast Oncology Clinic](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-breast-oncology-clinic?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Charleston, SC |  |  | Dec 21 |
 | **$2,000** | [Registered Nurse II - Cardio-Oncology Clinic](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-cardio-oncology-clinic?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Charleston, SC |  |  | Dec 21 |
 | **$1,500** | [Pediatric Registered Nurse (RN) Part Time $1500 Sign on Bonus](https://nursingjobs.now/jobs/agape-care-group/pediatric-registered-nurse-rn-part-time-1500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Columbia, SC |  |  | Dec 8 |
-| **$1,000** | [RN - Pediatric Nurse](https://nursingjobs.now/jobs/bayada/rn-pediatric-nurse?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Philadelphia, PA and 3 more |  |  | Dec 18 |
-| **$1,000** | [LPN - Pediatric Nurse](https://nursingjobs.now/jobs/bayada/lpn-pediatric-nurse?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Philadelphia, PA and 2 more | $26-$39/hr |  | Dec 18 |
+| **$500** | [Travel Registered Nurse - Radiology - Cardiac Cath Lab - North Charleston, SC](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-cardiac-cath-lab-north-charleston-sc?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | North Charleston, SC | $2,391/wk |  | Dec 29 |
 | **$500** | [Travel Registered Nurse - Interventional Radiology - Myrtle Beach, SC](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-interventional-radiology-myrtle-beach-sc?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Myrtle Beach, SC | $2,266-$2,391/wk |  | Dec 21 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

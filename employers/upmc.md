@@ -5,13 +5,13 @@ description: "77 open nursing jobs at UPMC with a sign-on bonus, up to $30,000. 
 
 # UPMC: Nurse Sign-On Bonuses (2027)
 
-**77 open nursing jobs at UPMC state a sign-on bonus: $15,000 in the middle, $30,000 at most. Updated Dec 29, 2026.**
+**77 open nursing jobs at UPMC state a sign-on bonus: $15,000 in the middle, $30,000 at most. Updated Dec 30, 2026.**
 
 In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nursingjobs.now/employers/upmc?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -27,6 +27,7 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$20,000** | [Registered Nurse - Surgical Oncology (4 Main)](https://nursingjobs.now/jobs/upmc/registered-nurse-surgical-oncology-4-main?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 27 |
 | **up to $20,000** | [Professional Staff Nurse - 5 South Cardiac Acute Care](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-5-south-cardiac-acute-care?utm_source=github&utm_medium=bonus-list) | Erie, PA | $39.50-$46.39/hr |  | Nov 24 |
 | **up to $20,000** | [Registered Nurse (RN) - Acute Care/Telemetry](https://nursingjobs.now/jobs/upmc/registered-nurse-rn-acute-care-telemetry?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $39.50-$46.39/hr |  | Nov 17 |
+| **$15,000** | [Registered Nurse (Union) - Acute Care](https://nursingjobs.now/jobs/upmc/registered-nurse-union-acute-care?utm_source=github&utm_medium=bonus-list) | Somerset, PA |  | 24 months | Dec 28 |
 | **$15,000** | [Staff Nurse, Addiction Medicine](https://nursingjobs.now/jobs/upmc/staff-nurse-addiction-medicine?utm_source=github&utm_medium=bonus-list) | McKeesport, PA |  |  | Dec 23 |
 | **up to $15,000** | [Professional Staff Nurse, Expert - NICU - York Memorial](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-expert-nicu-york-memorial?utm_source=github&utm_medium=bonus-list) | York, PA | $55.04-$59.81/hr |  | Dec 23 |
 | **$15,000** | [Psychiatric Staff Nurse - 90% Integrated Health and Aging Program (IHAP, 12th Floor) Day/Evening (3) 12-hour shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-90-integrated-health-and-aging-program-ihap-12th-floor-day?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA |  | 24 months | Dec 23 |
@@ -75,11 +76,10 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$7,500** | [LPN Lead - UPMC Magee Women Bladder & Pelvic Health](https://nursingjobs.now/jobs/upmc/lpn-lead-upmc-magee-women-bladder-pelvic-health?utm_source=github&utm_medium=bonus-list) | Lancaster, PA | $23.71-$34.57/hr | 24 months | Dec 9 |
 | **$7,500** | [LPN - GLPP Dunkirk](https://nursingjobs.now/jobs/upmc/lpn-glpp-dunkirk?utm_source=github&utm_medium=bonus-list) | Dunkirk, NY | $20.71-$31.22/hr | 24 months | Dec 9 |
 | **$7,500** | [LPN w/Meds, PCN - Pulmonology](https://nursingjobs.now/jobs/upmc/lpn-w-meds-pcn-pulmonology?utm_source=github&utm_medium=bonus-list) | Erie, PA | $20.71-$31.22/hr | 24 months | Dec 9 |
-| **$7,500** | [LPN - Family Medicine of Corry](https://nursingjobs.now/jobs/upmc/lpn-family-medicine-of-corry?utm_source=github&utm_medium=bonus-list) | Corry, PA | $20.71-$31.22/hr | 24 months | Dec 9 |
 | **up to $7,500** | [LPN - Lakeshore Family Practice](https://nursingjobs.now/jobs/upmc/lpn-lakeshore-family-practice?utm_source=github&utm_medium=bonus-list) | Erie, PA | $20.71-$31.22/hr | 24 months | Dec 9 |
 | **$7,500** | [Licensed Practical Nurse - Altoona Family Physicians](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-altoona-family-physicians?utm_source=github&utm_medium=bonus-list) | Altoona, PA | $20.57-$31.22/hr |  | Dec 9 |
 | **up to $7,500** | [Psychiatric Staff Nurse - 50% Transition to Recovery (TRU, 8th Floor) Day/Evening 8 and 12 hr shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-50-transition-to-recovery-tru-8th-floor-day-evening-8-and-12-hr?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA |  |  | Dec 7 |
-| **$6,000** | [Professional Staff Nurse ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | Farrell, PA and 7 more | $36.50-$53.28/hr |  | Dec 21 |
+| **$6,000** | [Professional Staff Nurse ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | Farrell, PA and 6 more | $36.50-$53.28/hr |  | Dec 21 |
 | **$6,000** | [Discharge Planning Associate, (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/discharge-planning-associate-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $26.96-$45.17/hr | 24 months | Dec 20 |
 | **$6,000** | [Clinical Research Supervisor (RN), ONC - (Melanoma/Sarcoma)](https://nursingjobs.now/jobs/upmc/clinical-research-supervisor-rn-onc-melanoma-sarcoma?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $42.81-$62.34/hr |  | Dec 15 |
 | **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion - (FLEX F/T)](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion-flex-f-t?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 16 |

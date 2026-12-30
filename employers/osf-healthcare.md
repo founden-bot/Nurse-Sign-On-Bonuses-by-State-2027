@@ -1,17 +1,17 @@
 ---
 title: "OSF HealthCare: Nurse Sign-On Bonuses (2027)"
-description: "57 open nursing jobs at OSF HealthCare with a sign-on bonus, up to $20,000. Updated every day."
+description: "56 open nursing jobs at OSF HealthCare with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # OSF HealthCare: Nurse Sign-On Bonuses (2027)
 
-**57 open nursing jobs at OSF HealthCare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**56 open nursing jobs at OSF HealthCare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Illinois. [OSF HealthCare on NursingJobs.Now](https://nursingjobs.now/employers/osf-healthcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -45,7 +45,6 @@ In Illinois. [OSF HealthCare on NursingJobs.Now](https://nursingjobs.now/employe
 | **$10,000** | [Registered Nurse Emergency Department](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | Galesburg, IL and 1 more | $40.80-$53.70/hr |  | Dec 1 |
 | **$10,000** | [Trauma Surgery APP / High Acuity & Complex Care / Exceptional Professional Growth / Day Shifts](https://nursingjobs.now/jobs/osf-healthcare/trauma-surgery-app-high-acuity-complex-care-exceptional-professional-growth-day-shifts?utm_source=github&utm_medium=bonus-list) | Peoria, IL | $60.39-$68.10/hr |  | Nov 24 |
 | **$10,000** | [Urology APP Opportunity / Established Practice & Growing Team/ $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/osf-healthcare/urology-app-opportunity-established-practice-growing-team-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Peoria, IL | $55.20-$68.50/hr |  | Nov 23 |
-| **$10,000** | [Supervisor Nursing/Patient Care Emergency Services](https://nursingjobs.now/jobs/osf-healthcare/supervisor-nursing-patient-care-emergency-services?utm_source=github&utm_medium=bonus-list) | Ottawa, IL | $49.57-$61.27/hr | 24 months | Nov 14 |
 | **$8,000** | [Registered Nurse Outpatient Infusion Services](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-outpatient-infusion-services?utm_source=github&utm_medium=bonus-list) | Kewanee, IL | $31.84-$47.52/hr |  | Dec 1 |
 | **$7,500** | [Registered Nurse RN Medical Surgical 2 South](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-medical-surgical-2-south?utm_source=github&utm_medium=bonus-list) | Peru, IL | $40.80-$53.70/hr | 24 months | Dec 15 |
 | **$5,000** | [Registered Nurse RN Family Practice Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-family-practice-clinic?utm_source=github&utm_medium=bonus-list) | Chenoa, IL and 1 more | $31.84-$47.52/hr |  | Dec 2 |

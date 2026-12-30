@@ -1,21 +1,22 @@
 ---
 title: "Beth Israel Lahey Health: Nurse Sign-On Bonuses (2027)"
-description: "53 open nursing jobs at Beth Israel Lahey Health with a sign-on bonus, up to $20,000. Updated every day."
+description: "54 open nursing jobs at Beth Israel Lahey Health with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Beth Israel Lahey Health: Nurse Sign-On Bonuses (2027)
 
-**53 open nursing jobs at Beth Israel Lahey Health state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 29, 2026.**
+**54 open nursing jobs at Beth Israel Lahey Health state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 30, 2026.**
 
 In Massachusetts, New Hampshire. [Beth Israel Lahey Health on NursingJobs.Now](https://nursingjobs.now/employers/beth-israel-lahey-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$20,000** | [Experienced Registered Nurse, ICU, 32 hours, Night Shift](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-registered-nurse-icu-32-hours-night-shift?utm_source=github&utm_medium=bonus-list) | Cambridge, MA | $37.00-$95.37/hr |  | Dec 14 |
+| **$15,000** | [Registered Nurse, Telemetry, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-telemetry-36-hours-day-night-rotation?utm_source=github&utm_medium=bonus-list) | Boston, MA | $37.00-$95.37/hr |  | Dec 29 |
 | **$15,000** | [Registered Nurse, Operating Room Baylor Position](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-operating-room-baylor-position?utm_source=github&utm_medium=bonus-list) | Exeter, NH | $35.00-$63.15/hr |  | Dec 28 |
 | **up to $15,000** | [Nurse Resident, Operating Room- Full-time](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-resident-operating-room-full-time?utm_source=github&utm_medium=bonus-list) | Exeter, NH | $35.00-$63.15/hr |  | Dec 17 |
 | **$15,000** | [Registered Nurse - Float Pool - 36 hours Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-float-pool-36-hours-day-night-rotation?utm_source=github&utm_medium=bonus-list) | Cambridge, MA | $37.00-$95.37/hr |  | Dec 16 |
@@ -33,9 +34,9 @@ In Massachusetts, New Hampshire. [Beth Israel Lahey Health on NursingJobs.Now](h
 | **$15,000** | [Registered Nurse, Outpatient Surgery Center- Full time](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-outpatient-surgery-center-full-time?utm_source=github&utm_medium=bonus-list) | Exeter, NH | $35.00-$63.15/hr |  | Dec 4 |
 | **$15,000** | [Registered Nurse - South 3- 36hr Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-south-3-36hr-nights?utm_source=github&utm_medium=bonus-list) | Cambridge, MA | $37.00-$95.37/hr |  | Dec 4 |
 | **$15,000** | [Registered Nurse - Operating Room Main OR - Transplant, Trauma - 30 Hour Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-operating-room-main-or-transplant-trauma-30-hour-nights?utm_source=github&utm_medium=bonus-list) | Boston, MA | $38.00-$98.19/hr |  | Nov 19 |
-| **$15,000** | [Registered Nurse, Telemetry, 36 hours, Day/Night Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-telemetry-36-hours-day-night-rotation?utm_source=github&utm_medium=bonus-list) | Boston, MA | $37.00-$95.37/hr |  | Nov 18 |
 | **$10,000** | [Experienced Registered Nurse, 6 East, Cardiothoracic and Vascular Surgery, 36 hours, Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-registered-nurse-6-east-cardiothoracic-and-vascular-surgery-36-hours-nights?utm_source=github&utm_medium=bonus-list) | Burlington, MA | $37.00-$95.37/hr |  | Dec 21 |
 | **$10,000** | [Experienced Staff RN, Progressive Care Unit, 36 hours, Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-staff-rn-progressive-care-unit-36-hours-nights?utm_source=github&utm_medium=bonus-list) | Burlington, MA | $37.00-$95.37/hr |  | Dec 21 |
+| **$10,000** | [Registered Nurse, 3 North, Med Surg Tele, 36 hours, Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-3-north-med-surg-tele-36-hours-nights?utm_source=github&utm_medium=bonus-list) | Milton, MA | $36.00-$90.14/hr |  | Dec 17 |
 | **$10,000** | [Nurse Registered Weekend Option - Exeter Hospital](https://nursingjobs.now/jobs/beth-israel-lahey-health/nurse-registered-weekend-option-exeter-hospital?utm_source=github&utm_medium=bonus-list) | Exeter, NH | $35.00-$63.15/hr |  | Dec 16 |
 | **$10,000** | [Registered Nurse, 2 East, Medical Surgical Telemetry, 36 hours, Days with Rotation](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-2-east-medical-surgical-telemetry-36-hours-days-with-rotation?utm_source=github&utm_medium=bonus-list) | Milton, MA | $36.00-$90.14/hr |  | Dec 16 |
 | **$10,000** | [Registered Nurse, 2 East, Medical Surgical Telemetry, 36 hours, Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-2-east-medical-surgical-telemetry-36-hours-nights?utm_source=github&utm_medium=bonus-list) | Milton, MA | $36.00-$90.14/hr |  | Dec 16 |

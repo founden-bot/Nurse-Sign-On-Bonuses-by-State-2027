@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Kentucky (2027)"
-description: "58 open nurse jobs in Kentucky with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "57 open nurse jobs in Kentucky with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Kentucky (2027)
 
-**58 open RN and LPN jobs in Kentucky state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 29, 2026.**
+**57 open RN and LPN jobs in Kentucky state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Kentucky, with filters](https://nursingjobs.now/sign-on-bonus-jobs/kentucky?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 23 | $15,000 | $20,000 |
+| [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 22 | $12,500 | $20,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 9 | $25,000 | up to $25,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 9 | $10,000 | $20,000 |
 | [Atrium Centers](../employers/atrium-centers.md) | 3 | $8,500 | $8,500 |
@@ -39,6 +39,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$25,000** | [Certified Registered Nurse Anesthetist (CRNA) Deaconess Henderson - F-T](https://nursingjobs.now/jobs/deaconess-health-system/certified-registered-nurse-anesthetist-crna-deaconess-henderson-f-t?utm_source=github&utm_medium=bonus-list) | [Deaconess Health System](../employers/deaconess-health-system.md) | Henderson, KY | $195/hr |  | Dec 20 |
 | **$25,000** | [Certified Registered Nurse Anesthetist (CRNA) Deaconess Baptist Madisonville/ Madisonville, KY](https://nursingjobs.now/jobs/deaconess-health-system/certified-registered-nurse-anesthetist-crna-deaconess-baptist-madisonville-madisonville-ky?utm_source=github&utm_medium=bonus-list) | [Deaconess Health System](../employers/deaconess-health-system.md) | Madisonville, KY | $180/hr |  | Dec 7 |
+| **$10,000** | [House Calls: Part Time: Nurse Practitioner- Floyd and Pike Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-part-time-nurse-practitioner-floyd-and-pike-counties-ky?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Pikeville, KY |  |  | Dec 29 |
+| **$10,000** | [House Calls: Part Time: Nurse Practitioner- Wayne and Pulaski Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-part-time-nurse-practitioner-wayne-and-pulaski-counties-ky?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Somerset, KY |  |  | Dec 29 |
+| **$10,000** | [HouseCalls - Part Time - Nurse Practitioner - Bell, Clay, and Harlan Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-bell-clay-and-harlan-counties-ky?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Pineville, KY |  |  | Dec 29 |
+| **$10,000** | [HouseCalls - Part Time - Nurse Practitioner - Clark and Madison Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-clark-and-madison-counties-ky?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Richmond, KY |  |  | Dec 29 |
+| **$10,000** | [HouseCalls: Part Time: Nurse Practitioner- Daviess and Hancock Counties-KY](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-part-time-nurse-practitioner-daviess-and-hancock-counties-ky?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Owensboro, KY |  |  | Dec 29 |
 | **$5,000** | [Part Time Wound Nurse Practitioner - Somerset, KY](https://nursingjobs.now/jobs/caremed/part-time-wound-nurse-practitioner-somerset-ky?utm_source=github&utm_medium=bonus-list) | [CareMed](../employers/caremed.md) | Alcalde, KY |  |  | Dec 16 |
 | **up to $5,000** | [Family Nurse Practitioner - Up to $5K Sign-On Bonus](https://nursingjobs.now/jobs/fast-pace-health/family-nurse-practitioner-up-to-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Fast Pace Health](../employers/fast-pace-health.md) | Greenfield, IN and 2 more |  |  | Dec 10 |
 | **$5,000** | [Part Time Wound Nurse Practitioner - Flatwoods, KY](https://nursingjobs.now/jobs/caremed/part-time-wound-nurse-practitioner-flatwoods-ky?utm_source=github&utm_medium=bonus-list) | [CareMed](../employers/caremed.md) | Flatwoods, KY |  |  | Nov 18 |
@@ -49,6 +54,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$2,500** | [CNA Day and Night Shifts $2500 Bonus](https://nursingjobs.now/jobs/atrium-centers/cna-day-and-night-shifts-2500-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Marion, KY |  |  | Dec 18 |
 | **$2,000** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/mills-nursing-and-rehabilitation/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Mills Nursing and Rehabilitation](https://nursingjobs.now/employers/mills-nursing-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Mayfield, KY | $17-$20/hr |  | Dec 15 |
+| **$800** | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Longmont, CO and 8 more |  |  | Dec 29 |
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -71,7 +77,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $15,000** | [Flight Nurse](https://nursingjobs.now/jobs/phi-air-medical/flight-nurse?utm_source=github&utm_medium=bonus-list) | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | Oracle, AZ and 9 more |  |  | Dec 22 |
 | **$15,000** | [RN Georgetown FSED](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-georgetown-fsed?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Georgetown, KY |  |  | Dec 18 |
 | **$15,000** | [Registered Nurse (PACU)](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-pacu?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Dec 15 |
-| **$15,000** | [Georgetown FSED RN](https://nursingjobs.now/jobs/baptist-health-kentucky/georgetown-fsed-rn?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Georgetown, KY |  |  | Dec 14 |
 | **up to $15,000** | [LPN Wknd](https://nursingjobs.now/jobs/commonspirit-health/lpn-wknd?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $23.69-$35.24/hr |  | Dec 14 |
 | **$15,000** | [Operating Room Nurse-RN](https://nursingjobs.now/jobs/baptist-health-kentucky/operating-room-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Dec 9 |
 | **$15,000** | [RN-Operating Room Nurse](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-operating-room-nurse?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Dec 8 |
@@ -79,7 +84,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$15,000** | [Registered Nurse, Motherbaby](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-motherbaby?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Nov 27 |
 | **$15,000** | [Registered Nurse (CVOR)](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-cvor?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Nov 23 |
 | **$15,000** | [Registered Nurse Psych](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-psych?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Lexington, KY |  |  | Nov 20 |
-| **up to $10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Oak Creek, WI and 40 more |  |  | Dec 28 |
+| **$10,000** | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Winchester, KY and 3 more |  |  | Dec 24 |
 | **up to $10,000** | [Registered Nurse (RN) - Bariatric ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-bariatric-icu?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Georgetown, KY |  |  | Dec 21 |
 | **$10,000** | [Registered Nurse (RN) - Surgery Circulator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-circulator?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Winchester, KY and 1 more |  |  | Dec 17 |
 | **$10,000** | [Nurse Manager (RN) - Centerpoint Pain & Spine Clinic](https://nursingjobs.now/jobs/lifepoint-health/nurse-manager-rn-centerpoint-pain-spine-clinic?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Georgetown, KY |  |  | Dec 16 |

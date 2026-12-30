@@ -1,17 +1,17 @@
 ---
 title: "Avera Health: Nurse Sign-On Bonuses (2027)"
-description: "123 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
+description: "120 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
 ---
 
 # Avera Health: Nurse Sign-On Bonuses (2027)
 
-**123 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Dec 29, 2026.**
+**120 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Dec 30, 2026.**
 
 In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -66,7 +66,6 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$15,000** | [Registered Nurse (RN) / Women's Center - Labor and Delivery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-women-s-center-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr |  | Nov 23 |
 | **$10,000** | [Registered Nurse (RN) / Pediatric Cardiology](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-cardiology?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $29.50-$44.25/hr |  | Dec 28 |
 | **$10,000** | [Licensed Practical Nurse (LPN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-long-term-care?utm_source=github&utm_medium=bonus-list) | Parkston, SD and 3 more | $25-$39.25/hr |  | Dec 16 |
-| **$10,000** | [Registered Nurse (RN) Transplant Coordinator](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-transplant-coordinator?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $35.00-$52.50/hr |  | Dec 15 |
 | **$10,000** | [Registered Nurse (RN - III)/Flandreau Med Surg Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-iii-flandreau-med-surg-unit?utm_source=github&utm_medium=bonus-list) | Flandreau, SD | $33.00-$49.50/hr |  | Dec 9 |
 | **$10,000** | [Licensed Practical Nurse / Medical Assistant / Family Practice Clinic](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-medical-assistant-family-practice-clinic?utm_source=github&utm_medium=bonus-list) | Pipestone, MN | $23.22-$35.99/hr |  | Dec 3 |
 | **$10,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Neurosurgery Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-neurosurgery-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Dec 3 |
@@ -96,11 +95,9 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$6,000** | [Registered Nurse (RN) / Endoscopy](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-endoscopy?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $29.50-$49.50/hr |  | Dec 21 |
 | **$6,000** | [Registered Nurse (RN - III) / Emergency Department](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-iii-emergency-department?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr | 36 months | Dec 18 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) Float / 69th and Cliff Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-float-69th-and-cliff-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Dec 10 |
-| **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse or Medical Assistant / Plastic Surgery Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-or-medical-assistant-plastic-surgery?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Dec 3 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Endocrinology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-endocrinology-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 30 |
 | **$6,000** | [Registered Nurse / Anticoagulation Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-anticoagulation-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $29.50-$44.25/hr |  | Nov 24 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / 7th Ave Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-7th-ave-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 24 |
-| **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / 7th Ave McGreevy](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-7th-ave-mcgreevy?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 24 |
 | **up to $6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Athletic Trainer or Medical Assistant / Orthopedic Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-athletic-trainer-or-medical?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $20.25-$44.25/hr |  | Nov 24 |
 | **$6,000** | [Registered Nurse (RN) / Physical Medicine and Rehabilitation Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-physical-medicine-and-rehabilitation-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $29.50-$44.25/hr |  | Nov 24 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / Infectious Disease Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-infectious?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $20.25-$44.25/hr |  | Nov 23 |

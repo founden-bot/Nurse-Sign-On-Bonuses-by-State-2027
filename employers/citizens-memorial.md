@@ -1,20 +1,21 @@
 ---
 title: "Citizens Memorial: Nurse Sign-On Bonuses (2027)"
-description: "10 open nursing jobs at Citizens Memorial with a sign-on bonus, up to $10,000. Updated every day."
+description: "11 open nursing jobs at Citizens Memorial with a sign-on bonus, up to $10,000. Updated every day."
 ---
 
 # Citizens Memorial: Nurse Sign-On Bonuses (2027)
 
-**10 open nursing jobs at Citizens Memorial state a sign-on bonus: $10,000 in the middle, up to $10,000 at most. Updated Dec 29, 2026.**
+**11 open nursing jobs at Citizens Memorial state a sign-on bonus: $10,000 in the middle, up to $10,000 at most. Updated Dec 30, 2026.**
 
 In Missouri. [Citizens Memorial on NursingJobs.Now](https://nursingjobs.now/employers/citizens-memorial?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **up to $10,000** | [Nurse Manager](https://nursingjobs.now/jobs/citizens-memorial/nurse-manager?utm_source=github&utm_medium=bonus-list) | Bolivar, MO |  |  | Dec 23 |
 | **up to $10,000** | [Registered Nurse (RN) - Long Term Care](https://nursingjobs.now/jobs/citizens-memorial/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=bonus-list) | Stockton, MO |  |  | Dec 17 |
 | **up to $10,000** | [Registered Nurse](https://nursingjobs.now/jobs/citizens-memorial/registered-nurse?utm_source=github&utm_medium=bonus-list) | Bolivar, MO |  |  | Dec 14 |
 | **up to $10,000** | [Clinic Research Nurse (RN)](https://nursingjobs.now/jobs/citizens-memorial/clinic-research-nurse-rn?utm_source=github&utm_medium=bonus-list) | Bolivar, MO |  |  | Dec 10 |

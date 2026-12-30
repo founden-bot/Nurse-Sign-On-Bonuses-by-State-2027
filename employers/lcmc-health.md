@@ -1,22 +1,23 @@
 ---
 title: "LCMC Health: Nurse Sign-On Bonuses (2027)"
-description: "13 open nursing jobs at LCMC Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "14 open nursing jobs at LCMC Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # LCMC Health: Nurse Sign-On Bonuses (2027)
 
-**13 open nursing jobs at LCMC Health state a sign-on bonus: $15,000 in the middle, up to $15,000 at most. Updated Dec 29, 2026.**
+**14 open nursing jobs at LCMC Health state a sign-on bonus: $15,000 in the middle, up to $15,000 at most. Updated Dec 30, 2026.**
 
 In Louisiana. [LCMC Health on NursingJobs.Now](https://nursingjobs.now/employers/lcmc-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **up to $15,000** | [RN Spinal Cord Injury Rehab FT Days](https://nursingjobs.now/jobs/lcmc-health/rn-spinal-cord-injury-rehab-ft-days?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 24 |
 | **up to $15,000** | [RN Spinal Injury Rehab FT Nights](https://nursingjobs.now/jobs/lcmc-health/rn-spinal-injury-rehab-ft-nights?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 24 |
+| **up to $15,000** | [RN General Rehab FT Nights](https://nursingjobs.now/jobs/lcmc-health/rn-general-rehab-ft-nights?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 21 |
 | **up to $15,000** | [RN- Post Op/Oncology Med/Surg FT Days](https://nursingjobs.now/jobs/lcmc-health/rn-post-op-oncology-med-surg-ft-days?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 16 |
 | **up to $15,000** | [RN Post Op/Oncology Med/Surg FT Nights](https://nursingjobs.now/jobs/lcmc-health/rn-post-op-oncology-med-surg-ft-nights?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 16 |
 | **up to $15,000** | [RN Chemotherapy FT Days](https://nursingjobs.now/jobs/lcmc-health/rn-chemotherapy-ft-days?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 11 |

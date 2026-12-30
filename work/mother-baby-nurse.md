@@ -1,24 +1,25 @@
 ---
 title: "Mother-baby nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "25 open Mother-baby nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "24 open Mother-baby nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
 ---
 
 # Mother-baby nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**25 open jobs state a sign-on bonus, at 15 employers. The middle bonus is $10,000, half are between $10,000 and $20,000. Updated Dec 29, 2026.**
+**24 open jobs state a sign-on bonus, at 16 employers. The middle bonus is $12,500, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
 
 [Mother-baby nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/mother-baby-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 8 | $10,000 | up to $10,000 |
+| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 6 | $10,000 | up to $10,000 |
 | [MUSC Health](../employers/musc-health.md) | 4 | $30,000 | $30,000 |
+| [AdventHealth](../employers/adventhealth.md) | 1 | $10,000 | $10,000 |
 | [Avera Health](../employers/avera-health.md) | 1 | $15,000 | $15,000 |
 | [BJC HealthCare](../employers/bjc-healthcare.md) | 1 | $7,500 | up to $7,500 |
 | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 1 | $15,000 | $15,000 |
@@ -37,9 +38,9 @@ description: "25 open Mother-baby nurse jobs with a sign-on bonus, $10,000 in th
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$30,000** | [Registered Nurse- Newborn Nursery Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 29 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast-Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse- Mother Baby- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-mother-baby-northeast-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
-| **$30,000** | [Registered Nurse- Newborn Nursery- Northeast Days](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-days?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$30,000** | [Registered Nurse - Newborn Nursery- Northeast- Nights](https://nursingjobs.now/jobs/musc-health/registered-nurse-newborn-nursery-northeast-nights?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Dec 3 |
 | **$25,000** | [Registered Nurse - Nursery and Postpartum - Night Shift](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-nursery-and-postpartum-night-shift?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Highland Park, IL | $37.25-$57.74/hr |  | Dec 17 |
 | **up to $20,000** | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Dec 28 |
@@ -49,13 +50,12 @@ description: "25 open Mother-baby nurse jobs with a sign-on bonus, $10,000 in th
 | **up to $20,000** | [Maternity Services Registered Nurse 36hrs (7p-7a)](https://nursingjobs.now/jobs/sturdy-health/maternity-services-registered-nurse-36hrs-7p-7a?utm_source=github&utm_medium=bonus-list) | [Sturdy Health](https://nursingjobs.now/employers/sturdy-health?utm_source=github&utm_medium=bonus-list) | Attleboro, MA | $35.88-$55.56/hr |  | Nov 24 |
 | **$15,000** | [Registered Nurse (RN) / Postpartum / GYN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-postpartum-gyn?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $33.00-$49.50/hr |  | Dec 11 |
 | **$15,000** | [Registered Nurse, Motherbaby](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-motherbaby?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Nov 27 |
+| **$10,000** | [Postpartum RN](https://nursingjobs.now/jobs/adventhealth/postpartum-rn?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $34.60-$59.83/hr |  | Dec 29 |
 | **up to $10,000** | [Staff Nurse - Maternal Child - 90% Days (0700-1930) - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-maternal-child-90-days-0700-1930-downtown-campus?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 28 |
 | **up to $10,000** | [Staff Nurse - 7JPP Postpartum & Newborn Unit - 50 - 90% Straight Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-7jpp-postpartum-newborn-unit-50-90-straight-nights?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Maternal Child - 90% Nights - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-maternal-child-90-nights-downtown-campus?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - OBG, Nursery - 90% Days - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-obg-nursery-90-days-downtown-campus?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
-| **up to $10,000** | [Staff Nurse - Postpartum, Newborn, Gynecology Unit (3JPP) - 50-100%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-newborn-gynecology-unit-3jpp-50-100?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Postpartum, Newborn, Gynecology Unit (3JPP) 50-100% Night Shift](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-newborn-gynecology-unit-3jpp-50-100-night-shift?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
-| **up to $10,000** | [Staff Nurse - Postpartum & Newborn Unit (7JPP)60% Evenings](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-newborn-unit-7jpp-60-evenings?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Postpartum Unit (3JPP) 50-100% Night Shift](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-unit-3jpp-50-100-night-shift?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **$9,000** | [Clinical Nurse B-Inpatient\~Postpartum](https://nursingjobs.now/jobs/loma-linda-university-health/clinical-nurse-b-inpatient-postpartum?utm_source=github&utm_medium=bonus-list) | [Loma Linda University Health](../employers/loma-linda-university-health.md) | Murrieta, CA | $52.52-$70.64/hr |  | Dec 2 |
 | **up to $8,700** | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/trinity-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN |  |  | Dec 7 |

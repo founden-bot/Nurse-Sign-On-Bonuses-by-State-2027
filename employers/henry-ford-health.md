@@ -1,24 +1,23 @@
 ---
 title: "Henry Ford Health: Nurse Sign-On Bonuses (2027)"
-description: "21 open nursing jobs at Henry Ford Health with a sign-on bonus, up to $40,000. Updated every day."
+description: "20 open nursing jobs at Henry Ford Health with a sign-on bonus, up to $40,000. Updated every day."
 ---
 
 # Henry Ford Health: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at Henry Ford Health state a sign-on bonus: $7,500 in the middle, $40,000 at most. Updated Dec 29, 2026.**
+**20 open nursing jobs at Henry Ford Health state a sign-on bonus: $7,500 in the middle, $40,000 at most. Updated Dec 30, 2026.**
 
 In Michigan. [Henry Ford Health on NursingJobs.Now](https://nursingjobs.now/employers/henry-ford-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$40,000** | [Certified Registered Nurse Anesthetist Detroit 36 hours](https://nursingjobs.now/jobs/henry-ford-health/certified-registered-nurse-anesthetist-detroit-36-hours?utm_source=github&utm_medium=bonus-list) | Detroit, MI |  |  | Dec 19 |
 | **$40,000** | [Certified Registered Nurse Anesthetist St. John Hospital Detroit Full Time](https://nursingjobs.now/jobs/henry-ford-health/certified-registered-nurse-anesthetist-st-john-hospital-detroit-full-time?utm_source=github&utm_medium=bonus-list) | Detroit, MI |  |  | Dec 17 |
 | **$10,000** | [Registered Nurse (RN) - Home Health Care](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-rn-home-health-care?utm_source=github&utm_medium=bonus-list) | Detroit, MI |  |  | Dec 14 |
-| **$7,500** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | Southfield, MI |  |  | Dec 21 |
 | **$7,500** | [Registered Nurse - Trauma Surgery](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-trauma-surgery?utm_source=github&utm_medium=bonus-list) | Detroit, MI |  |  | Dec 18 |
 | **$7,500** | [Registered Nurse - Cardiac Progressive Care Unit](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-cardiac-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | Southfield, MI |  |  | Dec 17 |
 | **up to $7,500** | [Registered Nurse, Ortho/Trauma](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-ortho-trauma?utm_source=github&utm_medium=bonus-list) | Novi, MI |  |  | Dec 14 |

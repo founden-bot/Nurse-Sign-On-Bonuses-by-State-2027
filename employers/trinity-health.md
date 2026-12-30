@@ -1,17 +1,17 @@
 ---
 title: "Trinity Health: Nurse Sign-On Bonuses (2027)"
-description: "78 open nursing jobs at Trinity Health with a sign-on bonus, up to $25,000. Updated every day."
+description: "77 open nursing jobs at Trinity Health with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Trinity Health: Nurse Sign-On Bonuses (2027)
 
-**78 open nursing jobs at Trinity Health state a sign-on bonus: $10,000 in the middle, $25,000 at most. Updated Dec 29, 2026.**
+**77 open nursing jobs at Trinity Health state a sign-on bonus: $10,000 in the middle, $25,000 at most. Updated Dec 30, 2026.**
 
 In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Maryland, Massachusetts, Michigan, New York, North Carolina, Ohio, Oregon, Pennsylvania. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@ In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana
 | **up to $15,000** | [Wound Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/wound-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Livonia, MI |  |  | Dec 16 |
 | **$15,000** | [Registered Nurse (RN), Home Health - Sign-On Bonus $15,000](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-home-health-sign-on-bonus-15-000?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 10 |
 | **$15,000** | [Registered Nurse RN Emergency Department Nights $15K Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-emergency-department-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 7 |
-| **$15,000** | [Clinical Nurse II - Interventional Radiology $15k Sign on Bonus](https://nursingjobs.now/jobs/trinity-health/clinical-nurse-ii-interventional-radiology-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Lauderdale, FL |  |  | Dec 2 |
 | **$10,000** | [Home Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/home-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Hartford, CT and 1 more |  |  | Dec 24 |
 | **$10,000** | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/trinity-health/registered-nurse-home-health?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA and 2 more |  |  | Dec 24 |
 | **$10,000** | [RN Nurse case manager](https://nursingjobs.now/jobs/trinity-health/rn-nurse-case-manager?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA |  |  | Dec 24 |
@@ -79,13 +78,13 @@ In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana
 | **up to $6,500** | [Registered Nurse - Med Surg Ortho](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-ortho?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Dec 20 |
 | **$6,000** | [Registered Nurse - CPEP - Night Shift - Part Time](https://nursingjobs.now/jobs/trinity-health/registered-nurse-cpep-night-shift-part-time?utm_source=github&utm_medium=bonus-list) | Syracuse, NY | $38.75-$54.85/hr |  | Dec 28 |
 | **up to $6,000** | [Registered Nurse - Cardiovascular Intensive Care Unit](https://nursingjobs.now/jobs/trinity-health/registered-nurse-cardiovascular-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | Syracuse, NY | $39.90-$55.85/hr |  | Dec 10 |
+| **$5,000** | [Home care LPN-revisit nurse](https://nursingjobs.now/jobs/trinity-health/home-care-lpn-revisit-nurse?utm_source=github&utm_medium=bonus-list) | Watkinsville, GA |  |  | Dec 29 |
 | **$5,000** | [Clinic Registered Nurse (RN): Wound](https://nursingjobs.now/jobs/trinity-health/clinic-registered-nurse-rn-wound?utm_source=github&utm_medium=bonus-list) | Davenport, IA and 1 more |  |  | Dec 21 |
 | **$5,000** | [Certified Nursing Assistant (CNA)/ Home Health Aid (HHA)](https://nursingjobs.now/jobs/trinity-health/certified-nursing-assistant-cna-home-health-aid-hha?utm_source=github&utm_medium=bonus-list) | Hartford, CT |  |  | Dec 20 |
 | **$5,000** | [Certified Nursing Assistant, FT Days - $5000 Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/certified-nursing-assistant-ft-days-5000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Lauderdale, FL |  |  | Dec 14 |
 | **$5,000** | [Registered Nurse (RN) Manager - Eddy Village Green](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-manager-eddy-village-green?utm_source=github&utm_medium=bonus-list) | Cohoes, NY | $98,800-$148,200/yr |  | Dec 14 |
 | **$5,000** | [Hospice On Call RN Part Time](https://nursingjobs.now/jobs/trinity-health/hospice-on-call-rn-part-time?utm_source=github&utm_medium=bonus-list) | Monticello, IA |  |  | Dec 8 |
 | **$5,000** | [Physical Therapist - Eddy Visiting Nurse & Rehab Assoc.](https://nursingjobs.now/jobs/trinity-health/physical-therapist-eddy-visiting-nurse-rehab-assoc?utm_source=github&utm_medium=bonus-list) | Troy, NY | $43.73-$56.58/hr |  | Dec 4 |
-| **$5,000** | [Home care LPN-revisit nurse](https://nursingjobs.now/jobs/trinity-health/home-care-lpn-revisit-nurse?utm_source=github&utm_medium=bonus-list) | Watkinsville, GA |  |  | Dec 1 |
 | **$5,000** | [Physical Therapist - Homecare - Eddy Visiting Nurse&Rehab Assoc - Greene Cty](https://nursingjobs.now/jobs/trinity-health/physical-therapist-homecare-eddy-visiting-nurse-rehab-assoc-greene-cty?utm_source=github&utm_medium=bonus-list) | Troy, NY | $43.73-$56.58/hr |  | Dec 1 |
 | **$5,000** | [Physical Therapist - Homecare - Eddy Visiting Nurse & Rehab Assoc.](https://nursingjobs.now/jobs/trinity-health/physical-therapist-homecare-eddy-visiting-nurse-rehab-assoc?utm_source=github&utm_medium=bonus-list) | Troy, NY | $43.73-$56.58/hr |  | Nov 25 |
 | **$5,000** | [Trauma Program Manager, Registered Nurse, Sign-on bonus $5,000](https://nursingjobs.now/jobs/trinity-health/trauma-program-manager-registered-nurse-sign-on-bonus-5-000?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Nov 23 |

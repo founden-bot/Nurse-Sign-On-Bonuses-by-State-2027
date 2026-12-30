@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Illinois (2027)"
-description: "237 open nurse jobs in Illinois with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "234 open nurse jobs in Illinois with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Illinois (2027)
 
-**237 open RN and LPN jobs in Illinois state a sign-on bonus, at 65 employers. The middle bonus is $10,000, and the largest is $25,000 (Endeavor Health). Updated Dec 29, 2026.**
+**234 open RN and LPN jobs in Illinois state a sign-on bonus, at 66 employers. The middle bonus is $10,000, and the largest is $25,000 (Endeavor Health). Updated Dec 30, 2026.**
 
 [Every sign-on bonus job in Illinois, with filters](https://nursingjobs.now/sign-on-bonus-jobs/illinois?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
 
 ## By employer
 
@@ -19,11 +19,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [OSF HealthCare](../employers/osf-healthcare.md) | 40 | $15,000 | $20,000 |
-| [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 21 | $20,000 | $25,000 |
+| [OSF HealthCare](../employers/osf-healthcare.md) | 39 | $15,000 | $20,000 |
+| [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 22 | $17,500 | $25,000 |
 | [BJC HealthCare](../employers/bjc-healthcare.md) | 13 | $7,500 | $15,000 |
-| [Endeavor Health](../employers/endeavor-health.md) | 13 | $25,000 | $25,000 |
-| [AdventHealth](../employers/adventhealth.md) | 11 | $10,000 | $25,000 |
+| [Endeavor Health](../employers/endeavor-health.md) | 12 | $25,000 | $25,000 |
+| [AdventHealth](../employers/adventhealth.md) | 10 | $10,000 | $25,000 |
 | [Memorial Health (Illinois)](../employers/memorial-health-illinois.md) | 10 | $20,000 | up to $20,000 |
 | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | 9 | $5,000 | up to $5,000 |
 | [Maxim Healthcare Services](../employers/maxim-healthcare-services.md) | 8 | $1,000 | $2,000 |
@@ -39,30 +39,30 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Phoenix Home Care and Hospice](../employers/phoenix-home-care-and-hospice.md) | 3 | $3,000 | $3,000 |
 | [ScionHealth](../employers/scionhealth.md) | 3 | $20,000 | $20,000 |
 | [Serenity Estates of Morris](../employers/serenity-estates-of-morris.md) | 3 | $10,000 | $10,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 3 | $500 | $500 |
 | [UW Health](../employers/uw-health.md) | 3 | $15,000 | up to $15,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 3 | $10,000 | $10,000 |
 | [Aperion Care International](https://nursingjobs.now/employers/aperion-care-international?utm_source=github&utm_medium=bonus-list) | 2 | $6,500 | $10,000 |
 | [Arc at Sangamon valley](https://nursingjobs.now/employers/arc-at-sangamon-valley?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $10,000 |
-| [Bella Terra Elmhurst](https://nursingjobs.now/employers/bella-terra-elmhurst?utm_source=github&utm_medium=bonus-list) | 2 | $3,000 | $3,000 |
+| [Ascension](../employers/ascension.md) | 2 | $10,000 | up to $10,000 |
 | [Crescent Care of Elgin](https://nursingjobs.now/employers/crescent-care-of-elgin?utm_source=github&utm_medium=bonus-list) | 2 | $1,500 | $1,500 |
 | [Duly Health and Care](https://nursingjobs.now/employers/duly-health-and-care?utm_source=github&utm_medium=bonus-list) | 2 | $12,500 | $20,000 |
 | [Elara Caring](../employers/elara-caring.md) | 2 | $5,000 | $5,000 |
 | [Evercare of Jerseyville](https://nursingjobs.now/employers/evercare-of-jerseyville?utm_source=github&utm_medium=bonus-list) | 2 | $5,000 | $5,000 |
 | [Goldwater Care Pontiac](https://nursingjobs.now/employers/goldwater-care-pontiac?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
-| [Ignite Medical Resorts](../employers/ignite-medical-resorts.md) | 2 | $1,500 | $1,500 |
 | [Lifespace Communities](https://nursingjobs.now/employers/lifespace-communities?utm_source=github&utm_medium=bonus-list) | 2 | $1,750 | $2,000 |
 | [Nexus at Alton](https://nursingjobs.now/employers/nexus-at-alton?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $3,000 |
 | [Nexus at Mascoutah](https://nursingjobs.now/employers/nexus-at-mascoutah?utm_source=github&utm_medium=bonus-list) | 2 | $2,250 | $3,000 |
+| [TRS Healthcare](../employers/trs-healthcare.md) | 2 | $500 | $500 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 1 | $10,000 | $10,000 |
 | [Allure of Sterling](https://nursingjobs.now/employers/allure-of-sterling?utm_source=github&utm_medium=bonus-list) | 1 | $6,000 | $6,000 |
 | [Aperion Care DeKalb](https://nursingjobs.now/employers/aperion-care-dekalb?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [Aperion Care Oak Lawn](https://nursingjobs.now/employers/aperion-care-oak-lawn?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
+| [Aperion Care Wilmington](https://nursingjobs.now/employers/aperion-care-wilmington?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [Arcadia Care Bloomington](https://nursingjobs.now/employers/arcadia-care-bloomington?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Arcadia Care Morris](https://nursingjobs.now/employers/arcadia-care-morris?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Arcadia Care Morton](https://nursingjobs.now/employers/arcadia-care-morton?utm_source=github&utm_medium=bonus-list) | 1 | $12,000 | $12,000 |
-| [Ascension](../employers/ascension.md) | 1 | $10,000 | up to $10,000 |
 | [Axiom Healthcare of Mount Vernon](https://nursingjobs.now/employers/axiom-healthcare-of-mount-vernon?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
+| [Bella Terra Elmhurst](https://nursingjobs.now/employers/bella-terra-elmhurst?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Blessing Hospital](https://nursingjobs.now/employers/blessing-hospital?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | $15,000 |
 | [Brightli](../employers/brightli.md) | 1 | $2,000 | $2,000 |
@@ -72,6 +72,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Evercare of Breese](https://nursingjobs.now/employers/evercare-of-breese?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Goldwater Care Spring Valley](https://nursingjobs.now/employers/goldwater-care-spring-valley?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Humana](../employers/humana.md) | 1 | $10,000 | $10,000 |
+| [Ignite Medical Resorts](../employers/ignite-medical-resorts.md) | 1 | $1,500 | $1,500 |
 | [Jacksonville Skilled Nursing and Rehab](https://nursingjobs.now/employers/jacksonville-skilled-nursing-and-rehab?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Nexus at Belleville](https://nursingjobs.now/employers/nexus-at-belleville?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Nexus at Cahokia](https://nursingjobs.now/employers/nexus-at-cahokia?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -91,7 +92,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$60,000** | [Physician Assistant (PA) or Nurse Practitioner (NP) - $60,000 Sign On Bonus](https://nursingjobs.now/jobs/wellnow-urgent-care/physician-assistant-pa-or-nurse-practitioner-np-60-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [WellNow Urgent Care](https://nursingjobs.now/employers/wellnow-urgent-care?utm_source=github&utm_medium=bonus-list) | Elkhart, IN and 4 more | $80-$85/hr |  | Dec 23 |
 | **$50,000** | [Certified Registered Nurse Anesthetist](https://nursingjobs.now/jobs/city-of-hope/certified-registered-nurse-anesthetist?utm_source=github&utm_medium=bonus-list) | [City of Hope](../employers/city-of-hope.md) | Zion, IL | $250,000-$280,000/yr |  | Nov 17 |
+| **$25,000** | [House Calls: Nurse Practitioner - Statewide Traveler - IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-il?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Belleville, IL |  |  | Dec 29 |
 | **$20,000** | [Physician Assistant (PA) or Nurse Practitioner (NP) - $20,000 Sign On Bonus](https://nursingjobs.now/jobs/wellnow-urgent-care/physician-assistant-pa-or-nurse-practitioner-np-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [WellNow Urgent Care](https://nursingjobs.now/employers/wellnow-urgent-care?utm_source=github&utm_medium=bonus-list) | Machesney Park, IL and 2 more | $80/hr |  | Dec 14 |
+| **$10,000** | [HouseCalls - Nurse Practitioner - Clinton and Madison Counties-IL](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-nurse-practitioner-clinton-and-madison-counties-il?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Edwardsville, IL |  |  | Dec 29 |
 | **$10,000** | [House Calls: Nurse Practitioner- Christian, Macon, and Sangamon Counties-IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-christian-macon-and-sangamon-counties-il?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Springfield, IL |  |  | Dec 28 |
 | **$10,000** | [House Calls: Nurse Practitioner- Monroe and St. Clair Counties-IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-monroe-and-st-clair-counties-il?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Belleville, IL |  |  | Dec 28 |
 | **$10,000** | [House Calls: Nurse Practitioner- Washington and St. Clair Counties-IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-washington-and-st-clair-counties-il?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Belleville, IL |  |  | Dec 28 |
@@ -111,6 +114,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN Residency and Nurse Extern II - Summer 2027 Grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Decatur, IL and 8 more | $19-$51/hr |  | Dec 14 |
 | **$10,000** | [RN Residency and Nurse Extern II - Winter 2026 grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Shelbyville, IL and 8 more | $30.50-$55.50/hr |  | Dec 14 |
 | **$7,500** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/lincoln-village-healthcare-center/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Lincoln Village Healthcare Center](../employers/lincoln-village-healthcare-center.md) | Decatur, IL and 4 more | $18/hr |  | Dec 17 |
+| **$5,000** | [Certified Nurse Aide (CNA) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/certified-nurse-aide-cna-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Edwardsville, IL and 1 more |  |  | Dec 29 |
 | **$5,000** | [Patient Care Technician Infusion Center](https://nursingjobs.now/jobs/adventhealth/patient-care-technician-infusion-center?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL | $17.33-$27.73/hr |  | Dec 28 |
 | **$5,000** | [Patient Care Technician PCU](https://nursingjobs.now/jobs/adventhealth/patient-care-technician-pcu?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL | $17.33-$27.73/hr |  | Dec 28 |
 | **$5,000** | [Patient Care Technician MS Surgical](https://nursingjobs.now/jobs/adventhealth/patient-care-technician-ms-surgical?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | La Grange, IL | $17.33-$27.73/hr |  | Dec 23 |
@@ -157,7 +161,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$25,000** | [Registered Nurse - Peds PICU - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-peds-picu-nights?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Naperville, IL | $37.25-$57.74/hr |  | Dec 11 |
 | **$25,000** | [Registered Nurse - Women's and Children Resource Team - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-women-s-and-children-resource-team-nights?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Naperville, IL and 1 more | $37.25-$57.74/hr |  | Dec 7 |
 | **$25,000** | [RN - ICU - Days](https://nursingjobs.now/jobs/endeavor-health/rn-icu-days?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Chicago, IL | $37.25-$57.74/hr |  | Dec 3 |
-| **$25,000** | [RN - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-nights?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Chicago, IL and 2 more | $37.25-$57.74/hr |  | Dec 3 |
 | **$25,000** | [RN Weekender - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-weekender-icu-nights?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Chicago, IL | $37.25-$57.74/hr |  | Dec 3 |
 | **$20,000** | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cath-lab?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Naperville, IL | $37.25-$57.74/hr | 24 months | Dec 24 |
 | **up to $20,000** | [New Grad Registered Nurse (RN) - Medical Nursing - Decatur, IL](https://nursingjobs.now/jobs/memorial-health-illinois/new-grad-registered-nurse-rn-medical-nursing-decatur-il?utm_source=github&utm_medium=bonus-list) | [Memorial Health (Illinois)](../employers/memorial-health-illinois.md) | Decatur, IL | $30.23-$48.37/hr |  | Dec 22 |
@@ -178,7 +181,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [Registered Nurse RN Psych Acute](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-psych-acute?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Urbana, IL | $40.80-$53.70/hr | 24 months | Dec 11 |
 | **$20,000** | [Registered Nurse RN Geriatric Psych](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-geriatric-psych?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Urbana, IL | $40.80-$53.70/hr | 24 months | Dec 11 |
 | **$20,000** | [Cardiology Pacemaker Device RN](https://nursingjobs.now/jobs/duly-health-and-care/cardiology-pacemaker-device-rn?utm_source=github&utm_medium=bonus-list) | [Duly Health and Care](https://nursingjobs.now/employers/duly-health-and-care?utm_source=github&utm_medium=bonus-list) | Westmont and 1 more |  |  | Dec 11 |
-| **up to $20,000** | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Springfield, IL | $34.00-$51.00/hr |  | Dec 10 |
 | **$20,000** | [Surgical RN](https://nursingjobs.now/jobs/osf-healthcare/surgical-rn?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Alton, IL and 1 more | $42.85-$55.65/hr |  | Dec 8 |
 | **up to $20,000** | [Registered Nurse (RN) Postpartum](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-postpartum?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Springfield, IL | $34.00-$51.00/hr |  | Dec 4 |
 | **$20,000** | [High Acuity Unit/ICU - Registered Nurse, RN - Days](https://nursingjobs.now/jobs/scionhealth/high-acuity-unit-icu-registered-nurse-rn-days?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Chicago, IL | $42.00-$63.00/hr |  | Dec 4 |
@@ -195,6 +197,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $20,000** | [Neurology Registered Nurse (RN)](https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Springfield, IL | $34.00-$51.00/hr |  | Nov 16 |
 | **up to $20,000** | [Registered Nurse (RN) - Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-intensive-care-unit-icu?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Decatur, IL | $34.00-$51.00/hr |  | Nov 16 |
 | **up to $20,000** | [Registered Nurse (RN) - Intermediate Care Unit (IMC)](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-intermediate-care-unit-imc?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Decatur, IL | $34.00-$51.00/hr |  | Nov 16 |
+| **up to $15,000** | [Registered Nurse (RN) Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Effingham, IL and 5 more | $30.50-$56.50/hr |  | Dec 29 |
+| **up to $15,000** | [Registered Nurse (RN) Emergency Room](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-emergency-room?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Effingham, IL and 4 more | $32-$55.50/hr |  | Dec 29 |
 | **up to $15,000** | [RN Emergency Department](https://nursingjobs.now/jobs/adventhealth/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Riverview, FL and 2 more | $31.85-$62.53/hr |  | Dec 28 |
 | **up to $15,000** | [Registered Nurse (RN) - New Graduate - Jacksonville Memorial Hospital (Jacksonville, Illinois) - Jacksonville, IL](https://nursingjobs.now/jobs/memorial-health-illinois/registered-nurse-rn-new-graduate-jacksonville-memorial-hospital-jacksonville-illinois?utm_source=github&utm_medium=bonus-list) | [Memorial Health (Illinois)](../employers/memorial-health-illinois.md) | Jacksonville, IL | $30.23-$48.37/hr |  | Dec 23 |
 | **$15,000** | [Charge RN, Emergency Department-$$](https://nursingjobs.now/jobs/cgh-medical-center/charge-rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [CGH Medical Center](../employers/cgh-medical-center.md) | IL | $33.66-$50.49/hr |  | Dec 22 |
@@ -207,7 +211,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$15,000** | [Registered Nurse RN Weekend Medical Surgical 2 South](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-weekend-medical-surgical-2-south?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peru, IL | $40.80-$53.70/hr | 24 months | Dec 16 |
 | **$15,000** | [Registered Nurse RN Weekend Medical Surgical 3 South](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-weekend-medical-surgical-3-south?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peru, IL | $40.80-$53.70/hr | 24 months | Dec 16 |
 | **$15,000** | [Registered Nurse RN Medical Surgical 3 South](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-medical-surgical-3-south?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peru, IL | $40.80-$53.70/hr | 24 months | Dec 16 |
-| **$15,000** | [Registered Nurse PCU](https://nursingjobs.now/jobs/adventhealth/registered-nurse-pcu?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Daytona Beach, FL and 4 more | $31.85-$52.76/hr |  | Dec 16 |
 | **up to $15,000** | [RN - Home Health](https://nursingjobs.now/jobs/uw-health/rn-home-health?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Rockford, IL | $41.19-$61.78/hr |  | Dec 15 |
 | **$15,000** | [LPN II](https://nursingjobs.now/jobs/hospital-sisters-health-system/lpn-ii?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Springfield, IL | $25.53-$38.29/hr |  | Dec 14 |
 | **$15,000** | [Registered Nurse RN Orthopedics Acute Weekend](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-orthopedics-acute-weekend?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peoria, IL | $40.80-$53.70/hr | 12 months | Dec 11 |
@@ -243,13 +246,14 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$12,000** | [Director of Nursing (DON) Sign on Bonus $12.5K](https://nursingjobs.now/jobs/arcadia-care/director-of-nursing-don-sign-on-bonus-12-5k?utm_source=github&utm_medium=bonus-list) | [Arcadia Care](https://nursingjobs.now/employers/arcadia-care?utm_source=github&utm_medium=bonus-list) | Beardstown, IL | $85,000-$100,000/yr |  | Dec 21 |
 | **$12,000** | [Registered Nurse (RN) Sign on Bonus $12.5K](https://nursingjobs.now/jobs/arcadia-care-morton/registered-nurse-rn-sign-on-bonus-12-5k?utm_source=github&utm_medium=bonus-list) | [Arcadia Care Morton](https://nursingjobs.now/employers/arcadia-care-morton?utm_source=github&utm_medium=bonus-list) | Morton, IL | $40-$45/hr |  | Nov 27 |
 | **$11,250** | [Registered Nurse RN Cardio Thoracic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-cardio-thoracic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peoria, IL | $40.80-$53.70/hr | 12 months | Dec 8 |
-| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 28 |
+| **up to $10,000** | [Registered Nurse PACU](https://nursingjobs.now/jobs/ascension/registered-nurse-pacu?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 13 more | $35.29-$57.05/hr |  | Dec 29 |
+| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse Intensive Care Unit](https://nursingjobs.now/jobs/adventhealth/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL and 2 more | $31.85-$52.76/hr |  | Dec 28 |
 | **$10,000** | [Home Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/home-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Hartford, CT and 1 more |  |  | Dec 24 |
 | **$10,000** | [Registered Nurse](https://nursingjobs.now/jobs/endeavor-health/registered-nurse?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Elmhurst, IL | $37.25-$57.74/hr |  | Dec 23 |
 | **$10,000** | [MDS RN or LPN](https://nursingjobs.now/jobs/serenity-estates-of-morris/mds-rn-or-lpn?utm_source=github&utm_medium=bonus-list) | [Serenity Estates of Morris](../employers/serenity-estates-of-morris.md) | Morris, IL | $92,500-$105,000/yr |  | Dec 23 |
 | **$10,000** | [Registered Nurse (RN) $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/arcadia-care/registered-nurse-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Arcadia Care](https://nursingjobs.now/employers/arcadia-care?utm_source=github&utm_medium=bonus-list) | Springfield, IL | $40-$45/hr |  | Dec 19 |
-| **$10,000** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL and 6 more | $32.83-$62.53/hr |  | Dec 18 |
+| **$10,000** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL and 4 more | $33.61-$62.53/hr |  | Dec 18 |
 | **$10,000** | [Registered Nurse (RN) $10,000 SIGN ON BONUS AVAILABLE](https://nursingjobs.now/jobs/arcadia-care-bloomington/registered-nurse-rn-10-000-sign-on-bonus-available?utm_source=github&utm_medium=bonus-list) | [Arcadia Care Bloomington](https://nursingjobs.now/employers/arcadia-care-bloomington?utm_source=github&utm_medium=bonus-list) | Bloomington, IL | $40-$45/hr |  | Dec 18 |
 | **$10,000** | [Registered Nurse, Emergency Department - Nights, $10,000 Sign-on Bonus Available!](https://nursingjobs.now/jobs/mercyhealth/registered-nurse-emergency-department-nights-10-000-sign-on-bonus-available?utm_source=github&utm_medium=bonus-list) | [Mercyhealth](https://nursingjobs.now/employers/mercyhealth?utm_source=github&utm_medium=bonus-list) | Freeport, IL | $34.45-$51.68/hr |  | Dec 18 |
 | **$10,000** | [Home Health RN](https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Charlton, MA and 1 more | $26.60-$59.85/hr |  | Dec 18 |
@@ -284,7 +288,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [ICU Nursing 0.6 night 7p-7a](https://nursingjobs.now/jobs/advocate-health/icu-nursing-0-6-night-7p-7a?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Hazel Crest, IL | $38.20-$57.30/hr |  | Nov 20 |
 | **$10,000** | [Registered Nurse](https://nursingjobs.now/jobs/goldwater-care-spring-valley/registered-nurse?utm_source=github&utm_medium=bonus-list) | [Goldwater Care Spring Valley](https://nursingjobs.now/employers/goldwater-care-spring-valley?utm_source=github&utm_medium=bonus-list) | Spring Valley, IL | $38-$45/hr |  | Nov 18 |
 | **$10,000** | [RN, Clinic Education and QI Coordinator-$$](https://nursingjobs.now/jobs/cgh-medical-center/rn-clinic-education-and-qi-coordinator?utm_source=github&utm_medium=bonus-list) | [CGH Medical Center](../employers/cgh-medical-center.md) | IL | $35.72-$53.58/hr |  | Nov 17 |
-| **$10,000** | [Supervisor Nursing/Patient Care Emergency Services](https://nursingjobs.now/jobs/osf-healthcare/supervisor-nursing-patient-care-emergency-services?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Ottawa, IL | $49.57-$61.27/hr | 24 months | Nov 14 |
 | **$8,000** | [Registered Nurse Outpatient Infusion Services](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-outpatient-infusion-services?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Kewanee, IL | $31.84-$47.52/hr |  | Dec 1 |
 | **up to $7,500** | [Registered Nurse, Infusion, Part-Time (20Hrs), Days](https://nursingjobs.now/jobs/uchicago-medicine/registered-nurse-infusion-part-time-20hrs-days?utm_source=github&utm_medium=bonus-list) | [UChicago Medicine](../employers/uchicago-medicine.md) | Flossmoor, IL | $43.61-$50.87/hr |  | Dec 28 |
 | **$7,500** | [Registered Nurse Medical Surgical Post Surgical Unit](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical-post-surgical-unit?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL | $37.50/hr |  | Dec 28 |
@@ -330,7 +333,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [RN Clinic Urology](https://nursingjobs.now/jobs/osf-healthcare/rn-clinic-urology?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Peoria, IL | $31.84-$47.52/hr |  | Nov 24 |
 | **$5,000** | [Registered Nurse RN Clinic Float](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-clinic-float?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Bloomington, IL | $31.84-$47.52/hr |  | Nov 20 |
 | **$5,000** | [Home Health RN - $5k Sign On Bonus](https://nursingjobs.now/jobs/elara-caring/home-health-rn-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Litchfield, IL |  |  | Nov 19 |
-| **$5,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/evercare-of-breese/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Evercare of Breese](https://nursingjobs.now/employers/evercare-of-breese?utm_source=github&utm_medium=bonus-list) | Breese, IL | $40/hr |  | Nov 17 |
+| **$5,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/evercare-of-breese/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Evercare of Breese](https://nursingjobs.now/employers/evercare-of-breese?utm_source=github&utm_medium=bonus-list) | Breese, IL | $46-$50/hr |  | Nov 17 |
 | **up to $5,000** | [Clinic Nurse (CMA or LPN)-Orthopedic Clinic (Mattoon) SIGN- ON BONUS!](https://nursingjobs.now/jobs/sarah-bush-lincoln/clinic-nurse-cma-or-lpn-orthopedic-clinic-mattoon-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | IL | $23.87-$37.00/hr |  | Nov 16 |
 | **$4,000** | [Registered Nurse RN Endocrinology Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-endocrinology-clinic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Rockford, IL | $37.60-$48.71/hr | 24 months | Dec 2 |
 | **$3,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/aperion-care-international/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Aperion Care International](https://nursingjobs.now/employers/aperion-care-international?utm_source=github&utm_medium=bonus-list) | Chicago, IL | $32-$38/hr |  | Dec 27 |
@@ -356,11 +359,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Clinic Nurse (CMA OR LPN) - Martinsville Clinic](https://nursingjobs.now/jobs/sarah-bush-lincoln/clinic-nurse-cma-or-lpn-martinsville-clinic?utm_source=github&utm_medium=bonus-list) | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | IL | $23.87-$37.00/hr |  | Dec 2 |
 | **$3,000** | [Clinic Nurse (CMA or LPN) SIGN-ON BONUS INCLUDED!](https://nursingjobs.now/jobs/sarah-bush-lincoln/clinic-nurse-cma-or-lpn-sign-on-bonus-included?utm_source=github&utm_medium=bonus-list) | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | Charleston, IL and 1 more | $23.87-$37.00/hr |  | Dec 2 |
 | **up to $3,000** | [Registered Nurse Home Health-Southwest Suburbs](https://nursingjobs.now/jobs/advocate-health/registered-nurse-home-health-southwest-suburbs?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Oak Brook, IL | $38.20-$57.30/hr |  | Nov 30 |
-| **$3,000** | [Registered Nurse, RN](https://nursingjobs.now/jobs/bella-terra-elmhurst/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Bella Terra Elmhurst](https://nursingjobs.now/employers/bella-terra-elmhurst?utm_source=github&utm_medium=bonus-list) | Elmhurst, IL | $39.50-$48.41/hr |  | Nov 30 |
-| **up to $3,000** | [Home Health RN Case Manager- Crystal Lake and surrounding areas](https://nursingjobs.now/jobs/advocate-health/home-health-rn-case-manager-crystal-lake-and-surrounding-areas?utm_source=github&utm_medium=bonus-list) | [Advocate Health](../employers/advocate-health.md) | Crystal Lake, IL | $38.20-$57.30/hr |  | Nov 18 |
-| **$3,000** | [Licensed Practical Nurse, LPN](https://nursingjobs.now/jobs/bella-terra-elmhurst/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Bella Terra Elmhurst](https://nursingjobs.now/employers/bella-terra-elmhurst?utm_source=github&utm_medium=bonus-list) | Elmhurst, IL | $30-$42.93/hr |  | Nov 15 |
 
-The 211 largest of 237. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/illinois?utm_source=github&utm_medium=bonus-list).
+The 207 largest of 234. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/illinois?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 
