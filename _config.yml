@@ -1,0 +1,11 @@
+title: "Nurse Sign-On Bonuses by State and Hospital, 2027"
+description: "Nurse sign-on bonuses by state, 2027: open RN, LPN, NP and CNA jobs whose posting states a bonus, with the amount, the hospital and how long you must stay. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Nurse-Sign-On-Bonuses-by-State-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
