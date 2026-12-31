@@ -1,17 +1,17 @@
 ---
 title: "Cath lab nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
+description: "83 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Cath lab nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**84 open jobs state a sign-on bonus, at 42 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
+**83 open jobs state a sign-on bonus, at 43 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
 
 [Cath lab nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/cath-lab-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -22,15 +22,14 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 5 | $15,000 | up to $15,000 |
 | [MU Health Care](../employers/mu-health-care.md) | 4 | $20,000 | $20,000 |
 | [MUSC Health](../employers/musc-health.md) | 4 | $30,000 | $30,000 |
-| [Ascension](../employers/ascension.md) | 3 | $7,500 | up to $10,000 |
 | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 3 | $10,000 | $10,000 |
 | [Endeavor Health](../employers/endeavor-health.md) | 3 | $20,000 | $20,000 |
 | [VCU Health](../employers/vcu-health.md) | 3 | $20,000 | $20,000 |
 | [AdventHealth](../employers/adventhealth.md) | 2 | $12,500 | $15,000 |
+| [Ascension](../employers/ascension.md) | 2 | $8,750 | up to $10,000 |
 | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 2 | $17,500 | $20,000 |
 | [Carilion Clinic](../employers/carilion-clinic.md) | 2 | $30,000 | $30,000 |
 | [Erlanger Health](../employers/erlanger-health.md) | 2 | $10,000 | $10,000 |
-| [Geisinger](../employers/geisinger.md) | 2 | $20,000 | up to $25,000 |
 | [HonorHealth](../employers/honorhealth.md) | 2 | $20,000 | up to $20,000 |
 | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 2 | $30,000 | up to $40,000 |
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 2 | $15,000 | $15,000 |
@@ -46,17 +45,18 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | [Bon Secours](../employers/bon-secours.md) | 1 | $45,000 | up to $45,000 |
 | [Essentia Health](../employers/essentia-health.md) | 1 | $7,500 | $7,500 |
 | [Freeman Health System](../employers/freeman-health-system.md) | 1 | $20,000 | $20,000 |
+| [Geisinger](../employers/geisinger.md) | 1 | $25,000 | up to $25,000 |
 | [Hennepin Healthcare](https://nursingjobs.now/employers/hennepin-healthcare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Intermountain Health](../employers/intermountain-health.md) | 1 | $20,000 | $20,000 |
 | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | 1 | $10,000 | $10,000 |
 | [Kingman Regional Medical Center](https://nursingjobs.now/employers/kingman-regional-medical-center?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
-| [LCMC Health](../employers/lcmc-health.md) | 1 | $15,000 | $15,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 1 | $10,000 | $10,000 |
 | [Memorial Health (Illinois)](../employers/memorial-health-illinois.md) | 1 | $20,000 | up to $20,000 |
 | [Mercy Health (Ohio and Kentucky)](../employers/mercy-health-ohio-kentucky.md) | 1 | $10,000 | up to $10,000 |
+| [Munson Healthcare](../employers/munson-healthcare.md) | 1 | $18,000 | up to $18,000 |
 | [Phelps Health](../employers/phelps-health.md) | 1 | $30,000 | $30,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $25,000 | $25,000 |
 | [Tanner Health](../employers/tanner-health.md) | 1 | $15,000 | $15,000 |
-| [United Health Services (New York)](../employers/united-health-services-new-york.md) | 1 | $15,000 | $15,000 |
 
 ## The jobs, the largest bonus first
 
@@ -73,8 +73,8 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | **$30,000** | [RN - Cardiac Cath Lab / 1.0 Full-Time / (4) 10hr Shifts 9a-7:30p, M-F w/call / $30,000 Sign on Bonus](https://nursingjobs.now/jobs/phelps-health/rn-cardiac-cath-lab-1-0-full-time-4-10hr-shifts-9a-7-30p-m-f-w-call-30-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Phelps Health](../employers/phelps-health.md) | MO |  |  | Dec 1 |
 | **$30,000** | [Registered Nurse II - Cath Lab- 10a-8p](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-cath-lab-10a-8p?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Nov 19 |
 | **$30,000** | [Registered Nurse II - RN Cath Lab](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Columbia, SC |  |  | Nov 18 |
+| **up to $25,000** | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Wilkes-Barre, PA and 1 more |  |  | Dec 30 |
 | **$25,000** | [RN Inpatient - IR/VAS/NEURO Cath Lab](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-ir-vas-neuro-cath-lab?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $35.00-$48.00/hr |  | Dec 22 |
-| **up to $25,000** | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Lewistown, PA |  |  | Nov 23 |
 | **$20,000** | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cath-lab?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Naperville, IL | $37.25-$57.74/hr | 24 months | Dec 24 |
 | **$20,000** | [Registered Nurse Cardiac Cath Lab](https://nursingjobs.now/jobs/mu-health-care/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | [MU Health Care](../employers/mu-health-care.md) | Columbia, MO | $36.19-$52.67/hr |  | Dec 23 |
 | **up to $20,000** | [Registered Nurse (RN), Cardiac Cath Lab, Full-Time, First](https://nursingjobs.now/jobs/uc-health-cincinnati/registered-nurse-rn-cardiac-cath-lab-full-time-first?utm_source=github&utm_medium=bonus-list) | [UC Health (Cincinnati)](https://nursingjobs.now/employers/uc-health-cincinnati?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 23 |
@@ -94,10 +94,10 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | **$20,000** | [EP Lab RN 20k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/ep-lab-rn-20k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Fort Worth, TX |  |  | Dec 2 |
 | **$20,000** | [RN - Interventional Radiology](https://nursingjobs.now/jobs/endeavor-health/rn-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [Endeavor Health](../employers/endeavor-health.md) | Naperville, IL and 1 more | $37.25-$57.74/hr | 24 months | Dec 2 |
 | **$20,000** | [RN: Nurse, Interventional Radiology (IR), University Hospital - Radiology Department - Days wit call](https://nursingjobs.now/jobs/mu-health-care/rn-nurse-interventional-radiology-ir-university-hospital-radiology-department-days-wit?utm_source=github&utm_medium=bonus-list) | [MU Health Care](../employers/mu-health-care.md) | Columbia, MO | $36.19-$52.67/hr |  | Nov 17 |
+| **up to $18,000** | [Registered Nurse - Interventional Radiology - FT Days](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-interventional-radiology-ft-days?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Traverse City, Michigan |  |  | Dec 30 |
 | **up to $15,000** | [100% Staff Nurse - Adult Cardiac Cath Lab - UI Heart and Vascular Center](https://nursingjobs.now/jobs/university-of-iowa-health-care/100-staff-nurse-adult-cardiac-cath-lab-ui-heart-and-vascular-center?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $15,000** | [Staff Nurse, Adult Electrophysiology Lab - UI Heart and Vascular Center](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-electrophysiology-lab-ui-heart-and-vascular-center?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $15,000** | [Registered Nurse, Interventional Radiology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $40.50-$56.99/hr |  | Dec 18 |
-| **$15,000** | [RN - Registered Nurse - Cardiac Catherization](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-cardiac-catherization?utm_source=github&utm_medium=bonus-list) | [Geisinger](../employers/geisinger.md) | Scranton, PA |  |  | Dec 18 |
 | **up to $15,000** | [Tier 3 Float Staff Nurse, Adult Electrophysiology Lab - UI Heart and Vascular Center](https://nursingjobs.now/jobs/university-of-iowa-health-care/tier-3-float-staff-nurse-adult-electrophysiology-lab-ui-heart-and-vascular-center?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
 | **$15,000** | [Clinical Nurse (RN) - Non-Invasive Cardiology - Days](https://nursingjobs.now/jobs/vcu-health/clinical-nurse-rn-non-invasive-cardiology-days?utm_source=github&utm_medium=bonus-list) | [VCU Health](../employers/vcu-health.md) | Richmond, VA | $34.00-$49.50/hr |  | Dec 16 |
 | **up to $15,000** | [Cath Holding Procedure RN for Cardiac, Vascular, and IR Services](https://nursingjobs.now/jobs/sentara-health/cath-holding-procedure-rn-for-cardiac-vascular-and-ir-services?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 15 |
@@ -112,7 +112,7 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | **$15,000** | [RN Cath Lab 15k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cath-lab-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 1 |
 | **$15,000** | [RN - Specialty II - Cardiac Catheterization - FT - Days - $15K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-cardiac-catheterization-ft-days-15k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Hollywood, FL |  |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse, Interventional Radiology - Cardiac Cath Lab, $15000 Bonus, FT, 7AM-5:30PM, Highly Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-interventional-radiology-cardiac-cath-lab-15000-bonus-ft-7am-5-30pm?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Nov 17 |
-| **$15,000** | [Registered Nurse RN - Cath Lab - Full-Time DAYS](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-cath-lab-full-time-days?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | Metairie, LA |  |  | Nov 17 |
+| **$10,000** | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Gallatin, TN and 12 more |  |  | Dec 30 |
 | **$10,000** | [Cath Lab RN FT](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/cath-lab-rn-ft?utm_source=github&utm_medium=bonus-list) | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | Montgomery, AL |  |  | Dec 26 |
 | **$10,000** | [RN Staff Nurse Cardiac Cath Lab Full-time with Call](https://nursingjobs.now/jobs/erlanger-health/rn-staff-nurse-cardiac-cath-lab-full-time-with-call?utm_source=github&utm_medium=bonus-list) | [Erlanger Health](../employers/erlanger-health.md) | Chattanooga, TN |  |  | Dec 23 |
 | **$10,000** | [RN Staff Nurse Cardiac EP Lab - FT - EP Experience Required](https://nursingjobs.now/jobs/erlanger-health/rn-staff-nurse-cardiac-ep-lab-ft-ep-experience-required?utm_source=github&utm_medium=bonus-list) | [Erlanger Health](../employers/erlanger-health.md) | Chattanooga, TN |  |  | Dec 23 |
@@ -133,7 +133,6 @@ description: "84 open Cath lab nurse jobs with a sign-on bonus, $15,000 in the m
 | **$10,000** | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/providence/rn-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Anchorage, AK | $45.94-$80.71/hr |  | Nov 19 |
 | **$10,000** | [RN Registered Nurse - Cardiac Cath Lab](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Reading, PA |  |  | Nov 19 |
 | **$7,500** | [RN - Interventional Pain - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-interventional-pain-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Dec 30 |
-| **up to $7,500** | [Registered Nurse Cath Lab](https://nursingjobs.now/jobs/ascension/registered-nurse-cath-lab?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 14 more | $37.16-$60.90/hr |  | Dec 29 |
 | **up to $7,500** | [Registered Nurse EP Lab](https://nursingjobs.now/jobs/ascension/registered-nurse-ep-lab?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 2 more | $35.29-$57.86/hr |  | Dec 29 |
 | **$5,000** | [Staff Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/hennepin-healthcare/staff-nurse-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [Hennepin Healthcare](https://nursingjobs.now/employers/hennepin-healthcare?utm_source=github&utm_medium=bonus-list) | Minneapolis, MN | $36.70-$69.38/hr |  | Dec 17 |
 | **$5,000** | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/universal-health-services/rn-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Aiken, SC |  |  | Dec 15 |

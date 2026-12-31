@@ -1,20 +1,21 @@
 ---
 title: "Bronson Healthcare: Nurse Sign-On Bonuses (2027)"
-description: "22 open nursing jobs at Bronson Healthcare with a sign-on bonus, up to $20,000. Updated every day."
+description: "23 open nursing jobs at Bronson Healthcare with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Bronson Healthcare: Nurse Sign-On Bonuses (2027)
 
-**22 open nursing jobs at Bronson Healthcare state a sign-on bonus: $20,000 in the middle, up to $20,000 at most. Updated Dec 30, 2026.**
+**23 open nursing jobs at Bronson Healthcare state a sign-on bonus: $20,000 in the middle, up to $20,000 at most. Updated Dec 31, 2026.**
 
 In Michigan. [Bronson Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/bronson-healthcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **up to $20,000** | [Registered Nurse ( RN ) - Neonatal Intensive Care Unit ( NICU ) - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-neonatal-intensive-care-unit-nicu-bronson-methodist-hospital-full?utm_source=github&utm_medium=bonus-list) | MI |  |  | Dec 29 |
 | **up to $20,000** | [Registered Nurse ( RN ) - Bronson Battle Creek Birthplace - OB / Labor Delivery / Mother Baby ( LDRP ) - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-bronson-battle-creek-birthplace-ob-labor-delivery-mother-baby-ldrp?utm_source=github&utm_medium=bonus-list) | Battle Creek, MI |  |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse ( RN ) - Observation Unit - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-observation-unit-bronson-methodist-hospital-full-time-part-time?utm_source=github&utm_medium=bonus-list) | Kalamazoo, MI |  |  | Dec 14 |
 | **up to $20,000** | [Registered Nurse ( RN ) - Cardiac Surgical Unit ( CSU ) - Cardiac / Vascular ICU Crit Care - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-cardiac-surgical-unit-csu-cardiac-vascular-icu-crit-care-bronson?utm_source=github&utm_medium=bonus-list) | Kalamazoo, MI |  |  | Nov 19 |

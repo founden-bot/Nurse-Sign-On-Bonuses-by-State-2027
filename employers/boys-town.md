@@ -1,21 +1,22 @@
 ---
 title: "Boys Town: Nurse Sign-On Bonuses (2027)"
-description: "18 open nursing jobs at Boys Town with a sign-on bonus, up to $15,000. Updated every day."
+description: "19 open nursing jobs at Boys Town with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Boys Town: Nurse Sign-On Bonuses (2027)
 
-**18 open nursing jobs at Boys Town state a sign-on bonus: $7,500 in the middle, $15,000 at most. Updated Dec 30, 2026.**
+**19 open nursing jobs at Boys Town state a sign-on bonus: $10,000 in the middle, $15,000 at most. Updated Dec 31, 2026.**
 
 In Nebraska. [Boys Town on NursingJobs.Now](https://nursingjobs.now/employers/boys-town?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$15,000** | [Registered Nurse-Peds ICU (Nights)](https://nursingjobs.now/jobs/boys-town/registered-nurse-peds-icu-nights?utm_source=github&utm_medium=bonus-list) | Omaha, NE |  |  | Nov 25 |
+| **$10,000** | [Registered Nurse Pediatrics](https://nursingjobs.now/jobs/boys-town/registered-nurse-pediatrics?utm_source=github&utm_medium=bonus-list) | Omaha, NE |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse (RN) Child & Adolescent Psychiatry Clinic](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-child-adolescent-psychiatry-clinic?utm_source=github&utm_medium=bonus-list) | Omaha, NE |  |  | Dec 22 |
 | **$10,000** | [Registered Nurse (RN), Specialty Float (Allergy and Pediatric Ophthalmology)](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-specialty-float-allergy-and-pediatric-ophthalmology?utm_source=github&utm_medium=bonus-list) | Omaha, NE |  |  | Dec 22 |
 | **$10,000** | [Registered Nurse- PACU Days](https://nursingjobs.now/jobs/boys-town/registered-nurse-pacu-days?utm_source=github&utm_medium=bonus-list) | Omaha, NE |  |  | Dec 18 |

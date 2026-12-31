@@ -1,17 +1,17 @@
 ---
 title: "TriHealth: Nurse Sign-On Bonuses (2027)"
-description: "25 open nursing jobs at TriHealth with a sign-on bonus, up to $5,000. Updated every day."
+description: "24 open nursing jobs at TriHealth with a sign-on bonus, up to $5,000. Updated every day."
 ---
 
 # TriHealth: Nurse Sign-On Bonuses (2027)
 
-**25 open nursing jobs at TriHealth state a sign-on bonus: $5,000 in the middle, $5,000 at most. Updated Dec 30, 2026.**
+**24 open nursing jobs at TriHealth state a sign-on bonus: $5,000 in the middle, $5,000 at most. Updated Dec 31, 2026.**
 
 In Ohio. [TriHealth on NursingJobs.Now](https://nursingjobs.now/employers/trihealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -29,7 +29,6 @@ In Ohio. [TriHealth on NursingJobs.Now](https://nursingjobs.now/employers/trihea
 | **$5,000** | [Registered Nurse - Neuro ICU](https://nursingjobs.now/jobs/trihealth/registered-nurse-neuro-icu?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 8 |
 | **$5,000** | [Registered Nurse - Primary Care](https://nursingjobs.now/jobs/trihealth/registered-nurse-primary-care?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 8 |
 | **$5,000** | [Registered Nurse - Med Surg Precision Abdominal](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-precision-abdominal?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 7 |
-| **$5,000** | [Charge Nurse (RN) - Med Surg Urology](https://nursingjobs.now/jobs/trihealth/charge-nurse-rn-med-surg-urology?utm_source=github&utm_medium=bonus-list) | Montgomery, OH |  |  | Nov 25 |
 | **up to $5,000** | [Licensed Practical Nurse- Northcreek Family Practice](https://nursingjobs.now/jobs/trihealth/licensed-practical-nurse-northcreek-family-practice?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Nov 24 |
 | **$2,500** | [Registered Nurse - MSICU/PCU](https://nursingjobs.now/jobs/trihealth/registered-nurse-msicu-pcu?utm_source=github&utm_medium=bonus-list) | Montgomery, OH and 1 more |  |  | Dec 22 |
 | **$2,500** | [Registered Nurse - Float Pool](https://nursingjobs.now/jobs/trihealth/registered-nurse-float-pool?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 15 |

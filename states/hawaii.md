@@ -5,13 +5,13 @@ description: "5 open nurse jobs in Hawaii with a sign-on bonus, $5,000 in the mi
 
 # Nurse Sign-On Bonuses in Hawaii (2027)
 
-**5 open RN and LPN jobs in Hawaii state a sign-on bonus, at 2 employers. The middle bonus is $5,000, and the largest is $5,000 (UnitedHealth Group). Updated Dec 30, 2026.**
+**5 open RN and LPN jobs in Hawaii state a sign-on bonus, at 2 employers. The middle bonus is $5,000, and the largest is $5,000 (UnitedHealth Group). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Hawaii, with filters](https://nursingjobs.now/sign-on-bonus-jobs/hawaii?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -37,7 +37,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$1,000** | [CNA / Personal Aide for People with Disabilities](https://nursingjobs.now/jobs/bayada/cna-personal-aide-for-people-with-disabilities?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | Ewa Beach, HI | $20/hr |  | Dec 18 |
 | **$500** | [CNA - Certified Nursing Assistant - PRN - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-prn-snf-pohai-nani?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Kaneohe, HI | $20.50-$30.75/hr |  | Dec 10 |
 | **up to $500** | [Certified Nursing Assistant (CNA) Various Shifts](https://nursingjobs.now/jobs/hale-ho-aloha-nursing-home/certified-nursing-assistant-cna-various-shifts?utm_source=github&utm_medium=bonus-list) | [Hale Ho Aloha Nursing Home](https://nursingjobs.now/employers/hale-ho-aloha-nursing-home?utm_source=github&utm_medium=bonus-list) | Honolulu, HI |  |  | Dec 2 |
-| **$500** | [Nursing Assistant - PRN - SNF - Pohai Nani](https://nursingjobs.now/jobs/sanford-health/nursing-assistant-prn-snf-pohai-nani?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Kaneohe, HI | $18.00-$27.50/hr |  | Nov 16 |
 
 ## Every RN and LPN job with a bonus, the largest first
 

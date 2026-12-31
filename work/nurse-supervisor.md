@@ -1,25 +1,25 @@
 ---
 title: "Nurse supervisor Sign-On Bonus Jobs by Hospital (2027)"
-description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "148 open Nurse supervisor jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Nurse supervisor Sign-On Bonus Jobs by Hospital (2027)
 
-**146 open jobs state a sign-on bonus, at 67 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 30, 2026.**
+**148 open jobs state a sign-on bonus, at 67 employers. The middle bonus is $10,000, half are between $5,000 and $15,000. Updated Dec 31, 2026.**
 
 [Nurse supervisor jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/nurse-supervisor?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [AdventHealth](../employers/adventhealth.md) | 28 | $10,000 | up to $20,000 |
+| [AdventHealth](../employers/adventhealth.md) | 29 | $10,000 | up to $20,000 |
 | [Centers Health Care](../employers/centers-health-care.md) | 15 | $5,000 | $7,500 |
-| [Guthrie](../employers/guthrie.md) | 9 | $25,000 | $25,000 |
+| [Guthrie](../employers/guthrie.md) | 10 | $25,000 | $25,000 |
 | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 7 | $20,000 | up to $20,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 7 | $5,000 | up to $30,000 |
 | [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare?utm_source=github&utm_medium=bonus-list) | 4 | $7,500 | $10,000 |
@@ -40,14 +40,12 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | [Aspire Senior Living Joplin](../employers/aspire-senior-living-joplin.md) | 1 | $4,000 | $4,000 |
 | [Atrium Centers](../employers/atrium-centers.md) | 1 | $8,000 | $8,000 |
 | [Avera Health](../employers/avera-health.md) | 1 | $5,000 | $5,000 |
-| [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | 1 | $6,000 | $6,000 |
 | [Broward Health](https://nursingjobs.now/employers/broward-health?utm_source=github&utm_medium=bonus-list) | 1 | $12,000 | $12,000 |
 | [Caraday Healthcare](../employers/caraday-healthcare.md) | 1 | $5,000 | $5,000 |
 | [Chelsea Jewish Lifecare](https://nursingjobs.now/employers/chelsea-jewish-lifecare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Cogir Management, USA](https://nursingjobs.now/employers/cogir-management-usa?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 1 | $5,000 | $5,000 |
 | [Complete Care at Brick](https://nursingjobs.now/employers/complete-care-at-brick?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
-| [Complete Care at Monmouth](../employers/complete-care-at-monmouth.md) | 1 | $5,000 | $5,000 |
 | [Complete Care at Ocean Grove](https://nursingjobs.now/employers/complete-care-at-ocean-grove?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Cooperstown Center](https://nursingjobs.now/employers/cooperstown-center?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Deer Meadows](https://nursingjobs.now/employers/deer-meadows?utm_source=github&utm_medium=bonus-list) | 1 | $3,750 | $3,750 |
@@ -55,23 +53,26 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | [Erickson Senior Living](../employers/erickson-senior-living.md) | 1 | $10,000 | $10,000 |
 | [Evergreen Commons Rehabilitation and Nursing Center](https://nursingjobs.now/employers/evergreen-commons-rehabilitation-and-nursing-center?utm_source=github&utm_medium=bonus-list) | 1 | $6,000 | $6,000 |
 | [Executive Home Care](https://nursingjobs.now/employers/executive-home-care?utm_source=github&utm_medium=bonus-list) | 1 | $500 | $500 |
+| [Grandview Nursing & Rehabilitation](https://nursingjobs.now/employers/grandview-nursing-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Hamilton Grove Healthcare and Rehabilitation Center](https://nursingjobs.now/employers/hamilton-grove-healthcare-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [Healogics](https://nursingjobs.now/employers/healogics?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
+| [Human Touch Health Care](https://nursingjobs.now/employers/human-touch-health-care?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 
 ## The jobs, the largest bonus first
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **up to $30,000** | [Nursing Supervisor, Inpatient Mental Health](https://nursingjobs.now/jobs/universal-health-services/nursing-supervisor-inpatient-mental-health?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Byron Center, MI |  |  | Nov 17 |
-| **$25,000** | [Supv, Clinical Nurse Education - Nursing Administration - Full Time](https://nursingjobs.now/jobs/guthrie/supv-clinical-nurse-education-nursing-administration-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Corning, NY |  |  | Dec 28 |
+| **$25,000** | [Supv, Clinical Nurse Education - LDRP - Full Time](https://nursingjobs.now/jobs/guthrie/supv-clinical-nurse-education-ldrp-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Corning, NY |  |  | Dec 28 |
 | **$25,000** | [Supv, Asst Clinical Manager RN - Behavioral Sciences - Full Time](https://nursingjobs.now/jobs/guthrie/supv-asst-clinical-manager-rn-behavioral-sciences-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 24 |
 | **$25,000** | [Assistant Nurse Manager - Primary Care $25K Sign On and $10K Relocation - Juneau, AK](https://nursingjobs.now/jobs/searhc/assistant-nurse-manager-primary-care-25k-sign-on-and-10k-relocation-juneau-ak?utm_source=github&utm_medium=bonus-list) | [SEARHC](../employers/searhc.md) | Juneau, AK |  |  | Dec 17 |
 | **$25,000** | [Supervisor, Clinical RN - Prep/Recovery Unit - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn-prep-recovery-unit-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | PA |  |  | Dec 14 |
 | **$25,000** | [Supv, Assistant Nurse Manager - Inpatient Orthopedic Unit - Full Time](https://nursingjobs.now/jobs/guthrie/supv-assistant-nurse-manager-inpatient-orthopedic-unit-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Binghamton, NY |  |  | Dec 9 |
 | **$25,000** | [Supervisor, Clinical RN - Nursing Unit - ICU/CCU - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn-nursing-unit-icu-ccu-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 7 |
-| **$25,000** | [Supervisor, Clinical RN - Nursing Administration - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn-nursing-administration-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA and 1 more |  |  | Dec 3 |
+| **$25,000** | [Supervisor, Clinical RN - Nursing Administration - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn-nursing-administration-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 3 |
 | **$25,000** | [Supervisor, Nursing Administration - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-nursing-administration-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 3 |
 | **$25,000** | [Supervisor, Clinical RN - Acute Care Services - Full Time](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn-acute-care-services-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 3 |
+| **$25,000** | [Supervisor, Clinical RN](https://nursingjobs.now/jobs/guthrie/supervisor-clinical-rn?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Binghamton, NY |  |  | Dec 3 |
 | **$25,000** | [Supv, Pulse Ctr Clinical RN - Pulse Center - Full Time](https://nursingjobs.now/jobs/guthrie/supv-pulse-ctr-clinical-rn-pulse-center-full-time?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 1 |
 | **up to $20,000** | [Patient Care Nurse Supervisor, Plastic Surgical Oncology WCI, $20000 Bonus, FT, 8A-4:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/patient-care-nurse-supervisor-plastic-surgical-oncology-wci-20000-bonus-ft-8a-4-30p?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL | $46.94-$62.43/hr |  | Dec 29 |
 | **up to $20,000** | [Patient Care Nurse Supervisor, Medical Telemetry, $20,000 Bonus, FT, 6:30P-7A](https://nursingjobs.now/jobs/baptist-health-south-florida/patient-care-nurse-supervisor-medical-telemetry-20-000-bonus-ft-6-30p-7a?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boca Raton, FL | $46.02-$61.21/hr |  | Dec 23 |
@@ -92,6 +93,7 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | **up to $20,000** | [RN Assistant Nurse Manager Med Surg Tele Nights](https://nursingjobs.now/jobs/adventhealth/rn-assistant-nurse-manager-med-surg-tele-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Winter Park, FL | $34.32-$63.84/hr |  | Dec 1 |
 | **$20,000** | [Asst Nurse Manager- Operating Room](https://nursingjobs.now/jobs/uva-health/asst-nurse-manager-operating-room?utm_source=github&utm_medium=bonus-list) | [UVA Health](../employers/uva-health.md) | Manassas, VA |  |  | Nov 30 |
 | **up to $20,000** | [Assistant Nurse Manager RN Emergency Department Nights](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-rn-emergency-department-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Orlando, FL | $34.32-$63.84/hr |  | Nov 18 |
+| **$15,000** | [Registered Nurse (RN) Senior House Supervisor](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-senior-house-supervisor?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Athens, TN |  |  | Dec 31 |
 | **up to $15,000** | [Assistant Nurse Manager Behavioral Health Nights](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-behavioral-health-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hendersonville, NC | $32.93-$61.26/hr |  | Dec 29 |
 | **up to $15,000** | [RN Supervisor, Cardiac Operating room](https://nursingjobs.now/jobs/sentara-health/rn-supervisor-cardiac-operating-room?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Norfolk, VA | $104,416-$154,357/yr |  | Dec 22 |
 | **$15,000** | [Asst Nurse Manager-Family Birth Center](https://nursingjobs.now/jobs/uva-health/asst-nurse-manager-family-birth-center?utm_source=github&utm_medium=bonus-list) | [UVA Health](../employers/uva-health.md) | Culpeper, VA | $39.54-$66.77/hr |  | Dec 18 |
@@ -106,11 +108,15 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | **$15,000** | [Supervisor Nurse / Cardiology Clinic - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/supervisor-nurse-cardiology-clinic-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | [Monument Health](../employers/monument-health.md) | Rapid City, SD |  |  | Nov 24 |
 | **$15,000** | [Clinical Supervisor Behavior Health RN, FT, $15 K sign-on-bonus](https://nursingjobs.now/jobs/unity-health/clinical-supervisor-behavior-health-rn-ft-15-k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Newport, AR |  |  | Nov 16 |
 | **$12,000** | [Assistant Nurse Manager](https://nursingjobs.now/jobs/broward-health/assistant-nurse-manager?utm_source=github&utm_medium=bonus-list) | [Broward Health](https://nursingjobs.now/employers/broward-health?utm_source=github&utm_medium=bonus-list) | Coral Springs, FL and 1 more |  |  | Dec 15 |
+| **$10,000** | [Assistant Nurse Manager](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Daytona Beach, FL and 2 more | $34.32-$63.84/hr |  | Dec 30 |
+| **$10,000** | [Assistant Nurse Manager Operating Room](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-operating-room?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Palm Coast, FL | $34.32-$63.84/hr |  | Dec 30 |
 | **$10,000** | [House Supervisor (RN), Full-time, Nights- Sign-on Bonus](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/house-supervisor-rn-full-time-nights-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | United States |  | 24 months | Dec 28 |
 | **$10,000** | [RN Supervisor Huntington Living Center LTC Skilled Nursing Facility](https://nursingjobs.now/jobs/finger-lakes-health/rn-supervisor-huntington-living-center-ltc-skilled-nursing-facility?utm_source=github&utm_medium=bonus-list) | [Finger Lakes Health](https://nursingjobs.now/employers/finger-lakes-health?utm_source=github&utm_medium=bonus-list) | Waterloo, NY |  |  | Dec 24 |
 | **$10,000** | [RN Supervisor LTC The Homestead Skilled Nursing Facility, Penn Yan, NY](https://nursingjobs.now/jobs/finger-lakes-health/rn-supervisor-ltc-the-homestead-skilled-nursing-facility-penn-yan-ny?utm_source=github&utm_medium=bonus-list) | [Finger Lakes Health](https://nursingjobs.now/employers/finger-lakes-health?utm_source=github&utm_medium=bonus-list) | Penn Yan, NY |  |  | Dec 24 |
 | **$10,000** | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Kingfisher, OK |  |  | Dec 23 |
+| **$10,000** | [Night Nursing Supervisor Park Place](https://nursingjobs.now/jobs/park-place-transitional-care-and-rehabilitation/night-nursing-supervisor-park-place?utm_source=github&utm_medium=bonus-list) | [Park Place Transitional Care and Rehabilitation](../employers/park-place-transitional-care-and-rehabilitation.md) | Great Falls, MT | $34-$47/hr |  | Dec 17 |
 | **$10,000** | [Registered Nurse Supervisor Night Shift](https://nursingjobs.now/jobs/loyalhanna-care-center/registered-nurse-supervisor-night-shift?utm_source=github&utm_medium=bonus-list) | [Loyalhanna Care Center](https://nursingjobs.now/employers/loyalhanna-care-center?utm_source=github&utm_medium=bonus-list) | Latrobe, PA | $34-$41/hr |  | Dec 17 |
+| **$10,000** | [Night Shift Registered Nurse Supervisor](https://nursingjobs.now/jobs/grandview-nursing-and-rehabilitation/night-shift-registered-nurse-supervisor?utm_source=github&utm_medium=bonus-list) | [Grandview Nursing & Rehabilitation](https://nursingjobs.now/employers/grandview-nursing-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Danville, PA |  |  | Dec 17 |
 | **$10,000** | [Assistant Nurse Manager Observation Nights](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-observation-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Rome, GA | $35/hr |  | Dec 17 |
 | **up to $10,000** | [Assistant Nurse Manager Med Surg Surgical Nights](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-med-surg-surgical-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Rome, GA and 1 more | $36.09-$67.12/hr |  | Dec 17 |
 | **$10,000** | [Assistant Nurse Manager, Med Surg with Telemetry Nights](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-med-surg-with-telemetry-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Rome, GA | $32.80-$61.02/hr |  | Dec 17 |
@@ -136,8 +142,6 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | **$10,000** | [Registered Nurse Unit Supervisor](https://nursingjobs.now/jobs/unc-health-blue-ridge/registered-nurse-unit-supervisor?utm_source=github&utm_medium=bonus-list) | [UNC Health Blue Ridge](../employers/unc-health-blue-ridge.md) | Morganton, NC |  |  | Nov 24 |
 | **$10,000** | [Assistant Nurse Manager (ANM), Day Shift, Emergency Department](https://nursingjobs.now/jobs/adventist-healthcare/assistant-nurse-manager-anm-day-shift-emergency-department?utm_source=github&utm_medium=bonus-list) | [Adventist HealthCare](../employers/adventist-healthcare.md) | Rockville, MD | $41.00-$62.83/hr |  | Nov 19 |
 | **$10,000** | [Night RN House Supervisor](https://nursingjobs.now/jobs/acadia-healthcare/night-rn-house-supervisor?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Columbus, OH | $39.60-$49.22/hr |  | Nov 18 |
-| **$10,000** | [Assistant Nurse Manager OR](https://nursingjobs.now/jobs/adventhealth/assistant-nurse-manager-or?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Palm Coast, FL | $34.32-$63.84/hr |  | Nov 16 |
-| **$10,000** | [Cardiac Monitor Unit RN Clinical Supervisor](https://nursingjobs.now/jobs/memorialcare/cardiac-monitor-unit-rn-clinical-supervisor?utm_source=github&utm_medium=bonus-list) | [MemorialCare](../employers/memorialcare.md) | Long Beach, CA | $68.31-$102.45/hr |  | Nov 16 |
 | **$8,000** | [Registered Nurse Supervisor - Weekend](https://nursingjobs.now/jobs/pruitthealth/registered-nurse-supervisor-weekend?utm_source=github&utm_medium=bonus-list) | [PruittHealth](../employers/pruitthealth.md) | Louisville, GA and 1 more |  |  | Dec 18 |
 | **$8,000** | [RN/LPN 3rd Shift Supervisor / $8,000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-3rd-shift-supervisor-8-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Dowagiac, MI | $39/hr |  | Dec 11 |
 | **$8,000** | [Registered Nurse Overnight Supervisor](https://nursingjobs.now/jobs/van-duyn-center-for-rehabilitation-and-nursing/registered-nurse-overnight-supervisor?utm_source=github&utm_medium=bonus-list) | [Van Duyn Center for Rehabilitation and Nursing](../employers/van-duyn-center-for-rehabilitation-and-nursing.md) | Syracuse, NY | $40-$44/hr |  | Dec 10 |
@@ -155,7 +159,6 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | **$7,500** | [RN Weekend Supervisor](https://nursingjobs.now/jobs/midtown-center-for-health-and-rehabilitation/rn-weekend-supervisor?utm_source=github&utm_medium=bonus-list) | [Midtown Center for Health and Rehabilitation](https://nursingjobs.now/employers/midtown-center-for-health-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Memphis, TN |  |  | Nov 19 |
 | **$6,000** | [Registered Nurse Supervisor](https://nursingjobs.now/jobs/evergreen-commons-rehabilitation-and-nursing-center/registered-nurse-supervisor?utm_source=github&utm_medium=bonus-list) | [Evergreen Commons Rehabilitation and Nursing Center](https://nursingjobs.now/employers/evergreen-commons-rehabilitation-and-nursing-center?utm_source=github&utm_medium=bonus-list) | East Greenbush, NY | $40-$42/hr |  | Dec 16 |
 | **$6,000** | [Clinical Research Supervisor (RN), ONC - (Melanoma/Sarcoma)](https://nursingjobs.now/jobs/upmc/clinical-research-supervisor-rn-onc-melanoma-sarcoma?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $42.81-$62.34/hr |  | Dec 15 |
-| **$6,000** | [Assistant Nurse Manager, Main Operating Room, Baptist Downtown](https://nursingjobs.now/jobs/baptist-health-jacksonville/assistant-nurse-manager-main-operating-room-baptist-downtown?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | Jacksonville, FL |  |  | Nov 16 |
 | **$5,000** | [Home Health Nursing Supervisor](https://nursingjobs.now/jobs/human-touch-health-care/home-health-nursing-supervisor?utm_source=github&utm_medium=bonus-list) | [Human Touch Health Care](https://nursingjobs.now/employers/human-touch-health-care?utm_source=github&utm_medium=bonus-list) | Colorado Springs, CO | $78,000-$85,000/yr |  | Dec 28 |
 | **$5,000** | [RN Clinical Supervisor - Home Health + 5k SIGN ON BONUS](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-clinical-supervisor-home-health-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Maxim Healthcare Services](../employers/maxim-healthcare-services.md) | Orange, CA |  |  | Dec 28 |
 | **$5,000** | [RN Supervisor $5,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/epic-healthcare/rn-supervisor-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare?utm_source=github&utm_medium=bonus-list) | Cedar Grove Township, NJ |  |  | Dec 22 |
@@ -186,7 +189,6 @@ description: "146 open Nurse supervisor jobs with a sign-on bonus, $10,000 in th
 | **$5,000** | [RN Nursing Supervisor (NIGHT SHIFT)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-night-shift?utm_source=github&utm_medium=bonus-list) | [Masonicare](../employers/masonicare.md) | Wallingford, CT | $37.98-$52/hr |  | Nov 22 |
 | **$5,000** | [HOUSE SUPV (RN) Weekend Nights (Sign On Bonus)](https://nursingjobs.now/jobs/universal-health-services/house-supv-rn-weekend-nights-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Austin, TX |  |  | Nov 19 |
 | **$5,000** | [Nurse Shift Manager Medical Surgical](https://nursingjobs.now/jobs/commonspirit-health/nurse-shift-manager-medical-surgical?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Stockton, CA | $66.53-$97.63/hr |  | Nov 17 |
-| **$5,000** | [(RN) Registered Nurse Supervisor Weekend Only](https://nursingjobs.now/jobs/complete-care-at-monmouth/rn-registered-nurse-supervisor-weekend-only?utm_source=github&utm_medium=bonus-list) | [Complete Care at Monmouth](../employers/complete-care-at-monmouth.md) | Long Branch, NJ | $50/hr |  | Nov 16 |
 | **$4,000** | [Weekend Supervisor (RN)](https://nursingjobs.now/jobs/aspire-senior-living-joplin/weekend-supervisor-rn?utm_source=github&utm_medium=bonus-list) | [Aspire Senior Living Joplin](../employers/aspire-senior-living-joplin.md) | Joplin, MO |  |  | Dec 23 |
 | **$4,000** | [3-11 Nursing Supervisor $4,000 SIGN ON BONUS](https://nursingjobs.now/jobs/epic-healthcare/3-11-nursing-supervisor-4-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Epic Healthcare](https://nursingjobs.now/employers/epic-healthcare?utm_source=github&utm_medium=bonus-list) | Trenton, NJ |  |  | Dec 12 |
 | **$3,750** | [Registered Nurse (RN) Weekend Supervisor with Sign On Bonus](https://nursingjobs.now/jobs/deer-meadows/registered-nurse-rn-weekend-supervisor-with-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Deer Meadows](https://nursingjobs.now/employers/deer-meadows?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA |  |  | Dec 1 |

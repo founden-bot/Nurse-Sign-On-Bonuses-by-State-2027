@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in North Dakota (2027)"
-description: "64 open nurse jobs in North Dakota with a sign-on bonus, $11,000 in the middle, by hospital and amount. Updated every day."
+description: "62 open nurse jobs in North Dakota with a sign-on bonus, $12,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in North Dakota (2027)
 
-**64 open RN and LPN jobs in North Dakota state a sign-on bonus, at 7 employers. The middle bonus is $11,000, and the largest is $30,000 (Sanford Health). Updated Dec 30, 2026.**
+**62 open RN and LPN jobs in North Dakota state a sign-on bonus, at 6 employers. The middle bonus is $12,000, and the largest is $30,000 (Sanford Health). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in North Dakota, with filters](https://nursingjobs.now/sign-on-bonus-jobs/north-dakota?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -19,13 +19,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Sanford Health](../employers/sanford-health.md) | 48 | $15,000 | $30,000 |
+| [Sanford Health](../employers/sanford-health.md) | 47 | $15,000 | $30,000 |
 | [Essentia Health](../employers/essentia-health.md) | 7 | $7,500 | up to $10,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 4 | $18,750 | $25,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 2 | $12,000 | $12,000 |
 | [Altru Health System](https://nursingjobs.now/employers/altru-health-system?utm_source=github&utm_medium=bonus-list) | 1 | $12,000 | $12,000 |
 | [Nexus Family Healing](https://nursingjobs.now/employers/nexus-family-healing?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $500 | $500 |
 
 ## Nurse practitioners
 
@@ -54,6 +53,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,500** | [Certified Medication Aide](https://nursingjobs.now/jobs/touchmark/certified-medication-aide?utm_source=github&utm_medium=bonus-list) | [Touchmark](https://nursingjobs.now/employers/touchmark?utm_source=github&utm_medium=bonus-list) | Bismarck, ND and 2 more |  |  | Dec 3 |
 | **$3,000** | [Medical Nurse Aide](https://nursingjobs.now/jobs/commonspirit-health/medical-nurse-aide?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND | $15-$20.31/hr |  | Dec 14 |
 | **$3,000** | [Nurse Aide](https://nursingjobs.now/jobs/commonspirit-health/nurse-aide?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND and 1 more | $15-$20.31/hr |  | Dec 7 |
+| **$2,500** | [PCT - Family Medicine Clinic - Full Time](https://nursingjobs.now/jobs/sanford-health/pct-family-medicine-clinic-full-time?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $16.00-$23.00/hr |  | Dec 30 |
 | **$2,500** | [Patient Care Tech - Urgent Care Clinic](https://nursingjobs.now/jobs/sanford-health/patient-care-tech-urgent-care-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $16.00-$23.00/hr |  | Dec 28 |
 | **$2,500** | [CNA - Certified Nursing Assistant - PT Days](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-days?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Alma, NE and 4 more | $17-$25.50/hr |  | Dec 22 |
 | **$2,500** | [CNA - Certified Nursing Assistant - FT - Nights - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-ft-nights-st-vincent-s?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND and 1 more | $19.50-$25.50/hr |  | Dec 21 |
@@ -77,9 +77,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$1,250** | [CNA - Certified Nursing Assistant - PT - Every Other Weekend - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-every-other-weekend-st-vincent-s?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $19.50-$25.50/hr |  | Dec 21 |
 | **$1,250** | [PCT Float - Clinic Resource Team](https://nursingjobs.now/jobs/sanford-health/pct-float-clinic-resource-team?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $16.00-$23.00/hr |  | Dec 21 |
 | **$1,250** | [CNA - Certified Nursing Assistant - PT - Evenings - Augusta](https://nursingjobs.now/jobs/sanford-health/cna-certified-nursing-assistant-pt-evenings-augusta?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $19.50-$25.50/hr |  | Dec 17 |
-| **$1,250** | [CNA - Senior Certified Nursing Assistant - PT - Days - Augusta](https://nursingjobs.now/jobs/sanford-health/cna-senior-certified-nursing-assistant-pt-days-augusta?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $20.75-$29.50/hr |  | Dec 17 |
 
-The 40 largest of 42.
+The 40 largest of 43.
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -135,7 +134,6 @@ The 40 largest of 42.
 | **$10,000** | [LPN - Pediatrics Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-pediatrics-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | West Fargo, ND | $21.00-$29.50/hr |  | Nov 20 |
 | **$10,000** | [RN - Walk In Clinic](https://nursingjobs.now/jobs/sanford-health/rn-walk-in-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $29.50-$44.50/hr |  | Nov 18 |
 | **$10,000** | [LPN - Family Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Nov 17 |
-| **$10,000** | [LPN Float - Trauma and Acute Care Surgery Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-float-trauma-and-acute-care-surgery-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND and 1 more | $21.00-$29.50/hr |  | Nov 16 |
 | **up to $7,500** | [Registered Nurse (RN) - Float - Swat - Full Time - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-float-swat-full-time-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 29 |
 | **up to $7,500** | [Registered Nurse (RN) - Emergency Department - Full Time - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-emergency-department-full-time-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 21 |
 | **up to $7,500** | [Registered Nurse (RN) - Emergency Department - M - F Evenings - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-emergency-department-m-f-evenings-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 10 |
@@ -148,7 +146,6 @@ The 40 largest of 42.
 | **$5,000** | [LPN - Licensed Practical Nurse - PT - Every Other Weekend - St. Vincent's](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-every-other-weekend-st-vincent-s?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $27.00-$36.00/hr |  | Dec 21 |
 | **$5,000** | [Registered Nurse](https://nursingjobs.now/jobs/nexus-family-healing/registered-nurse?utm_source=github&utm_medium=bonus-list) | [Nexus Family Healing](https://nursingjobs.now/employers/nexus-family-healing?utm_source=github&utm_medium=bonus-list) | Minneapolis, MN and 1 more | $33-$42/hr |  | Dec 9 |
 | **up to $4,800** | [Clinic LPN](https://nursingjobs.now/jobs/commonspirit-health/clinic-lpn?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Schuyler, NE and 2 more | $19.87-$29.46/hr |  | Nov 24 |
-| **$500** | [Travel Registered Nurse - Emergency Room - Bismarck, ND](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-bismarck-nd?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Bismarck, ND | $2,069/wk |  | Nov 15 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

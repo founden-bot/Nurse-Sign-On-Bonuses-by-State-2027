@@ -1,17 +1,17 @@
 ---
 title: "Trinity Health: Nurse Sign-On Bonuses (2027)"
-description: "77 open nursing jobs at Trinity Health with a sign-on bonus, up to $25,000. Updated every day."
+description: "78 open nursing jobs at Trinity Health with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Trinity Health: Nurse Sign-On Bonuses (2027)
 
-**77 open nursing jobs at Trinity Health state a sign-on bonus: $10,000 in the middle, $25,000 at most. Updated Dec 30, 2026.**
+**78 open nursing jobs at Trinity Health state a sign-on bonus: $10,000 in the middle, $25,000 at most. Updated Dec 31, 2026.**
 
 In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana, Iowa, Maryland, Massachusetts, Michigan, New York, North Carolina, Ohio, Oregon, Pennsylvania. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/employers/trinity-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -19,13 +19,15 @@ In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana
 | **up to $20,000** | [RN Med Surg](https://nursingjobs.now/jobs/trinity-health/rn-med-surg?utm_source=github&utm_medium=bonus-list) | Newton, IA and 2 more |  |  | Dec 18 |
 | **up to $20,000** | [Acute Care - RN Med Surg - Days - Part Time](https://nursingjobs.now/jobs/trinity-health/acute-care-rn-med-surg-days-part-time?utm_source=github&utm_medium=bonus-list) | West Des Moines, IA |  |  | Dec 14 |
 | **up to $20,000** | [Acute Care - RN Med Surg - Nights - Part Time](https://nursingjobs.now/jobs/trinity-health/acute-care-rn-med-surg-nights-part-time?utm_source=github&utm_medium=bonus-list) | West Des Moines, IA |  |  | Dec 14 |
-| **up to $20,000** | [RN Cardiac Telemetry-Nights-Part Time](https://nursingjobs.now/jobs/trinity-health/rn-cardiac-telemetry-nights-part-time?utm_source=github&utm_medium=bonus-list) | West Des Moines, IA |  |  | Dec 4 |
 | **up to $20,000** | [OR Lifestyle RN-Operating Room Registered Nurse](https://nursingjobs.now/jobs/trinity-health/or-lifestyle-rn-operating-room-registered-nurse?utm_source=github&utm_medium=bonus-list) | Davenport, IA |  |  | Nov 23 |
+| **$15,000** | [Registered Nurse RN Nightshift Emergency $15K Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-nightshift-emergency-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 30 |
+| **$15,000** | [Registered Nurse RN Week Nights Emergency $15K Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-week-nights-emergency-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 30 |
 | **$15,000** | [Clinical Nurse II - CVOR $15k Sign on Bonus](https://nursingjobs.now/jobs/trinity-health/clinical-nurse-ii-cvor-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Lauderdale, FL |  |  | Dec 17 |
 | **up to $15,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Muskegon, MI and 8 more |  |  | Dec 17 |
 | **up to $15,000** | [Wound Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/wound-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Livonia, MI |  |  | Dec 16 |
 | **$15,000** | [Registered Nurse (RN), Home Health - Sign-On Bonus $15,000](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-home-health-sign-on-bonus-15-000?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 10 |
 | **$15,000** | [Registered Nurse RN Emergency Department Nights $15K Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-emergency-department-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 7 |
+| **$10,000** | [Registered Nurse RN Week Nights Critical Care $10K Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-week-nights-critical-care-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 30 |
 | **$10,000** | [Home Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/home-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Hartford, CT and 1 more |  |  | Dec 24 |
 | **$10,000** | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/trinity-health/registered-nurse-home-health?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA and 2 more |  |  | Dec 24 |
 | **$10,000** | [RN Nurse case manager](https://nursingjobs.now/jobs/trinity-health/rn-nurse-case-manager?utm_source=github&utm_medium=bonus-list) | Philadelphia, PA |  |  | Dec 24 |
@@ -36,6 +38,7 @@ In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana
 | **$10,000** | [Homecare Registered Nurse](https://nursingjobs.now/jobs/trinity-health/homecare-registered-nurse?utm_source=github&utm_medium=bonus-list) | Newark, DE |  |  | Dec 22 |
 | **$10,000** | [Registered Nurse (RN) - Sign-on Bonus $10,000](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-sign-on-bonus-10-000?utm_source=github&utm_medium=bonus-list) | Silver Spring, MD | $37.61-$60.18/hr |  | Dec 22 |
 | **$10,000** | [Home Care Palliative RN](https://nursingjobs.now/jobs/trinity-health/home-care-palliative-rn?utm_source=github&utm_medium=bonus-list) | Hartford, CT |  |  | Dec 21 |
+| **$10,000** | [Hospice Case Manager RN -$10k sign on](https://nursingjobs.now/jobs/trinity-health/hospice-case-manager-rn-10k-sign-on?utm_source=github&utm_medium=bonus-list) | Fresno, CA | $38.79-$62.07/hr |  | Dec 20 |
 | **up to $10,000** | [Registered Nurse - Med Surg - Plymouth Campus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-plymouth-campus?utm_source=github&utm_medium=bonus-list) | Plymouth, IN |  |  | Dec 20 |
 | **$10,000** | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/hospice-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Grand Haven, MI |  |  | Dec 17 |
 | **$10,000** | [Registered Nurse RN ICU Week Nights $10k Sign On Bonus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn-icu-week-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Athens, GA |  |  | Dec 17 |
@@ -64,12 +67,10 @@ In California, Connecticut, Delaware, Florida, Georgia, Idaho, Illinois, Indiana
 | **$10,000** | [RN Home care CASE MANAGER](https://nursingjobs.now/jobs/trinity-health/rn-home-care-case-manager?utm_source=github&utm_medium=bonus-list) | Newtown, PA |  |  | Nov 25 |
 | **$10,000** | [Clinical Nurse II - IMC $10k Sign on Bonus](https://nursingjobs.now/jobs/trinity-health/clinical-nurse-ii-imc-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Lauderdale, FL |  |  | Nov 23 |
 | **$10,000** | [Clinical Nurse II - Operating Room $10k Sign on Bonus](https://nursingjobs.now/jobs/trinity-health/clinical-nurse-ii-operating-room-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Fort Lauderdale, FL |  |  | Nov 23 |
-| **up to $10,000** | [Registered Nurse - Emergency Room Plymouth Campus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-emergency-room-plymouth-campus?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN and 1 more |  |  | Nov 22 |
 | **$10,000** | [RN-Registered Nurse-Medical Unit-SIGN ON BONUS](https://nursingjobs.now/jobs/trinity-health/rn-registered-nurse-medical-unit-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Mason City, IA |  |  | Nov 17 |
 | **$10,000** | [Weekend Home Care Registered Nurse](https://nursingjobs.now/jobs/trinity-health/weekend-home-care-registered-nurse?utm_source=github&utm_medium=bonus-list) | Newtown, PA |  |  | Nov 17 |
-| **$10,000** | [Post Surgical Acute Care RN - Medical Surgical Registered Nurse - Sign On Bonus!!!](https://nursingjobs.now/jobs/trinity-health/post-surgical-acute-care-rn-medical-surgical-registered-nurse-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Waterloo, IA |  |  | Nov 16 |
+| **up to $8,700** | [Registered Nurse - Med Surg Orthopedics](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-orthopedics?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Dec 30 |
 | **up to $8,700** | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/trinity-health/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN and 2 more |  |  | Dec 20 |
-| **up to $8,700** | [Registered Nurse - Med Surg Orthopedics](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-orthopedics?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Dec 17 |
 | **$8,700** | [Registered Nurse - Progressive Care Unit](https://nursingjobs.now/jobs/trinity-health/registered-nurse-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Dec 8 |
 | **up to $8,700** | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/trinity-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Dec 7 |
 | **up to $8,700** | [Registered Nurse - Med Surg Orthopedics - Weekend Position](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-orthopedics-weekend-position?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN |  |  | Nov 19 |

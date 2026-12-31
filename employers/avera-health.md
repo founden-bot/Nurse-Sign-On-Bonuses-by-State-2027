@@ -1,17 +1,17 @@
 ---
 title: "Avera Health: Nurse Sign-On Bonuses (2027)"
-description: "120 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
+description: "119 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
 ---
 
 # Avera Health: Nurse Sign-On Bonuses (2027)
 
-**120 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Dec 30, 2026.**
+**119 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Dec 31, 2026.**
 
 In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -124,12 +124,11 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$3,000** | [Registered Nurse (RN) / Oncology Service Line](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-oncology-service-line?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD and 4 more | $29.50-$47.25/hr |  | Nov 24 |
 | **$3,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / McGreevy Main 7th Ave Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-mcgreevy-main-7th-ave-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 24 |
 | **$3,000** | [Licensed Practical Nurse (LPN)- Long Term Care- Overnights](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-long-term-care-overnights?utm_source=github&utm_medium=bonus-list) | Hendricks, MN | $27.10/hr |  | Nov 23 |
-| **$2,500** | [Certified Nursing Assistant II (CNA)](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-ii-cna?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $21.00-$27.75/hr |  | Dec 28 |
 | **$2,500** | [Certified Nurse Assistant (CNA) / Long Term Care](https://nursingjobs.now/jobs/avera-health/certified-nurse-assistant-cna-long-term-care?utm_source=github&utm_medium=bonus-list) | Mitchell, SD and 2 more | $19-$26.25/hr |  | Nov 24 |
 | **$2,500** | [Certified Nursing Assistant (CNA) / Long Term Care](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-cna-long-term-care?utm_source=github&utm_medium=bonus-list) | Creighton, NE and 1 more | $19.00-$26.25/hr |  | Nov 24 |
 | **up to $2,500** | [Nursing Assistant](https://nursingjobs.now/jobs/avera-health/nursing-assistant?utm_source=github&utm_medium=bonus-list) | Pierre, SD and 1 more | $21.00-$26.00/hr |  | Nov 23 |
 | **up to $2,500** | [Registered Nurse (RN) / Family Medicine Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $29.50-$44.25/hr |  | Nov 23 |
-| **$1,000** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | Granite Falls, MN and 2 more | $19.00-$26.25/hr |  | Dec 22 |
+| **up to $2,000** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | Tyler, MN and 2 more | $19.00-$26.25/hr |  | Dec 30 |
 | **$1,000** | [Certified Nursing Assistant (CNA) or Nurse Assistant FLOAT / Long Term Care](https://nursingjobs.now/jobs/avera-health/certified-nursing-assistant-cna-or-nurse-assistant-float-long-term-care?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $19.00-$27.75/hr |  | Nov 24 |
 | **$1,000** | [Patient Care Tech (PCT) / Med Surg Unit](https://nursingjobs.now/jobs/avera-health/patient-care-tech-pct-med-surg-unit?utm_source=github&utm_medium=bonus-list) | O'Neill, NE | $18.25-$23.75/hr |  | Nov 23 |
 | **$750** | [Patient Care Technician (PCT)/MCK CVS & Pulm](https://nursingjobs.now/jobs/avera-health/patient-care-technician-pct-mck-cvs-pulm?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $18.25-$23.75/hr |  | Dec 28 |

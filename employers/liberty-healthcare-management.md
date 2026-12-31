@@ -1,17 +1,17 @@
 ---
 title: "Liberty Healthcare Management: Nurse Sign-On Bonuses (2027)"
-description: "63 open nursing jobs at Liberty Healthcare Management with a sign-on bonus, up to $20,000. Updated every day."
+description: "64 open nursing jobs at Liberty Healthcare Management with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Liberty Healthcare Management: Nurse Sign-On Bonuses (2027)
 
-**63 open nursing jobs at Liberty Healthcare Management state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 30, 2026.**
+**64 open nursing jobs at Liberty Healthcare Management state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
 
 In North Carolina. [Liberty Healthcare Management on NursingJobs.Now](https://nursingjobs.now/employers/liberty-healthcare-management?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -22,6 +22,7 @@ In North Carolina. [Liberty Healthcare Management on NursingJobs.Now](https://nu
 | **$20,000** | [Registered Nurse - Shoreland Healthcare Center](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-shoreland-healthcare-center?utm_source=github&utm_medium=bonus-list) | Whiteville, NC |  |  | Dec 1 |
 | **$20,000** | [Registered Nurse - Southwood](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-southwood?utm_source=github&utm_medium=bonus-list) | Clinton, NC |  |  | Nov 19 |
 | **$20,000** | [Staff Development Coordinator - RN - Southwood](https://nursingjobs.now/jobs/liberty-healthcare-management/staff-development-coordinator-rn-southwood?utm_source=github&utm_medium=bonus-list) | Clinton, NC |  |  | Nov 19 |
+| **$15,000** | [Treatment Nurse - The Foley Center at Chestnut Ridge](https://nursingjobs.now/jobs/liberty-healthcare-management/treatment-nurse-the-foley-center-at-chestnut-ridge?utm_source=github&utm_medium=bonus-list) | Blowing Rock, NC |  |  | Dec 30 |
 | **$15,000** | [Registered Nurse - The Foley Center at Chestnut Ridge](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-the-foley-center-at-chestnut-ridge?utm_source=github&utm_medium=bonus-list) | Blowing Rock, NC |  |  | Dec 28 |
 | **$15,000** | [Licensed Practical Nurse - Elizabethtown Healthcare & Rehab Center](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-elizabethtown-healthcare-rehab-center?utm_source=github&utm_medium=bonus-list) | Elizabethtown, NC |  |  | Dec 23 |
 | **$15,000** | [MDS Coordinator - RN - Woodlands Nursing and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/mds-coordinator-rn-woodlands-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC |  |  | Dec 15 |
@@ -38,12 +39,12 @@ In North Carolina. [Liberty Healthcare Management on NursingJobs.Now](https://nu
 | **$15,000** | [Director of Nursing (DON) - Golden Years Nursing Home](https://nursingjobs.now/jobs/liberty-healthcare-management/director-of-nursing-don-golden-years-nursing-home?utm_source=github&utm_medium=bonus-list) | Falcon, NC |  |  | Nov 17 |
 | **$15,000** | [Licensed Practical Nurse - Liberty Commons of Columbus County](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-liberty-commons-of-columbus-county?utm_source=github&utm_medium=bonus-list) | Whiteville, NC |  |  | Nov 17 |
 | **$15,000** | [Registered Nurse - Yadkin Nursing Care Center](https://nursingjobs.now/jobs/liberty-healthcare-management/registered-nurse-yadkin-nursing-care-center?utm_source=github&utm_medium=bonus-list) | Yadkinville, NC |  |  | Nov 17 |
+| **$10,000** | [Licensed Practical Nurse - The Oaks](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-the-oaks?utm_source=github&utm_medium=bonus-list) | Winston-Salem, NC |  |  | Dec 30 |
 | **$10,000** | [Licensed Practical Nurse - Highland House](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-highland-house?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC |  |  | Dec 28 |
 | **$10,000** | [Licensed Practical Nurse (LPN) - Highland House](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-lpn-highland-house?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC |  |  | Dec 28 |
 | **$10,000** | [Licensed Practical Nurse - Golden Years Nursing Home](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-golden-years-nursing-home?utm_source=github&utm_medium=bonus-list) | Falcon, NC |  |  | Dec 23 |
 | **$10,000** | [Hospice Registered Nurse - On Call](https://nursingjobs.now/jobs/liberty-healthcare-management/hospice-registered-nurse-on-call?utm_source=github&utm_medium=bonus-list) | Wendell, NC |  |  | Dec 21 |
 | **$10,000** | [Licensed Practical Nurse - Liberty Commons of Johnston County](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-liberty-commons-of-johnston-county?utm_source=github&utm_medium=bonus-list) | Benson, NC |  |  | Dec 21 |
-| **$10,000** | [Licensed Practical Nurse - The Oaks](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-the-oaks?utm_source=github&utm_medium=bonus-list) | Winston-Salem, NC |  |  | Dec 15 |
 | **$10,000** | [Nurse Practitioner](https://nursingjobs.now/jobs/liberty-healthcare-management/nurse-practitioner?utm_source=github&utm_medium=bonus-list) | Ashveille, NC and 1 more |  |  | Dec 15 |
 | **$10,000** | [Licensed Practical Nurse - Oak Forest Health & Rehab Center](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-oak-forest-health-rehab-center?utm_source=github&utm_medium=bonus-list) | Winston-Salem, NC |  |  | Dec 10 |
 | **$10,000** | [Licensed Practical Nurse - Summerstone Health and Rehab Center](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-summerstone-health-and-rehab-center?utm_source=github&utm_medium=bonus-list) | Kernersville, NC |  |  | Dec 10 |
@@ -62,6 +63,7 @@ In North Carolina. [Liberty Healthcare Management on NursingJobs.Now](https://nu
 | **$8,500** | [Certified Nursing Assistant - The Foley Center at Chestnut Ridge](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-the-foley-center-at-chestnut-ridge?utm_source=github&utm_medium=bonus-list) | Blowing Rock, NC |  |  | Dec 3 |
 | **$8,500** | [Medication Aide - The Foley Center at Chestnut Ridge](https://nursingjobs.now/jobs/liberty-healthcare-management/medication-aide-the-foley-center-at-chestnut-ridge?utm_source=github&utm_medium=bonus-list) | Blowing Rock, NC |  |  | Dec 3 |
 | **$7,500** | [Licensed Practical Nurse - Bermuda Commons](https://nursingjobs.now/jobs/liberty-healthcare-management/licensed-practical-nurse-bermuda-commons?utm_source=github&utm_medium=bonus-list) | Advance, NC |  |  | Dec 10 |
+| **$5,000** | [Certified Nursing Assistant - Parkview Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-parkview-health-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Chapel Hill, NC |  |  | Dec 30 |
 | **$5,000** | [Certified Nursing Assistant - Southwood](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-southwood?utm_source=github&utm_medium=bonus-list) | Clinton, NC |  |  | Dec 15 |
 | **$5,000** | [Certified Nursing Assistant - Liberty Commons of Halifax County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-halifax-county?utm_source=github&utm_medium=bonus-list) | Weldon, NC |  |  | Dec 10 |
 | **$5,000** | [Certified Nursing Assistant - Roxboro Healthcare & Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-roxboro-healthcare-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Roxboro, NC |  |  | Dec 8 |
@@ -70,7 +72,6 @@ In North Carolina. [Liberty Healthcare Management on NursingJobs.Now](https://nu
 | **$5,000** | [Certified Nursing Assistant - Warren Hills Rehabilitation & Nursing Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-warren-hills-rehabilitation-nursing-center?utm_source=github&utm_medium=bonus-list) | Warrenton, NC |  |  | Dec 3 |
 | **$5,000** | [Certified Nursing Assistant - Woodhaven](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-woodhaven?utm_source=github&utm_medium=bonus-list) | Lumberton, NC |  |  | Dec 2 |
 | **$5,000** | [Certified Nursing Assistant - Liberty Commons of Columbus County](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-liberty-commons-of-columbus-county?utm_source=github&utm_medium=bonus-list) | Whiteville, NC |  |  | Dec 1 |
-| **$5,000** | [Certified Nursing Assistant - Parkview Health and Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-parkview-health-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Chapel Hill, NC |  |  | Nov 30 |
 | **$5,000** | [Certified Nursing Assistant - Highland House](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-highland-house?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC |  |  | Nov 25 |
 | **$5,000** | [Certified Nursing Assistant - Shoreland Healthcare Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-shoreland-healthcare-center?utm_source=github&utm_medium=bonus-list) | Whiteville, NC |  |  | Nov 24 |
 | **$5,000** | [Certified Nursing Assistant - Westfield Rehabilitation and Health Center](https://nursingjobs.now/jobs/liberty-healthcare-management/certified-nursing-assistant-westfield-rehabilitation-and-health-center?utm_source=github&utm_medium=bonus-list) | Sanford, NC |  |  | Nov 23 |

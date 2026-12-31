@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Louisiana (2027)"
-description: "52 open nurse jobs in Louisiana with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "54 open nurse jobs in Louisiana with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Louisiana (2027)
 
-**52 open RN and LPN jobs in Louisiana state a sign-on bonus, at 12 employers. The middle bonus is $10,000, and the largest is up to $25,000 (Lake Charles Memorial Health System). Updated Dec 30, 2026.**
+**54 open RN and LPN jobs in Louisiana state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (Lake Charles Memorial Health System). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Louisiana, with filters](https://nursingjobs.now/sign-on-bonus-jobs/louisiana?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -19,13 +19,14 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [FMOL Health](../employers/fmol-health.md) | 19 | $10,000 | $20,000 |
-| [LCMC Health](../employers/lcmc-health.md) | 14 | $15,000 | up to $15,000 |
+| [FMOL Health](../employers/fmol-health.md) | 20 | $10,000 | $20,000 |
+| [LCMC Health](../employers/lcmc-health.md) | 13 | $15,000 | up to $15,000 |
 | [Carpenter Health Network](../employers/carpenter-health-network.md) | 6 | $5,000 | $8,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 2 | $10,000 | $10,000 |
 | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $3,000 |
 | [Elara Caring](../employers/elara-caring.md) | 2 | $2,500 | $2,500 |
 | [Lake Charles Memorial Health System](https://nursingjobs.now/employers/lake-charles-memorial-health-system?utm_source=github&utm_medium=bonus-list) | 2 | $15,000 | up to $25,000 |
+| [Ochsner Health](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
 | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | 1 | $3,000 | $3,000 |
 | [Nightingale](https://nursingjobs.now/employers/nightingale?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
 | [Pediatric Home Service](../employers/pediatric-home-service.md) | 1 | $5,000 | $5,000 |
@@ -69,10 +70,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $15,000** | [Registered Nurse (RN) - Neuroscience Services - UP TO $15,000 SIGN ON BONUS](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-neuroscience-services-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | Marrero, LA |  |  | Nov 30 |
 | **$15,000** | [Registered Nurse (RN) - Med/Surg - UP TO A $15,000 SIGN ON BONUS](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-med-surg-up-to-a-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | Marrero, LA |  |  | Nov 27 |
 | **up to $15,000** | [RN NICU FT Nights](https://nursingjobs.now/jobs/lcmc-health/rn-nicu-ft-nights?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | New Orleans, LA |  |  | Nov 24 |
-| **$15,000** | [Registered Nurse RN - Cath Lab - Full-Time DAYS](https://nursingjobs.now/jobs/lcmc-health/registered-nurse-rn-cath-lab-full-time-days?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | Metairie, LA |  |  | Nov 17 |
+| **$10,000** | [Registered Nurse - Med 5 FT Nights](https://nursingjobs.now/jobs/fmol-health/registered-nurse-med-5-ft-nights?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse FT Nights - Medical ICU](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-nights-medical-icu?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse - Med 6 FT Days](https://nursingjobs.now/jobs/fmol-health/registered-nurse-med-6-ft-days?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse - Nephrology FT Days](https://nursingjobs.now/jobs/fmol-health/registered-nurse-nephrology-ft-days?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 29 |
+| **$10,000** | [RN Navigator - Colon and Rectal Surgery Clinic](https://nursingjobs.now/jobs/ochsner-health/rn-navigator-colon-and-rectal-surgery-clinic?utm_source=github&utm_medium=bonus-list) | [Ochsner Health](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 29 |
+| **up to $10,000** | [RN Navigator - Pediatric Pulmonology Clinic](https://nursingjobs.now/jobs/ochsner-health/rn-navigator-pediatric-pulmonology-clinic?utm_source=github&utm_medium=bonus-list) | [Ochsner Health](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=bonus-list) | New Orleans, LA |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse FT Nights - Pediatric ICU](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-nights-pediatric-icu?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 28 |
 | **$10,000** | [Registered Nurse FT Nights - Pediatric Surgical Unit](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-nights-pediatric-surgical-unit?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 28 |
 | **$10,000** | [Registered Nurse FT Nights - Neurology Unit](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-nights-neurology-unit?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 21 |

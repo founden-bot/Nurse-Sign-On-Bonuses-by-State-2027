@@ -5,13 +5,13 @@ description: "79 open nurse jobs in Maryland with a sign-on bonus, $9,000 in the
 
 # Nurse Sign-On Bonuses in Maryland (2027)
 
-**79 open RN and LPN jobs in Maryland state a sign-on bonus, at 21 employers. The middle bonus is $9,000, and the largest is $20,000 (University of Maryland Medical System). Updated Dec 30, 2026.**
+**79 open RN and LPN jobs in Maryland state a sign-on bonus, at 21 employers. The middle bonus is $9,000, and the largest is $20,000 (University of Maryland Medical System). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Maryland, with filters](https://nursingjobs.now/sign-on-bonus-jobs/maryland?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -59,7 +59,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [Patient Care Technician (CNA) Emergency Department](https://nursingjobs.now/jobs/upmc/patient-care-technician-cna-emergency-department?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Cumberland, MD | $19.99-$29.59/hr | 24 months | Dec 9 |
 | **$5,000** | [Certified Nursing Assistant - Clinical Resource Pool](https://nursingjobs.now/jobs/upmc/certified-nursing-assistant-clinical-resource-pool?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
 | **$5,000** | [Certified Nursing Assistant-Ortho/Trauma](https://nursingjobs.now/jobs/upmc/certified-nursing-assistant-ortho-trauma?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
-| **up to $5,000** | [CNA/PCT, High Level Care](https://nursingjobs.now/jobs/upmc/cna-pct-high-level-care?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
 | **$3,000** | [CNA1 Certified Nursing Assistant GNA](https://nursingjobs.now/jobs/complete-care-at-annapolis/cna1-certified-nursing-assistant-gna?utm_source=github&utm_medium=bonus-list) | [Complete Care at Annapolis](https://nursingjobs.now/employers/complete-care-at-annapolis?utm_source=github&utm_medium=bonus-list) | Annapolis, MD | $21-$24/hr |  | Dec 27 |
 | **$3,000** | [CNA1 Certified Nursing Assistant GNA](https://nursingjobs.now/jobs/complete-care-at-la-plata/cna1-certified-nursing-assistant-gna?utm_source=github&utm_medium=bonus-list) | [Complete Care at La Plata](https://nursingjobs.now/employers/complete-care-at-la-plata?utm_source=github&utm_medium=bonus-list) | La Plata, MD | $21-$30.50/hr |  | Dec 27 |
 | **$3,000** | [CNA1 Certified Nursing Assistant GNA](https://nursingjobs.now/jobs/complete-care-at-heritage/cna1-certified-nursing-assistant-gna?utm_source=github&utm_medium=bonus-list) | [Complete Care at Heritage](https://nursingjobs.now/employers/complete-care-at-heritage?utm_source=github&utm_medium=bonus-list) | Baltimore, MD |  |  | Dec 26 |
@@ -96,7 +95,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [Registered Nurse (RN) - Cardiac ICU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Largo, MD | $43.30-$54.90/hr |  | Dec 9 |
 | **$20,000** | [Registered Nurse (RN) - Cardiac EP Lab - Transcare](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-ep-lab-transcare?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Largo, MD | $43.30-$54.90/hr |  | Dec 3 |
 | **up to $20,000** | [Registered Nurse Ortho/Trauma](https://nursingjobs.now/jobs/upmc/registered-nurse-ortho-trauma?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Cumberland, MD | $39.50-$46.39/hr |  | Nov 29 |
-| **up to $20,000** | [Registered Nurse (RN) - Cardiac Telemetry](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-telemetry?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Largo, MD | $43.30-$54.90/hr |  | Nov 16 |
+| **up to $15,000** | [Registered Nurse, ICU, Part-time](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-icu-part-time?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $40.50-$56.99/hr |  | Dec 30 |
 | **$15,000** | [Registered Nurse, Full-Time/Days; Med Surg](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-full-time-days-med-surg?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $42.36-$56.99/hr |  | Dec 28 |
 | **up to $15,000** | [Registered Nurse, ICU, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-icu-nights?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $40.50-$56.99/hr |  | Dec 23 |
 | **up to $15,000** | [Registered Nurse, Interventional Radiology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $40.50-$56.99/hr |  | Dec 18 |

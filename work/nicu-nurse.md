@@ -1,33 +1,33 @@
 ---
 title: "NICU nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "33 open NICU nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
+description: "35 open NICU nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # NICU nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**33 open jobs state a sign-on bonus, at 24 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
+**35 open jobs state a sign-on bonus, at 24 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
 
 [NICU nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/nicu-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
+| [Providence](../employers/providence.md) | 4 | $10,000 | up to $20,000 |
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 3 | $20,000 | $20,000 |
-| [Providence](../employers/providence.md) | 3 | $10,000 | $10,000 |
 | [AdventHealth](../employers/adventhealth.md) | 2 | $15,000 | $15,000 |
 | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 2 | $15,000 | $15,000 |
+| [Bronson Healthcare](../employers/bronson-healthcare.md) | 2 | $20,000 | up to $20,000 |
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 2 | $5,000 | $5,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 2 | $20,000 | $20,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 2 | $10,000 | up to $10,000 |
 | [Arkansas Children's](../employers/arkansas-childrens.md) | 1 | $10,000 | $10,000 |
 | [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | 1 | $5,000 | up to $5,000 |
 | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 1 | $25,000 | up to $25,000 |
-| [Bronson Healthcare](../employers/bronson-healthcare.md) | 1 | $20,000 | up to $20,000 |
 | [CentraCare](../employers/centracare.md) | 1 | $3,500 | $3,500 |
 | [Ditmas Children's Nursing & Rehab](https://nursingjobs.now/employers/ditmas-childrens-nursing-and-rehab?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [East Tennessee Children's Hospital](https://nursingjobs.now/employers/east-tennessee-childrens-hospital?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
@@ -47,6 +47,8 @@ description: "33 open NICU nurse jobs with a sign-on bonus, $15,000 in the middl
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **up to $25,000** | [Registered Nurse, NICU, $25,000 Bonus, FT, 6:30P-7:00A, Specialized](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-nicu-25-000-bonus-ft-6-30p-7-00a-specialized?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boca Raton, FL | $40.84-$51.15/hr |  | Dec 1 |
+| **up to $20,000** | [RN - NICU](https://nursingjobs.now/jobs/providence/rn-nicu?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Spokane, WA and 3 more | $36.08-$84.68/hr |  | Dec 30 |
+| **up to $20,000** | [Registered Nurse ( RN ) - Neonatal Intensive Care Unit ( NICU ) - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-neonatal-intensive-care-unit-nicu-bronson-methodist-hospital-full?utm_source=github&utm_medium=bonus-list) | [Bronson Healthcare](../employers/bronson-healthcare.md) | MI |  |  | Dec 29 |
 | **$20,000** | [RN - Specialty II - NICU - FT - Nights - $20K Sign on Bonus - MHM](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-nicu-ft-nights-20k-sign-on-bonus-mhm?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Miramar, FL |  |  | Dec 24 |
 | **$20,000** | [RN / NICU / Bentonville / Full Time Days $20,000 Sign on Bonus](https://nursingjobs.now/jobs/freeman-health-system/rn-nicu-bentonville-full-time-days-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Freeman Health System](../employers/freeman-health-system.md) | MO |  |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Neonatal Intensive Care (NICU)](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-neonatal-intensive-care-nicu?utm_source=github&utm_medium=bonus-list) | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | Green Bay, WI | $37.50-$56.50/hr |  | Dec 14 |

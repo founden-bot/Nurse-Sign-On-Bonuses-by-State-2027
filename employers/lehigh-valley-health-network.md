@@ -1,17 +1,17 @@
 ---
 title: "Lehigh Valley Health Network: Nurse Sign-On Bonuses (2027)"
-description: "27 open nursing jobs at Lehigh Valley Health Network with a sign-on bonus, up to $25,000. Updated every day."
+description: "26 open nursing jobs at Lehigh Valley Health Network with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Lehigh Valley Health Network: Nurse Sign-On Bonuses (2027)
 
-**27 open nursing jobs at Lehigh Valley Health Network state a sign-on bonus: $15,000 in the middle, $25,000 at most. Updated Dec 30, 2026.**
+**26 open nursing jobs at Lehigh Valley Health Network state a sign-on bonus: $17,500 in the middle, $25,000 at most. Updated Dec 31, 2026.**
 
 In Pennsylvania. [Lehigh Valley Health Network on NursingJobs.Now](https://nursingjobs.now/employers/lehigh-valley-health-network?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -41,7 +41,6 @@ In Pennsylvania. [Lehigh Valley Health Network on NursingJobs.Now](https://nursi
 | **$10,000** | [Home Care Case Manager RN $10,000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/home-care-case-manager-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Allentown, PA |  |  | Dec 9 |
 | **$6,000** | [Emergency Dept. Registered Nurse PT Days, Gilbertsville $6000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/emergency-dept-registered-nurse-pt-days-gilbertsville-6000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Gilbertsville, PA |  |  | Dec 18 |
 | **$6,000** | [Emergency Dept. Registered Nurse PT Eves, Pocono Creek $6000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/emergency-dept-registered-nurse-pt-eves-pocono-creek-6000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Bartonsville, PA |  |  | Dec 9 |
-| **$6,000** | [Registered Nurse RN PT Days Emergency Dept. Gilbertsville $6000 Sign on Bonus](https://nursingjobs.now/jobs/lehigh-valley-health-network/registered-nurse-rn-pt-days-emergency-dept-gilbertsville-6000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Gilbertsville, PA |  |  | Nov 16 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

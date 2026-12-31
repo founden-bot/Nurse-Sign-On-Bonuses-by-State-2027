@@ -1,21 +1,24 @@
 ---
 title: "UPMC: Nurse Sign-On Bonuses (2027)"
-description: "77 open nursing jobs at UPMC with a sign-on bonus, up to $30,000. Updated every day."
+description: "78 open nursing jobs at UPMC with a sign-on bonus, up to $30,000. Updated every day."
 ---
 
 # UPMC: Nurse Sign-On Bonuses (2027)
 
-**77 open nursing jobs at UPMC state a sign-on bonus: $15,000 in the middle, $30,000 at most. Updated Dec 30, 2026.**
+**78 open nursing jobs at UPMC state a sign-on bonus: $15,000 in the middle, $30,000 at most. Updated Dec 31, 2026.**
 
 In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nursingjobs.now/employers/upmc?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$30,000** | [Neonatal Nurse Practitioner or Neonatal Physician Assistant - Magee-Womens Hospital](https://nursingjobs.now/jobs/upmc/neonatal-nurse-practitioner-or-neonatal-physician-assistant-magee-womens-hospital?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA |  |  | Nov 30 |
+| **$20,000** | [Registered Nurse - Medical Oncology](https://nursingjobs.now/jobs/upmc/registered-nurse-medical-oncology?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$49.66/hr |  | Dec 30 |
+| **$20,000** | [Registered Nurse Thoracic Surgery Stepdown](https://nursingjobs.now/jobs/upmc/registered-nurse-thoracic-surgery-stepdown?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $41.75-$49.66/hr |  | Dec 29 |
+| **up to $20,000** | [Professional Staff Nurse - 3 South Observation/Short Stay Acute Care](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-3-south-observation-short-stay-acute-care?utm_source=github&utm_medium=bonus-list) | Erie, PA | $39.50-$46.39/hr |  | Dec 29 |
 | **$20,000** | [Clinician, 4IU Medical Respiratory Intermediate Unit](https://nursingjobs.now/jobs/upmc/clinician-4iu-medical-respiratory-intermediate-unit?utm_source=github&utm_medium=bonus-list) | Erie, PA | $49.59-$63.12/hr |  | Dec 22 |
 | **$20,000** | [Registered Nurse - Neurosurgery (UPMC Presbyterian/6D)](https://nursingjobs.now/jobs/upmc/registered-nurse-neurosurgery-upmc-presbyterian-6d?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$62.34/hr |  | Dec 21 |
 | **up to $20,000** | [Professional Staff Nurse, Expert - NIGHT PROGRAM OPTION - Resource Pool - York Memorial](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-expert-night-program-option-resource-pool-york-memorial?utm_source=github&utm_medium=bonus-list) | York, PA | $55.04-$59.81/hr |  | Dec 15 |
@@ -27,6 +30,7 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$20,000** | [Registered Nurse - Surgical Oncology (4 Main)](https://nursingjobs.now/jobs/upmc/registered-nurse-surgical-oncology-4-main?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 27 |
 | **up to $20,000** | [Professional Staff Nurse - 5 South Cardiac Acute Care](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-5-south-cardiac-acute-care?utm_source=github&utm_medium=bonus-list) | Erie, PA | $39.50-$46.39/hr |  | Nov 24 |
 | **up to $20,000** | [Registered Nurse (RN) - Acute Care/Telemetry](https://nursingjobs.now/jobs/upmc/registered-nurse-rn-acute-care-telemetry?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $39.50-$46.39/hr |  | Nov 17 |
+| **$15,000** | [RN Staff Nurse (3p-3a) - T9 Birth Center](https://nursingjobs.now/jobs/upmc/rn-staff-nurse-3p-3a-t9-birth-center?utm_source=github&utm_medium=bonus-list) | Altoona, PA |  | 24 months | Dec 30 |
 | **$15,000** | [Registered Nurse (Union) - Acute Care](https://nursingjobs.now/jobs/upmc/registered-nurse-union-acute-care?utm_source=github&utm_medium=bonus-list) | Somerset, PA |  | 24 months | Dec 28 |
 | **$15,000** | [Staff Nurse, Addiction Medicine](https://nursingjobs.now/jobs/upmc/staff-nurse-addiction-medicine?utm_source=github&utm_medium=bonus-list) | McKeesport, PA |  |  | Dec 23 |
 | **up to $15,000** | [Professional Staff Nurse, Expert - NICU - York Memorial](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-expert-nicu-york-memorial?utm_source=github&utm_medium=bonus-list) | York, PA | $55.04-$59.81/hr |  | Dec 23 |
@@ -37,7 +41,6 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$15,000** | [RN Staff Nurse (Evening/Nights) - Emergency Department](https://nursingjobs.now/jobs/upmc/rn-staff-nurse-evening-nights-emergency-department?utm_source=github&utm_medium=bonus-list) | Altoona, PA |  | 24 months | Dec 21 |
 | **$15,000** | [Neonatal Nurse Practitioner or Neonatal Physician Assistant - UPMC Harrisburg](https://nursingjobs.now/jobs/upmc/neonatal-nurse-practitioner-or-neonatal-physician-assistant-upmc-harrisburg?utm_source=github&utm_medium=bonus-list) | Harrisburg, PA | $63.44-$87.12/hr |  | Dec 18 |
 | **up to $15,000** | [Sr. Professional Staff Nurse, BSN - NIGHT SHIFT - L&D - York Memorial](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-bsn-night-shift-l-d-york-memorial?utm_source=github&utm_medium=bonus-list) | York, PA | $47.49-$55.78/hr |  | Dec 18 |
-| **up to $15,000** | [Professional Staff Nurse - The Birthplace - FT Nights](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-the-birthplace-ft-nights?utm_source=github&utm_medium=bonus-list) | Williamsport, PA | $41-$53.28/hr |  | Dec 18 |
 | **up to $15,000** | [Professional Staff Nurse, OR (Flex - FT) UPMC Lititz](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-or-flex-ft-upmc-lititz?utm_source=github&utm_medium=bonus-list) | Lititz, PA | $41-$53.28/hr |  | Dec 18 |
 | **up to $15,000** | [Professional Staff Nurse, OR UPMC Lititz](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-or-upmc-lititz?utm_source=github&utm_medium=bonus-list) | Lititz, PA | $41-$53.28/hr |  | Dec 18 |
 | **$15,000** | [Registered Nurse / Electrophysiology (EP) Lab](https://nursingjobs.now/jobs/upmc/registered-nurse-electrophysiology-ep-lab?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $41.75-$49.66/hr |  | Dec 17 |
@@ -68,10 +71,9 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$10,000** | [Licensed Practical Nurse, Skilled Nursing - Nights](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-skilled-nursing-nights?utm_source=github&utm_medium=bonus-list) | Muncy, PA | $25.49-$32.92/hr |  | Dec 9 |
 | **$10,000** | [Licensed Practical Nurse, Skilled Nursing - Days/Evenings](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-skilled-nursing-days-evenings?utm_source=github&utm_medium=bonus-list) | Muncy, PA | $25.49-$32.92/hr |  | Dec 9 |
 | **$10,000** | [Senior Discharge Plan Manager (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/senior-discharge-plan-manager-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $31.77-$53.34/hr | 24 months | Nov 30 |
-| **$10,000** | [Expert Discharge Plan Manager (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/expert-discharge-plan-manager-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $37.13-$62.34/hr | 24 months | Nov 29 |
+| **$7,500** | [Staff Nurse, Part-Time Night Shift- Addiction Medicine](https://nursingjobs.now/jobs/upmc/staff-nurse-part-time-night-shift-addiction-medicine?utm_source=github&utm_medium=bonus-list) | McKeesport, PA |  |  | Dec 30 |
 | **up to $7,500** | [Professional Staff Nurse, BSN - Inpatient Behavioral Health - PT Nights](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-bsn-inpatient-behavioral-health-pt-nights?utm_source=github&utm_medium=bonus-list) | Williamsport, PA | $42.75-$53.28/hr |  | Dec 28 |
 | **$7,500** | [Licensed Practical Nurse, OP (Horizon Urology)](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-op-horizon-urology?utm_source=github&utm_medium=bonus-list) | New Castle, PA | $19.76-$28.18/hr |  | Dec 21 |
-| **up to $7,500** | [Sr. Professional Staff Nurse II, BSN - Inpatient Behavioral Health - PT Nights](https://nursingjobs.now/jobs/upmc/sr-professional-staff-nurse-ii-bsn-inpatient-behavioral-health-pt-nights?utm_source=github&utm_medium=bonus-list) | Williamsport, PA | $51.21-$55.78/hr |  | Dec 15 |
 | **$7,500** | [Licensed Practical Nurse, OP (Urology)](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-op-urology?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $21.43-$32.97/hr |  | Dec 14 |
 | **$7,500** | [LPN Lead - UPMC Magee Women Bladder & Pelvic Health](https://nursingjobs.now/jobs/upmc/lpn-lead-upmc-magee-women-bladder-pelvic-health?utm_source=github&utm_medium=bonus-list) | Lancaster, PA | $23.71-$34.57/hr | 24 months | Dec 9 |
 | **$7,500** | [LPN - GLPP Dunkirk](https://nursingjobs.now/jobs/upmc/lpn-glpp-dunkirk?utm_source=github&utm_medium=bonus-list) | Dunkirk, NY | $20.71-$31.22/hr | 24 months | Dec 9 |
@@ -79,7 +81,7 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **up to $7,500** | [LPN - Lakeshore Family Practice](https://nursingjobs.now/jobs/upmc/lpn-lakeshore-family-practice?utm_source=github&utm_medium=bonus-list) | Erie, PA | $20.71-$31.22/hr | 24 months | Dec 9 |
 | **$7,500** | [Licensed Practical Nurse - Altoona Family Physicians](https://nursingjobs.now/jobs/upmc/licensed-practical-nurse-altoona-family-physicians?utm_source=github&utm_medium=bonus-list) | Altoona, PA | $20.57-$31.22/hr |  | Dec 9 |
 | **up to $7,500** | [Psychiatric Staff Nurse - 50% Transition to Recovery (TRU, 8th Floor) Day/Evening 8 and 12 hr shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-50-transition-to-recovery-tru-8th-floor-day-evening-8-and-12-hr?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA |  |  | Dec 7 |
-| **$6,000** | [Professional Staff Nurse ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | Farrell, PA and 6 more | $36.50-$53.28/hr |  | Dec 21 |
+| **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | Erie, PA and 6 more | $36.50-$53.28/hr |  | Dec 30 |
 | **$6,000** | [Discharge Planning Associate, (RN or Social Worker) UPMC Shadyside](https://nursingjobs.now/jobs/upmc/discharge-planning-associate-rn-or-social-worker-upmc-shadyside?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $26.96-$45.17/hr | 24 months | Dec 20 |
 | **$6,000** | [Clinical Research Supervisor (RN), ONC - (Melanoma/Sarcoma)](https://nursingjobs.now/jobs/upmc/clinical-research-supervisor-rn-onc-melanoma-sarcoma?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $42.81-$62.34/hr |  | Dec 15 |
 | **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion - (FLEX F/T)](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion-flex-f-t?utm_source=github&utm_medium=bonus-list) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 16 |
@@ -87,7 +89,6 @@ In Maryland, New York, Ohio, Pennsylvania. [UPMC on NursingJobs.Now](https://nur
 | **$5,000** | [Patient Care Technician (CNA) Emergency Department](https://nursingjobs.now/jobs/upmc/patient-care-technician-cna-emergency-department?utm_source=github&utm_medium=bonus-list) | Cumberland, MD | $19.99-$29.59/hr | 24 months | Dec 9 |
 | **$5,000** | [Certified Nursing Assistant - Clinical Resource Pool](https://nursingjobs.now/jobs/upmc/certified-nursing-assistant-clinical-resource-pool?utm_source=github&utm_medium=bonus-list) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
 | **$5,000** | [Certified Nursing Assistant-Ortho/Trauma](https://nursingjobs.now/jobs/upmc/certified-nursing-assistant-ortho-trauma?utm_source=github&utm_medium=bonus-list) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
-| **up to $5,000** | [CNA/PCT, High Level Care](https://nursingjobs.now/jobs/upmc/cna-pct-high-level-care?utm_source=github&utm_medium=bonus-list) | Cumberland, MD | $19.59-$29.46/hr | 24 months | Dec 9 |
 | **$3,000** | [RN/Telehealth Triage / Part-time](https://nursingjobs.now/jobs/upmc/rn-telehealth-triage-part-time?utm_source=github&utm_medium=bonus-list) | Williamsport, PA | $40.13-$53.28/hr | 24 months | Dec 9 |
 | **$2,000** | [Professional CNA, Skilled Nursing - Days](https://nursingjobs.now/jobs/upmc/professional-cna-skilled-nursing-days?utm_source=github&utm_medium=bonus-list) | Muncy, PA | $20-$30.17/hr |  | Dec 9 |
 | **$2,000** | [Professional CNA, Skilled Nursing - Evenings](https://nursingjobs.now/jobs/upmc/professional-cna-skilled-nursing-evenings?utm_source=github&utm_medium=bonus-list) | Muncy, PA | $20-$30.17/hr |  | Dec 9 |

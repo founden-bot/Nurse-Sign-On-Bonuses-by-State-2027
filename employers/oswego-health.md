@@ -1,17 +1,17 @@
 ---
 title: "Oswego Health: Nurse Sign-On Bonuses (2027)"
-description: "38 open nursing jobs at Oswego Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "37 open nursing jobs at Oswego Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Oswego Health: Nurse Sign-On Bonuses (2027)
 
-**38 open nursing jobs at Oswego Health state a sign-on bonus: $15,000 in the middle, $15,000 at most. Updated Dec 30, 2026.**
+**37 open nursing jobs at Oswego Health state a sign-on bonus: $15,000 in the middle, $15,000 at most. Updated Dec 31, 2026.**
 
 In New York. [Oswego Health on NursingJobs.Now](https://nursingjobs.now/employers/oswego-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,8 +26,7 @@ In New York. [Oswego Health on NursingJobs.Now](https://nursingjobs.now/employer
 | **$15,000** | [Registered Nurse- Emergency Department, Mid-Shift](https://nursingjobs.now/jobs/oswego-health/registered-nurse-emergency-department-mid-shift?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [Registered Nurse, Full Time, Mid-Shift- Emergency Department](https://nursingjobs.now/jobs/oswego-health/registered-nurse-full-time-mid-shift-emergency-department?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [Registered Nurse, Inpatient Psych FT Nights](https://nursingjobs.now/jobs/oswego-health/registered-nurse-inpatient-psych-ft-nights?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
-| **$15,000** | [RN, Cardiology](https://nursingjobs.now/jobs/oswego-health/rn-cardiology?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$41.62/hr |  | Dec 17 |
-| **$15,000** | [RN, Gynecology Office](https://nursingjobs.now/jobs/oswego-health/rn-gynecology-office?utm_source=github&utm_medium=bonus-list) | Fulton, NY | $34.15-$36.77/hr |  | Dec 17 |
+| **$15,000** | [RN, Cardiology](https://nursingjobs.now/jobs/oswego-health/rn-cardiology?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.15-$36.77/hr |  | Dec 17 |
 | **$15,000** | [RN-ICU FT DAYS](https://nursingjobs.now/jobs/oswego-health/rn-icu-ft-days?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN-Med Surg FT 7a-7p](https://nursingjobs.now/jobs/oswego-health/rn-med-surg-ft-7a-7p?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |
 | **$15,000** | [RN-Med Surg FT 7p-7a](https://nursingjobs.now/jobs/oswego-health/rn-med-surg-ft-7p-7a?utm_source=github&utm_medium=bonus-list) | Oswego, NY | $34.68-$44.32/hr |  | Dec 17 |

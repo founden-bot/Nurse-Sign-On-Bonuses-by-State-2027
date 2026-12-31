@@ -5,13 +5,13 @@ description: "30 open nursing jobs at University of Maryland Medical System with
 
 # University of Maryland Medical System: Nurse Sign-On Bonuses (2027)
 
-**30 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $17,500 in the middle, $20,000 at most. Updated Dec 30, 2026.**
+**30 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
 
 In Maryland. [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -29,7 +29,7 @@ In Maryland. [University of Maryland Medical System on NursingJobs.Now](https://
 | **up to $20,000** | [Registered Nurse (RN) - Mother Baby](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-mother-baby?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 10 |
 | **$20,000** | [Registered Nurse (RN) - Cardiac ICU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 9 |
 | **$20,000** | [Registered Nurse (RN) - Cardiac EP Lab - Transcare](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-ep-lab-transcare?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 3 |
-| **up to $20,000** | [Registered Nurse (RN) - Cardiac Telemetry](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-telemetry?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Nov 16 |
+| **up to $15,000** | [Registered Nurse, ICU, Part-time](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-icu-part-time?utm_source=github&utm_medium=bonus-list) | Easton, MD | $40.50-$56.99/hr |  | Dec 30 |
 | **$15,000** | [Registered Nurse, Full-Time/Days; Med Surg](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-full-time-days-med-surg?utm_source=github&utm_medium=bonus-list) | Easton, MD | $42.36-$56.99/hr |  | Dec 28 |
 | **up to $15,000** | [Registered Nurse, ICU, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-icu-nights?utm_source=github&utm_medium=bonus-list) | Easton, MD | $40.50-$56.99/hr |  | Dec 23 |
 | **up to $15,000** | [Registered Nurse, Interventional Radiology](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-interventional-radiology?utm_source=github&utm_medium=bonus-list) | Easton, MD | $40.50-$56.99/hr |  | Dec 18 |

@@ -1,17 +1,17 @@
 ---
 title: "CommonSpirit Health: Nurse Sign-On Bonuses (2027)"
-description: "68 open nursing jobs at CommonSpirit Health with a sign-on bonus, up to $25,000. Updated every day."
+description: "67 open nursing jobs at CommonSpirit Health with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # CommonSpirit Health: Nurse Sign-On Bonuses (2027)
 
-**68 open nursing jobs at CommonSpirit Health state a sign-on bonus: $20,000 in the middle, up to $25,000 at most. Updated Dec 30, 2026.**
+**67 open nursing jobs at CommonSpirit Health state a sign-on bonus: $20,000 in the middle, up to $25,000 at most. Updated Dec 31, 2026.**
 
 In Arizona, Arkansas, California, Colorado, Indiana, Kansas, Kentucky, Minnesota, Nebraska, North Dakota, Ohio, Texas, Utah. [CommonSpirit Health on NursingJobs.Now](https://nursingjobs.now/employers/commonspirit-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -68,7 +68,6 @@ In Arizona, Arkansas, California, Colorado, Indiana, Kansas, Kentucky, Minnesota
 | **up to $13,500** | [Med Surg RN](https://nursingjobs.now/jobs/commonspirit-health/med-surg-rn?utm_source=github&utm_medium=bonus-list) | Grand Island, NE and 1 more | $36-$52.20/hr |  | Dec 11 |
 | **up to $13,500** | [Medical Surgical Neuro RN](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-neuro-rn?utm_source=github&utm_medium=bonus-list) | Omaha, NE | $36-$52.20/hr |  | Dec 11 |
 | **up to $13,500** | [National Resident RN](https://nursingjobs.now/jobs/commonspirit-health/national-resident-rn?utm_source=github&utm_medium=bonus-list) | Omaha, NE | $36-$52.20/hr |  | Dec 11 |
-| **up to $13,500** | [Medical Surgical RN III](https://nursingjobs.now/jobs/commonspirit-health/medical-surgical-rn-iii?utm_source=github&utm_medium=bonus-list) | Papillion, NE | $36-$52.20/hr |  | Nov 16 |
 | **$10,000** | [Registered Nurse Inpatient Rehab Unit](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-inpatient-rehab-unit?utm_source=github&utm_medium=bonus-list) | Garden City, KS | $30.58-$47.71/hr |  | Dec 2 |
 | **$10,000** | [RN Clinical Coordinator Medical Unit](https://nursingjobs.now/jobs/commonspirit-health/rn-clinical-coordinator-medical-unit?utm_source=github&utm_medium=bonus-list) | Garden City, KS | $32.41-$52.45/hr |  | Dec 2 |
 | **$10,000** | [Nurse Rehab](https://nursingjobs.now/jobs/commonspirit-health/nurse-rehab?utm_source=github&utm_medium=bonus-list) | Omaha, NE | $36-$52.20/hr |  | Nov 20 |

@@ -1,17 +1,17 @@
 ---
 title: "Maxim Healthcare Services: Nurse Sign-On Bonuses (2027)"
-description: "15 open nursing jobs at Maxim Healthcare Services with a sign-on bonus, up to $5,000. Updated every day."
+description: "14 open nursing jobs at Maxim Healthcare Services with a sign-on bonus, up to $5,000. Updated every day."
 ---
 
 # Maxim Healthcare Services: Nurse Sign-On Bonuses (2027)
 
-**15 open nursing jobs at Maxim Healthcare Services state a sign-on bonus: $1,000 in the middle, $5,000 at most. Updated Dec 30, 2026.**
+**14 open nursing jobs at Maxim Healthcare Services state a sign-on bonus: $1,375 in the middle, $5,000 at most. Updated Dec 31, 2026.**
 
 In California, Florida, Illinois, Kansas, North Carolina, Tennessee, Virginia. [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -23,7 +23,6 @@ In California, Florida, Illinois, Kansas, North Carolina, Tennessee, Virginia. [
 | **up to $1,750** | [Trach Homecare LPN/RN](https://nursingjobs.now/jobs/maxim-healthcare-services/trach-homecare-lpn-rn?utm_source=github&utm_medium=bonus-list) | Maryville, TN | $28-$32 /hr |  | Dec 9 |
 | **up to $1,750** | [RN - Homecare - School Case](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-school-case?utm_source=github&utm_medium=bonus-list) | Knoxville, TN | $25-$32 /hr |  | Dec 1 |
 | **$1,000** | [LPN Homecare - Day Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-day-shift?utm_source=github&utm_medium=bonus-list) | Leavenworth, KS | $34-$38/hr |  | Dec 12 |
-| **$1,000** | [LPN Homecare - Evening Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/lpn-homecare-evening-shift?utm_source=github&utm_medium=bonus-list) | Basehor, KS and 2 more | $30-$38/hr |  | Dec 12 |
 | **$1,000** | [Pediatric Licensed Practical Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | Marengo, IL and 1 more | $28-$35/hr |  | Dec 5 |
 | **$1,000** | [Pediatric Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse?utm_source=github&utm_medium=bonus-list) | Rockford, IL | $35-$38/hr |  | Dec 5 |
 | **$1,000** | [RN Skills Advancement](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skills-advancement?utm_source=github&utm_medium=bonus-list) | Rockford, IL | $32-$38/hr |  | Dec 5 |

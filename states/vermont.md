@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Vermont (2027)"
-description: "20 open nurse jobs in Vermont with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "19 open nurse jobs in Vermont with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Vermont (2027)
 
-**20 open RN and LPN jobs in Vermont state a sign-on bonus, at 8 employers. The middle bonus is $10,000, and the largest is $20,000 (UVM Health). Updated Dec 30, 2026.**
+**19 open RN and LPN jobs in Vermont state a sign-on bonus, at 7 employers. The middle bonus is $10,000, and the largest is $20,000 (UVM Health). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Vermont, with filters](https://nursingjobs.now/sign-on-bonus-jobs/vermont?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -26,7 +26,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [UVM Health](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=bonus-list) | 2 | $16,000 | $20,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 1 | $3,000 | $3,000 |
 | [BAYADA Home Health Care](../employers/bayada.md) | 1 | $3,500 | $3,500 |
-| [LUX Infusion](https://nursingjobs.now/employers/lux-infusion?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 
 ## Nursing assistants
 
@@ -57,7 +56,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,500** | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | York, PA and 22 more |  |  | Dec 22 |
 | **$3,000** | [LPN Dispensing Nurse - $3,000 Sign on Bonus](https://nursingjobs.now/jobs/acadia-healthcare/lpn-dispensing-nurse-3-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Brattleboro, VT and 1 more | $26.06-$34.39/hr |  | Dec 15 |
 | **$3,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/premier-rehab-and-healthcare-at-burlington/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Premier Rehab & Healthcare at Burlington](https://nursingjobs.now/employers/premier-rehab-and-healthcare-at-burlington?utm_source=github&utm_medium=bonus-list) | Burlington, VT | $40-$50/hr |  | Dec 3 |
-| **$2,500** | [Home Infusion Nurse](https://nursingjobs.now/jobs/lux-infusion/home-infusion-nurse?utm_source=github&utm_medium=bonus-list) | [LUX Infusion](https://nursingjobs.now/employers/lux-infusion?utm_source=github&utm_medium=bonus-list) | San Antonio, Texas and 24 more | $40-$65/hr |  | Dec 28 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

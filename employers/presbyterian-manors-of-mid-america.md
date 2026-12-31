@@ -5,13 +5,13 @@ description: "25 open nursing jobs at Presbyterian Manors of Mid-America with a 
 
 # Presbyterian Manors of Mid-America: Nurse Sign-On Bonuses (2027)
 
-**25 open nursing jobs at Presbyterian Manors of Mid-America state a sign-on bonus: $7,500 in the middle, $12,000 at most. Updated Dec 30, 2026.**
+**25 open nursing jobs at Presbyterian Manors of Mid-America state a sign-on bonus: $7,500 in the middle, $12,000 at most. Updated Dec 31, 2026.**
 
 In Kansas, Missouri. [Presbyterian Manors of Mid-America on NursingJobs.Now](https://nursingjobs.now/employers/presbyterian-manors-of-mid-america?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ In Kansas, Missouri. [Presbyterian Manors of Mid-America on NursingJobs.Now](htt
 | **$7,500** | [LPN - Licensed Practical Nurse - Day Shift](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/lpn-licensed-practical-nurse-day-shift?utm_source=github&utm_medium=bonus-list) | Lawrence, KS | $27.00/hr |  | Dec 17 |
 | **$3,750** | [Licensed Practical Nurse (LPN) PT-DAY](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/licensed-practical-nurse-lpn-pt-day?utm_source=github&utm_medium=bonus-list) | Kirkwood, MO | $31.00/hr |  | Dec 23 |
 | **$3,750** | [Licensed Practical Nurse (LPN) PT-EVE](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/licensed-practical-nurse-lpn-pt-eve?utm_source=github&utm_medium=bonus-list) | Kirkwood, MO | $31.00/hr |  | Dec 23 |
-| **up to $2,000** | [Health Services CNA - FT Nights](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-cna-ft-nights?utm_source=github&utm_medium=bonus-list) | Clay Center, KS and 3 more | $15-$18/hr |  | Dec 29 |
+| **up to $2,000** | [Health Services CNA - FT Nights](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-cna-ft-nights?utm_source=github&utm_medium=bonus-list) | Clay Center, KS and 2 more | $16-$18/hr |  | Dec 29 |
 | **$2,000** | [Health Services CNA FT-DAY](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-cna-ft-day?utm_source=github&utm_medium=bonus-list) | Kirkwood, MO | $18.00/hr |  | Dec 24 |
 | **$1,000** | [Health Services CNA PT-DAY](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/health-services-cna-pt-day?utm_source=github&utm_medium=bonus-list) | Kirkwood, MO | $18.00/hr |  | Dec 24 |
 | **$1,000** | [Memory Support CNA PT-EVENINGS](https://nursingjobs.now/jobs/presbyterian-manors-of-mid-america/memory-support-cna-pt-evenings?utm_source=github&utm_medium=bonus-list) | Kirkwood, MO | $18.00/hr |  | Dec 24 |

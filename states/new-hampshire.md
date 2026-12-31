@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in New Hampshire (2027)"
-description: "44 open nurse jobs in New Hampshire with a sign-on bonus, $9,000 in the middle, by hospital and amount. Updated every day."
+description: "45 open nurse jobs in New Hampshire with a sign-on bonus, $8,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in New Hampshire (2027)
 
-**44 open RN and LPN jobs in New Hampshire state a sign-on bonus, at 13 employers. The middle bonus is $9,000, and the largest is up to $20,000 (SolutionHealth). Updated Dec 30, 2026.**
+**45 open RN and LPN jobs in New Hampshire state a sign-on bonus, at 13 employers. The middle bonus is $8,000, and the largest is up to $20,000 (SolutionHealth). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in New Hampshire, with filters](https://nursingjobs.now/sign-on-bonus-jobs/new-hampshire?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -20,16 +20,16 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [SolutionHealth](../employers/solutionhealth.md) | 13 | $10,000 | up to $20,000 |
-| [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 10 | $10,000 | $15,000 |
+| [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 11 | $10,000 | $15,000 |
+| [Mass General Brigham](../employers/mass-general-brigham.md) | 4 | $5,000 | $5,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 3 | $4,000 | $4,000 |
 | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | $10,000 |
-| [Mass General Brigham](../employers/mass-general-brigham.md) | 3 | $5,000 | $5,000 |
 | [Birch Healthcare Center](https://nursingjobs.now/employers/birch-healthcare-center?utm_source=github&utm_medium=bonus-list) | 2 | $4,500 | up to $6,000 |
 | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | 2 | $5,250 | up to $5,500 |
-| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 2 | $6,000 | $7,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 2 | $6,250 | $10,000 |
 | [Alpine Healthcare Center](https://nursingjobs.now/employers/alpine-healthcare-center?utm_source=github&utm_medium=bonus-list) | 1 | $8,000 | up to $8,000 |
 | [BAYADA Home Health Care](../employers/bayada.md) | 1 | $3,500 | $3,500 |
+| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 1 | $5,000 | $5,000 |
 | [Martin's Point Health Care](https://nursingjobs.now/employers/martins-point-health-care?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [The Mental Health Center of Greater Manchester](https://nursingjobs.now/employers/the-mental-health-center-of-greater-manchester?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 
@@ -46,10 +46,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $5,000** | [Licensed Nurse Assistant (LNA) (evening)](https://nursingjobs.now/jobs/birch-healthcare-center/licensed-nurse-assistant-lna-evening?utm_source=github&utm_medium=bonus-list) | [Birch Healthcare Center](https://nursingjobs.now/employers/birch-healthcare-center?utm_source=github&utm_medium=bonus-list) | Rochester, NH | $21-$26/hr |  | Dec 6 |
 | **up to $4,500** | [Medication Nursing Assistant (MNA) Weekend Baylor Incentive](https://nursingjobs.now/jobs/cedar-healthcare-center/medication-nursing-assistant-mna-weekend-baylor-incentive?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $23-$28/hr |  | Dec 17 |
 | **$4,500** | [Medication Nursing Assistant (MNA) For Assisted Living](https://nursingjobs.now/jobs/cedar-healthcare-center/medication-nursing-assistant-mna-for-assisted-living?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $24-$27/hr |  | Dec 2 |
-| **$4,000** | [Licensed Nursing Assistant](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-nursing-assistant?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH | up to $28/hr |  | Dec 22 |
+| **$4,000** | [Licensed Nursing Assistant (LNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-nursing-assistant-lna?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH | up to $28/hr |  | Dec 30 |
+| **$4,000** | [Medication Nursing Assistant (MNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/medication-nursing-assistant-mna?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH |  |  | Dec 30 |
 | **up to $4,000** | [Licensed Nursing Assistant (LNA) Evenings (3pm to 11pm) No Weekends](https://nursingjobs.now/jobs/cedar-healthcare-center/licensed-nursing-assistant-lna-evenings-3pm-to-11pm-no-weekends?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $21-$28/hr |  | Dec 17 |
-| **$4,000** | [Licensed Nursing Assistant (LNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-nursing-assistant-lna?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH | up to $28/hr |  | Dec 16 |
-| **$4,000** | [Medication Nursing Assistant (MNA)](https://nursingjobs.now/jobs/greentree-healthcare-management/medication-nursing-assistant-mna?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH |  |  | Dec 16 |
 | **up to $4,000** | [Day Licensed Nursing Assistant](https://nursingjobs.now/jobs/alpine-healthcare-center/day-licensed-nursing-assistant?utm_source=github&utm_medium=bonus-list) | [Alpine Healthcare Center](https://nursingjobs.now/employers/alpine-healthcare-center?utm_source=github&utm_medium=bonus-list) | Keene, NH |  |  | Dec 13 |
 | **up to $4,000** | [Licensed Nursing Assistant (LNA) Weekends](https://nursingjobs.now/jobs/cedar-healthcare-center/licensed-nursing-assistant-lna-weekends?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $21-$28/hr |  | Dec 6 |
 | **up to $4,000** | [Licensed Nursing Assistant (LNA) Overnights (11pm to 7am) No Weekends Required](https://nursingjobs.now/jobs/cedar-healthcare-center/licensed-nursing-assistant-lna-overnights-11pm-to-7am-no-weekends-required?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $21-$28/hr |  | Dec 5 |
@@ -97,12 +96,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $8,000** | [Nurse (7PM - 7:30AM)](https://nursingjobs.now/jobs/alpine-healthcare-center/nurse-7pm-7-30am?utm_source=github&utm_medium=bonus-list) | [Alpine Healthcare Center](https://nursingjobs.now/employers/alpine-healthcare-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $31-$50/hr |  | Dec 18 |
 | **$7,500** | [Registered Nurse, RN. PACU/EP Lab](https://nursingjobs.now/jobs/cheshire-medical-center/registered-nurse-rn-pacu-ep-lab?utm_source=github&utm_medium=bonus-list) | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $40.49-$56.69/hr |  | Dec 24 |
 | **$7,500** | [Registered Nurse, RN. Radiology](https://nursingjobs.now/jobs/cheshire-medical-center/registered-nurse-rn-radiology?utm_source=github&utm_medium=bonus-list) | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $39.92-$55.88/hr |  | Dec 24 |
-| **$7,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Bristol, RI and 2 more |  |  | Dec 26 |
 | **up to $6,000** | [Overnight Nurse (RN or LPN)](https://nursingjobs.now/jobs/birch-healthcare-center/overnight-nurse-rn-or-lpn?utm_source=github&utm_medium=bonus-list) | [Birch Healthcare Center](https://nursingjobs.now/employers/birch-healthcare-center?utm_source=github&utm_medium=bonus-list) | Rochester, NH | $31-$50/hr |  | Dec 17 |
 | **up to $5,500** | [Nurse (RN) Weekend Warrior](https://nursingjobs.now/jobs/cedar-healthcare-center/nurse-rn-weekend-warrior?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $43-$49/hr |  | Dec 6 |
+| **$5,000** | [Registered Nurse (RN) - Labor & Delivery - Exeter Hospital - Full time nights - 36 hours/week](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-labor-delivery-exeter-hospital-full-time-nights-36-hours-week?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 30 |
+| **$5,000** | [Registered Nurses (RNs)](https://nursingjobs.now/jobs/greentree-healthcare-management/registered-nurses-rns?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH | $44-$50/hr |  | Dec 30 |
+| **$5,000** | [RN -Women & Childrens -24hr Nights](https://nursingjobs.now/jobs/mass-general-brigham/rn-women-childrens-24hr-nights?utm_source=github&utm_medium=bonus-list) | [Mass General Brigham](../employers/mass-general-brigham.md) | Dover, NH and 1 more | $38.71-$53.29/hr |  | Dec 30 |
 | **$5,000** | [Registered Nurse (RN) - Labor & Delivery, Full time Nights - Exeter Hospital](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-rn-labor-delivery-full-time-nights-exeter-hospital?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 28 |
-| **$5,000** | [Registered Nurse - Labor & Delivery - Exeter Hospital - Full time Nights](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-labor-delivery-exeter-hospital-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 17 |
-| **$5,000** | [Registered Nurses (RNs)](https://nursingjobs.now/jobs/greentree-healthcare-management/registered-nurses-rns?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Portsmouth, NH | $44-$50/hr |  | Dec 16 |
+| **$5,000** | [Registered Nurse - Labor & Delivery - Exeter Hospital - Full time Nights - 30 hrs/week](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-labor-delivery-exeter-hospital-full-time-nights-30-hrs-week?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 17 |
 | **$5,000** | [OR Registered Nurse - OR - 36 hours night shift - WDH](https://nursingjobs.now/jobs/mass-general-brigham/or-registered-nurse-or-36-hours-night-shift-wdh?utm_source=github&utm_medium=bonus-list) | [Mass General Brigham](../employers/mass-general-brigham.md) | Dover, NH | $38.71-$53.29/hr |  | Dec 16 |
 | **up to $5,000** | [LPN Nurse (Weekend Baylor)](https://nursingjobs.now/jobs/cedar-healthcare-center/lpn-nurse-weekend-baylor?utm_source=github&utm_medium=bonus-list) | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | Portsmouth, NH | $31-$42/hr |  | Dec 13 |
 | **$5,000** | [Registered Nurse - Day Shift](https://nursingjobs.now/jobs/the-mental-health-center-of-greater-manchester/registered-nurse-day-shift?utm_source=github&utm_medium=bonus-list) | [The Mental Health Center of Greater Manchester](https://nursingjobs.now/employers/the-mental-health-center-of-greater-manchester?utm_source=github&utm_medium=bonus-list) | Manchester, NH | $42.75/hr |  | Dec 10 |

@@ -5,13 +5,13 @@ description: "43 open nurse jobs in Alabama with a sign-on bonus, $10,000 in the
 
 # Nurse Sign-On Bonuses in Alabama (2027)
 
-**43 open RN and LPN jobs in Alabama state a sign-on bonus, at 12 employers. The middle bonus is $10,000, and the largest is up to $30,000 (CHS (Community Health Systems)). Updated Dec 30, 2026.**
+**43 open RN and LPN jobs in Alabama state a sign-on bonus, at 10 employers. The middle bonus is $10,000, and the largest is up to $30,000 (CHS (Community Health Systems)). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Alabama, with filters](https://nursingjobs.now/sign-on-bonus-jobs/alabama?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -19,18 +19,16 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 11 | $10,000 | up to $30,000 |
+| [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 12 | $10,000 | up to $30,000 |
 | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | 11 | $10,000 | $10,000 |
 | [UAB Medicine](../employers/uab-medicine.md) | 6 | $12,500 | $20,000 |
 | [Coral Bay at Pensacola](../employers/coral-bay-at-pensacola.md) | 3 | $2,000 | $3,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 3 | $10,000 | $15,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 3 | $3,500 | $5,000 |
 | [Children's of Alabama](https://nursingjobs.now/employers/childrens-of-alabama?utm_source=github&utm_medium=bonus-list) | 2 | $5,000 | $5,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 2 | $12,500 | up to $15,000 |
-| [Charter Senior Living](https://nursingjobs.now/employers/charter-senior-living?utm_source=github&utm_medium=bonus-list) | 1 | $1,000 | $1,000 |
+| [Brookdale Senior Living](../employers/brookdale-senior-living.md) | 1 | $5,000 | $5,000 |
 | [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [ScionHealth](../employers/scionhealth.md) | 1 | $20,000 | $20,000 |
-| [Southeast Health](https://nursingjobs.now/employers/southeast-health?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
-| [UnitedHealth Group](../employers/unitedhealth-group.md) | 1 | $1,000 | $1,000 |
 
 ## Nurse practitioners
 
@@ -43,13 +41,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [HouseCalls - Nurse Practitioner - Crenshaw and Covington Counties-AL](https://nursingjobs.now/jobs/unitedhealth-group/housecalls-nurse-practitioner-crenshaw-and-covington-counties-al?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Andalusia, AL |  |  | Dec 29 |
 | **$10,000** | [Nurse Practitioner or Physician Assistant - Neuro Intensive Care Unit - $10,000 Sign-on Bonus](https://nursingjobs.now/jobs/uab-medicine/nurse-practitioner-or-physician-assistant-neuro-intensive-care-unit-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL |  |  | Dec 1 |
 
-## Nursing assistants
-
-| Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
-|---|---|---|---|---|---|---|
-| **$5,000** | [PCT - Patient Care Technician - Mother Baby Unit - Part Time - AM (932)](https://nursingjobs.now/jobs/uab-medicine/pct-patient-care-technician-mother-baby-unit-part-time-am-932?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL |  |  | Dec 28 |
-| **$2,500** | [TRAVEL CNA Sign on Bonus AL to Upstate NY](https://nursingjobs.now/jobs/pathways-nursing-and-rehabilitation-center/travel-cna-sign-on-bonus-al-to-upstate-ny?utm_source=github&utm_medium=bonus-list) | [Pathways Nursing and Rehabilitation Center](../employers/pathways-nursing-and-rehabilitation-center.md) | Birmingham, AL | $20-$24/hr |  | Nov 16 |
-
 ## Every RN and LPN job with a bonus, the largest first
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
@@ -60,7 +51,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $20,000** | [RN - Registered Nurse WIN - Nights - Up To $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-win-nights-up-to-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL |  |  | Dec 2 |
 | **up to $20,000** | [RN - Registered Nurse WIN - Days - Up To $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-win-days-up-to-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL |  |  | Dec 2 |
 | **$20,000** | [RN Full Time MedSurg 7a Shift](https://nursingjobs.now/jobs/scionhealth/rn-full-time-medsurg-7a-shift?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Selma, AL |  |  | Dec 1 |
-| **up to $15,000** | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ and 36 more |  |  | Dec 28 |
+| **$15,000** | [Registered Nurse (RN) Endoscopy](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-endoscopy?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Las Cruces, NM and 2 more |  |  | Dec 2 |
+| **$10,000** | [RN CV Stepdown Weekend Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-cv-stepdown-weekend-nights?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Birmingham, AL |  | 24 months | Dec 30 |
 | **$10,000** | [Cath Lab RN FT](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/cath-lab-rn-ft?utm_source=github&utm_medium=bonus-list) | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | Montgomery, AL |  |  | Dec 26 |
 | **$10,000** | [ED FT RN 11a-11p](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/ed-ft-rn-11a-11p?utm_source=github&utm_medium=bonus-list) | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | Montgomery, AL |  |  | Dec 26 |
 | **$10,000** | [ED RN FT 7A-7P](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/ed-rn-ft-7a-7p?utm_source=github&utm_medium=bonus-list) | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | Montgomery, AL |  |  | Dec 26 |
@@ -80,10 +72,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN ED - Sign on Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-ed-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Gadsden, AL |  |  | Dec 10 |
 | **$10,000** | [RN Graduate Med Surg NIGHTS](https://nursingjobs.now/jobs/chs-community-health-systems/rn-graduate-med-surg-nights?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Dothan, AL |  |  | Dec 9 |
 | **$10,000** | [Registered Nurse (RN) - Cardiac](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cardiac?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Florence, AL |  |  | Dec 2 |
+| **$5,000** | [RN 7PM-7AM with $5,000 SIGN ON BONUS](https://nursingjobs.now/jobs/brookdale-senior-living/rn-7pm-7am-with-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | Homewood, AL |  |  | Dec 30 |
 | **$5,000** | [Nurse Specialist Behavioral Health Nature Hall Emergency Department $5,000 SIGN ON BONUS](https://nursingjobs.now/jobs/childrens-of-alabama/nurse-specialist-behavioral-health-nature-hall-emergency-department-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Children's of Alabama](https://nursingjobs.now/employers/childrens-of-alabama?utm_source=github&utm_medium=bonus-list) | Birmingham, AL |  |  | Dec 29 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Medical Patient Intervention Unit - Multiple Shifts](https://nursingjobs.now/jobs/uab-medicine/lpn-licensed-practical-nurse-medical-patient-intervention-unit-multiple-shifts?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL | $22.90-$37.25/hr |  | Dec 23 |
 | **$5,000** | [RN NICU Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-nicu-nights?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Birmingham, AL |  | 12 months | Dec 21 |
 | **$5,000** | [RN NICU Weekend Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-nicu-weekend-nights?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Birmingham, AL |  | 12 months | Dec 21 |
+| **$5,000** | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Knoxville, TN and 24 more |  |  | Dec 20 |
 | **$5,000** | [Clinical Supervisor Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/enhabit-home-health-and-hospice/clinical-supervisor-hospice-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Enhabit Home Health & Hospice](https://nursingjobs.now/employers/enhabit-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | Scottsboro, AL and 1 more |  |  | Dec 15 |
 | **$5,000** | [LPN/LVN Mon-Thurs-$5,000 Sign On Bonus](https://nursingjobs.now/jobs/universal-health-services/lpn-lvn-mon-thurs-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Birmingham, AL |  |  | Dec 9 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Acute Care for Elders - PM - $5,000 Sign-on Bonus](https://nursingjobs.now/jobs/uab-medicine/lpn-licensed-practical-nurse-acute-care-for-elders-pm-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [UAB Medicine](../employers/uab-medicine.md) | Birmingham, AL | $22.90-$37.25/hr |  | Dec 9 |
@@ -92,11 +86,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,500** | [REGISTERED NURSE SUPERVISOR - Days (sign on offered)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-supervisor-days-sign-on-offered?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Dothan, AL |  |  | Dec 3 |
 | **$3,500** | [REGISTERED NURSE SUPERVISOR - Nights (sign on offered)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-supervisor-nights-sign-on-offered?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Dothan, AL |  |  | Dec 3 |
 | **$3,000** | [LPN](https://nursingjobs.now/jobs/coral-bay-at-pensacola/lpn?utm_source=github&utm_medium=bonus-list) | [Coral Bay at Pensacola](../employers/coral-bay-at-pensacola.md) | Seminole, AL | $23-$32/hr |  | Dec 16 |
-| **$3,000** | [CMA/LPN - SEH Fairview Clinic (Floor Nurse)](https://nursingjobs.now/jobs/southeast-health/cma-lpn-seh-fairview-clinic-floor-nurse?utm_source=github&utm_medium=bonus-list) | [Southeast Health](https://nursingjobs.now/employers/southeast-health?utm_source=github&utm_medium=bonus-list) | AL |  |  | Nov 16 |
 | **$2,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/coral-bay-at-pensacola/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Coral Bay at Pensacola](../employers/coral-bay-at-pensacola.md) | Baldwin County, AL | $28-$38/hr |  | Dec 13 |
-| **$1,000** | [Licensed Practical Nurse LPN](https://nursingjobs.now/jobs/charter-senior-living/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Charter Senior Living](https://nursingjobs.now/employers/charter-senior-living?utm_source=github&utm_medium=bonus-list) | Owensboro, KY and 6 more | $26-$40/hr |  | Dec 17 |
 | **$1,000** | [Licensed Practical Nurses SIGN ON BONUS](https://nursingjobs.now/jobs/coral-bay-at-pensacola/licensed-practical-nurses-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Coral Bay at Pensacola](../employers/coral-bay-at-pensacola.md) | Baldwin County, AL |  |  | Dec 17 |
-| **$1,000** | [LPN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-home-health?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Flagstaff, AZ and 4 more | $21.14-$44/hr |  | Dec 17 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

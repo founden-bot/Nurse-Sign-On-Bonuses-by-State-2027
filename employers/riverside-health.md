@@ -1,17 +1,17 @@
 ---
 title: "Riverside Health: Nurse Sign-On Bonuses (2027)"
-description: "38 open nursing jobs at Riverside Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "37 open nursing jobs at Riverside Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Riverside Health: Nurse Sign-On Bonuses (2027)
 
-**38 open nursing jobs at Riverside Health state a sign-on bonus: $7,000 in the middle, up to $15,000 at most. Updated Dec 30, 2026.**
+**37 open nursing jobs at Riverside Health state a sign-on bonus: $7,000 in the middle, up to $15,000 at most. Updated Dec 31, 2026.**
 
 In Virginia. [Riverside Health on NursingJobs.Now](https://nursingjobs.now/employers/riverside-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -51,7 +51,6 @@ In Virginia. [Riverside Health on NursingJobs.Now](https://nursingjobs.now/emplo
 | **$3,000** | [Registered Nurse (RN) Supervisor - Part-Time, Evenings - Smithfield - $3,000 Sign-on Bonus Offer](https://nursingjobs.now/jobs/riverside-health/registered-nurse-rn-supervisor-part-time-evenings-smithfield-3-000-sign-on-bonus-offer?utm_source=github&utm_medium=bonus-list) | Smithfield, VA | $38.60-$53.08/hr |  | Dec 9 |
 | **$2,500** | [Licensed Practical Nurse (LPN) - Full-time, Days- $2,500 Sign on Bonus](https://nursingjobs.now/jobs/riverside-health/licensed-practical-nurse-lpn-full-time-days-2-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Smithfield, VA | $28.90-$39.78/hr |  | Dec 10 |
 | **$2,000** | [Certified Nursing Assistant (CNA) - All Statuses, All Shifts - Newport News](https://nursingjobs.now/jobs/riverside-health/certified-nursing-assistant-cna-all-statuses-all-shifts-newport-news?utm_source=github&utm_medium=bonus-list) | Newport News, Virginia | $18.90-$24.60/hr |  | Dec 3 |
-| **up to $2,000** | [Certified Nursing Assistant (CNA) Part-Time, Evenings, Days](https://nursingjobs.now/jobs/riverside-health/certified-nursing-assistant-cna-part-time-evenings-days?utm_source=github&utm_medium=bonus-list) | Saluda, Virginia | $18.90-$24.60/hr |  | Nov 16 |
 | **$1,500** | [Certified Nursing Assistant (CNA) - Part-time - Long-term Care, Williamsburg](https://nursingjobs.now/jobs/riverside-health/certified-nursing-assistant-cna-part-time-long-term-care-williamsburg?utm_source=github&utm_medium=bonus-list) | Williamsburg, Virginia | $18.90-$24.60/hr |  | Nov 24 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

@@ -5,20 +5,20 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 
 # Oncology nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**83 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 30, 2026.**
+**83 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
 
 [Oncology nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/oncology-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 5 | $15,000 | $15,000 |
-| [Providence](../employers/providence.md) | 5 | $10,000 | $15,000 |
+| [Providence](../employers/providence.md) | 5 | $10,000 | up to $15,000 |
 | [Sanford Health](../employers/sanford-health.md) | 5 | $15,000 | $40,000 |
 | [Avera Health](../employers/avera-health.md) | 4 | $5,000 | $20,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 4 | $12,500 | up to $12,500 |
@@ -35,17 +35,17 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | [MUSC Health](../employers/musc-health.md) | 2 | $2,000 | $2,000 |
 | [MultiCare Health System](../employers/multicare-health-system.md) | 2 | $15,000 | $20,000 |
 | [Phelps Health](../employers/phelps-health.md) | 2 | $30,000 | up to $30,000 |
-| [Scripps Health](../employers/scripps-health.md) | 2 | $7,000 | up to $7,000 |
 | [Sentara Health](../employers/sentara-health.md) | 2 | $22,500 | up to $25,000 |
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 2 | $15,000 | $20,000 |
+| [UPMC](../employers/upmc.md) | 2 | $20,000 | $20,000 |
 | [University Hospitals](../employers/university-hospitals.md) | 2 | $5,500 | $8,000 |
 | [AtlantiCare](https://nursingjobs.now/employers/atlanticare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 1 | $15,000 | $15,000 |
 | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 1 | $15,000 | $15,000 |
-| [Bon Secours](../employers/bon-secours.md) | 1 | $15,000 | up to $15,000 |
 | [CentraCare](../employers/centracare.md) | 1 | $3,500 | $3,500 |
 | [Champlain Valley Physicians Hospital](../employers/champlain-valley-physicians-hospital.md) | 1 | $10,000 | $10,000 |
-| [City of Hope](../employers/city-of-hope.md) | 1 | $10,000 | $10,000 |
+| [ChristianaCare](../employers/christianacare.md) | 1 | $10,000 | $10,000 |
+| [City of Hope](https://nursingjobs.now/employers/city-of-hope?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [CoxHealth](../employers/coxhealth.md) | 1 | $4,000 | up to $4,000 |
 | [FMOL Health](../employers/fmol-health.md) | 1 | $10,000 | $10,000 |
 | [Guthrie](../employers/guthrie.md) | 1 | $50,000 | up to $50,000 |
@@ -56,7 +56,7 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | [Mount Sinai Medical Center (Miami Beach)](https://nursingjobs.now/employers/mount-sinai-medical-center-miami?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | up to $20,000 |
 | [Munson Healthcare](../employers/munson-healthcare.md) | 1 | $36,000 | up to $36,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 1 | $10,000 | $10,000 |
-| [Tanner Health](../employers/tanner-health.md) | 1 | $20,000 | $20,000 |
+| [Scripps Health](../employers/scripps-health.md) | 1 | $7,000 | up to $7,000 |
 
 ## The jobs, the largest bonus first
 
@@ -74,6 +74,7 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **up to $25,000** | [Registered Nurse - MT5 Oncology / 0.7 FTE / Day Rotational](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-mt5-oncology-0-7-fte-day-rotational?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $25,000** | [Registered Nurse - Oncology](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-oncology?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
 | **up to $25,000** | [Registered Nurse - Oncology - MT5](https://nursingjobs.now/jobs/united-health-services-new-york/registered-nurse-oncology-mt5?utm_source=github&utm_medium=bonus-list) | [United Health Services (New York)](../employers/united-health-services-new-york.md) | Johnson City, NY | $41.72-$62.58/hr |  | Dec 9 |
+| **$20,000** | [Registered Nurse - Medical Oncology](https://nursingjobs.now/jobs/upmc/registered-nurse-medical-oncology?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $40-$49.66/hr |  | Dec 30 |
 | **$20,000** | [Registered Nurse Oncology FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-oncology-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO and 1 more | $34.60-$59.83/hr |  | Dec 23 |
 | **$20,000** | [Registered Nurse Clinical Nurse Lead Oncology Unit - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-clinical-nurse-lead-oncology-unit-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Oncology/Medicine](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-oncology-medicine?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
@@ -89,6 +90,7 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$20,000** | [Registered Nurse - Surgical Oncology (4 Main)](https://nursingjobs.now/jobs/upmc/registered-nurse-surgical-oncology-4-main?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 27 |
 | **$20,000** | [RN 7A Oncology Weekends nights no new graduates](https://nursingjobs.now/jobs/mercy/rn-7a-oncology-weekends-nights-no-new-graduates?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Springfield, MO |  |  | Nov 19 |
 | **$20,000** | [Registered Nurse Oncology 7A- no graduate nurses](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-7a-no-graduate-nurses?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Springfield, MO |  |  | Nov 17 |
+| **up to $15,000** | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Spokane, WA and 2 more | $42.72-$93.51/hr |  | Dec 30 |
 | **up to $15,000** | [Registered Nurse, $15000 Bonus, Bone Marrow Transplant, FT, 07A-7:30P, RN-Sub-Specialty/Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-15000-bonus-bone-marrow-transplant-ft-07a-7-30p-rn-sub-specialty?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Dec 28 |
 | **up to $15,000** | [Registered Nurse, GU Surgical Oncology WCI, $15000 Bonus, FT, 8A-4:30P, RN-Specialty/Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-gu-surgical-oncology-wci-15000-bonus-ft-8a-4-30p-rn-specialty-non?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Dec 17 |
 | **$15,000** | [JR-24895 RN - Specialty II - Hematology Oncology - FT - Nights - $15K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/jr-24895-rn-specialty-ii-hematology-oncology-ft-nights-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Pembroke Pines, FL |  |  | Dec 16 |
@@ -104,11 +106,11 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$15,000** | [RN Specialty II - General Oncology - FT - Days - $15K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-general-oncology-ft-days-15k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Hollywood, FL |  |  | Nov 19 |
 | **$15,000** | [RN Specialty II - Oncology - FT - Nights - $15K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-oncology-ft-nights-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | Pembroke Pines, FL |  |  | Nov 19 |
 | **$15,000** | [RN Med Oncology Nights 15K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-oncology-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Grapevine, TX |  |  | Nov 18 |
-| **up to $15,000** | [Registered Nurse (RN) - 6E Oncology Unit - St. Mary's Hospital](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-6e-oncology-unit-st-mary-s-hospital?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Richmond, VA | $34.33-$54.93/hr |  | Nov 16 |
 | **up to $12,500** | [Staff Nurse - Holden Comprehensive Cancer Center (Clinic Intake) (90%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-holden-comprehensive-cancer-center-clinic-intake-90?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Stem Cell Transplant & Cellular Therapies Unit (3JCP) Day/Night Rotating Shifts 50% - 90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-stem-cell-transplant-cellular-therapies-unit-3jcp-day-night-rotating-shifts?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Weekend Option - Staff Nurse - Stem Cell Transplant & Cellular Therapies Unit (3JCP) Weekend Option Day Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/weekend-option-staff-nurse-stem-cell-transplant-cellular-therapies-unit-3jcp-weekend?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Stem Cell Transplant & Cellular Therapies Unit (3JCP) Night Shifts 50% - 90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-stem-cell-transplant-cellular-therapies-unit-3jcp-night-shifts-50-90?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 20 |
+| **$10,000** | [Registered Nurse (RN) - Oncology - Night Shift - Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-oncology-night-shift-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 30 |
 | **$10,000** | [Registered Nurse - R5 Oncology](https://nursingjobs.now/jobs/champlain-valley-physicians-hospital/registered-nurse-r5-oncology?utm_source=github&utm_medium=bonus-list) | [Champlain Valley Physicians Hospital](../employers/champlain-valley-physicians-hospital.md) | Plattsburgh, NY | $39.46-$58.40/hr |  | Dec 22 |
 | **$10,000** | [Registered Nurse Oncology Days](https://nursingjobs.now/jobs/adventhealth/registered-nurse-oncology-days?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Ocala, FL | $31.85-$52.76/hr |  | Dec 21 |
 | **up to $10,000** | [RN or Graduate Nurse Resident - Oncology (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-oncology-ft-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Cape Girardeau, MO |  |  | Dec 21 |
@@ -123,7 +125,7 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$10,000** | [Registered Nurse - Inpatient Oncology Unit - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-inpatient-oncology-unit-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 8 |
 | **$10,000** | [RN Registered Nurse - Cancer Institute Inpatient Unit](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-cancer-institute-inpatient-unit?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Hershey, PA |  |  | Dec 7 |
 | **$10,000** | [Registered Nurse - Surgical Oncology Clinic - 8-Hour Days - $10,000 Hiring Incentive!!\*\*](https://nursingjobs.now/jobs/cedars-sinai/registered-nurse-surgical-oncology-clinic-8-hour-days-10-000-hiring-incentive?utm_source=github&utm_medium=bonus-list) | [Cedars-Sinai](../employers/cedars-sinai.md) | Los Angeles, CA | $60.16-$96.26/hr |  | Dec 4 |
-| **$10,000** | [Registered Nurse, Stem Cell FT Days $10k Sign-On Bonus](https://nursingjobs.now/jobs/city-of-hope/registered-nurse-stem-cell-ft-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [City of Hope](../employers/city-of-hope.md) | Newnan, GA |  |  | Dec 2 |
+| **$10,000** | [Registered Nurse, Stem Cell FT Days $10k Sign-On Bonus](https://nursingjobs.now/jobs/city-of-hope/registered-nurse-stem-cell-ft-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [City of Hope](https://nursingjobs.now/employers/city-of-hope?utm_source=github&utm_medium=bonus-list) | Newnan, GA |  |  | Dec 2 |
 | **up to $10,000** | [Acute Care RN - Oncology](https://nursingjobs.now/jobs/providence/acute-care-rn-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Nov 30 |
 | **up to $10,000** | [Registered Nurse - 2W Oncology-Med](https://nursingjobs.now/jobs/aspirus/registered-nurse-2w-oncology-med?utm_source=github&utm_medium=bonus-list) | [Aspirus Health](../employers/aspirus.md) | Duluth, MN | $45.02-$68.87/hr |  | Nov 25 |
 | **up to $10,000** | [Grad Nurse Oncology](https://nursingjobs.now/jobs/corewell-health/grad-nurse-oncology?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI |  |  | Nov 20 |
@@ -132,9 +134,7 @@ description: "83 open Oncology nurse jobs with a sign-on bonus, $15,000 in the m
 | **$8,000** | [Registered Nurse (RN)- Resource Inpatient Oncology- Night Shift](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-rn-resource-inpatient-oncology-night-shift?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 1 |
 | **$7,500** | [Registered Nurse - Oncology](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-oncology?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Detroit, MI |  |  | Dec 8 |
 | **up to $7,000** | [RN - Medical Oncology - La Jolla - Full Time - Nights](https://nursingjobs.now/jobs/scripps-health/rn-medical-oncology-la-jolla-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Scripps Health](../employers/scripps-health.md) | San Diego, CA | $65-$92/hr |  | Dec 24 |
-| **up to $7,000** | [RN - Surgical Oncology Acute 2 West - Encinitas - Nights](https://nursingjobs.now/jobs/scripps-health/rn-surgical-oncology-acute-2-west-encinitas-nights?utm_source=github&utm_medium=bonus-list) | [Scripps Health](../employers/scripps-health.md) | Encinitas, CA | $65-$92/hr |  | Dec 7 |
 | **$6,000** | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR | $57.90-$84.50/hr |  | Dec 30 |
-| **$6,000** | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR and 2 more | $42.72-$93.51/hr |  | Dec 9 |
 | **$5,000** | [Registered Nurse - Full Time - Medical Oncology Clinic - Egg Harbor Twp / Cape May Court House - $5,000 Sign On Bonus](https://nursingjobs.now/jobs/atlanticare/registered-nurse-full-time-medical-oncology-clinic-egg-harbor-twp-cape-may-court-house-5?utm_source=github&utm_medium=bonus-list) | [AtlantiCare](https://nursingjobs.now/employers/atlanticare?utm_source=github&utm_medium=bonus-list) | Egg Harbor Township, NJ and 1 more | $41.50-$61/hr |  | Dec 17 |
 | **$5,000** | [RN - Cancer Center](https://nursingjobs.now/jobs/lmh-health/rn-cancer-center?utm_source=github&utm_medium=bonus-list) | [LMH Health](https://nursingjobs.now/employers/lmh-health?utm_source=github&utm_medium=bonus-list) | Lawrence, KS |  |  | Dec 9 |
 | **up to $5,000** | [Registered Nurse (RN) / Oncology - Chemo](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-oncology-chemo?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Yankton, SD | $31.50-$47.25/hr |  | Dec 7 |

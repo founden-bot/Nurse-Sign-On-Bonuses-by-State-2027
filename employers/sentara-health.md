@@ -1,17 +1,17 @@
 ---
 title: "Sentara Health: Nurse Sign-On Bonuses (2027)"
-description: "121 open nursing jobs at Sentara Health with a sign-on bonus, up to $90,000. Updated every day."
+description: "123 open nursing jobs at Sentara Health with a sign-on bonus, up to $90,000. Updated every day."
 ---
 
 # Sentara Health: Nurse Sign-On Bonuses (2027)
 
-**121 open nursing jobs at Sentara Health state a sign-on bonus: $20,000 in the middle, $90,000 at most. Updated Dec 30, 2026.**
+**123 open nursing jobs at Sentara Health state a sign-on bonus: $20,000 in the middle, $90,000 at most. Updated Dec 31, 2026.**
 
 In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursingjobs.now/employers/sentara-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -21,6 +21,9 @@ In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursing
 | **up to $30,000** | [Registered Nurse (RN) - Cardiac Catheterization Lab](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-cardiac-catheterization-lab?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 10 |
 | **up to $30,000** | [Registered Nurse (RN) - Electrophysiology (EP) Lab](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-electrophysiology-ep-lab?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 2 |
 | **up to $25,000** | [Registered Nurse (RN)- Inpatient Oncology](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
+| **up to $20,000** | [Registered Nurse, Emergency Department - Level 1 Trauma Center](https://nursingjobs.now/jobs/sentara-health/registered-nurse-emergency-department-level-1-trauma-center?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 30 |
+| **up to $20,000** | [Registered Nurse - Level 1 Emergency Department Trauma Center](https://nursingjobs.now/jobs/sentara-health/registered-nurse-level-1-emergency-department-trauma-center?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 30 |
+| **$20,000** | [Registered Nurse (RN) - Emergency Department (ED)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $41.93-$61.01/hr |  | Dec 30 |
 | **up to $20,000** | [Registered Nurse Unit Coordinator - Intensive Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-unit-coordinator-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA and 2 more | $47.42-$68.63/hr |  | Dec 29 |
 | **up to $20,000** | [Registered Nurse (RN) - Cardiac/Medicine](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-cardiac-medicine?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 28 |
 | **$20,000** | [Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 3 more | $41.93-$61.01/hr |  | Dec 28 |
@@ -30,22 +33,22 @@ In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursing
 | **$20,000** | [Registered Nurse (RN) - Emergency Department - FT](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-emergency-department-ft?utm_source=github&utm_medium=bonus-list) | Woodridge, VA | $41.93-$61.01/hr |  | Dec 22 |
 | **$20,000** | [Registered Nurse - Intensive Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 2 more | $41.93-$61.01/hr |  | Dec 18 |
 | **up to $20,000** | [Registered Nurse - Cardiovascular Surgical Intensive Care Unit (CSICU)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-cardiovascular-surgical-intensive-care-unit-csicu?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
-| **$20,000** | [Registered Nurse (RN) - Emergency Department (ED)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $41.93-$61.01/hr |  | Dec 17 |
 | **$20,000** | [Inpatient Case Manager/ Registered Nurse (RN)](https://nursingjobs.now/jobs/sentara-health/inpatient-case-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $89,544-$136,469/yr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse - Intermediate Care/Step Down Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-intermediate-care-step-down-unit?utm_source=github&utm_medium=bonus-list) | Elizabeth City, NC | $36-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Cardiac Care](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-cardiac-care?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Step Down Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-step-down-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Cardiac ICU (CICU)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-cardiac-icu-cicu?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Cardiac Stepdown (IMCU)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-cardiac-stepdown-imcu?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
+| **up to $20,000** | [Registered Nurse (RN) - Intensive Care](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intensive-care?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Intermediate Cardiac Care](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intermediate-cardiac-care?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Intermediate Care Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-intermediate-care-unit?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $36-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Oncology/Medicine](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-oncology-medicine?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Ortho Joint/Spine](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-ortho-joint-spine?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
+| **up to $20,000** | [Registered Nurse (RN) - Resource Pool](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-resource-pool?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse (RN) - Surgery/Medicine](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-surgery-medicine?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Direct Care Registered Nurse, Emergency Room](https://nursingjobs.now/jobs/sentara-health/direct-care-registered-nurse-emergency-room?utm_source=github&utm_medium=bonus-list) | Woodridge, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Emergency Department (ED) - Registered Nurse (RN)](https://nursingjobs.now/jobs/sentara-health/emergency-department-ed-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **$20,000** | [FT Night RN Unit Coordinator/ Medicine Unit 1-C3](https://nursingjobs.now/jobs/sentara-health/ft-night-rn-unit-coordinator-medicine-unit-1-c3?utm_source=github&utm_medium=bonus-list) | Charlottesville, VA | $47.42-$68.63/hr |  | Dec 17 |
-| **$20,000** | [Inpatient Case Manager/ Registered Nurse (RN)- Full Time Weekend Dayshift](https://nursingjobs.now/jobs/sentara-health/inpatient-case-manager-registered-nurse-rn-full-time-weekend-dayshift?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $89,544-$136,469/yr |  | Dec 17 |
 | **$20,000** | [Registered Nurse - Float Pool - Day Shift](https://nursingjobs.now/jobs/sentara-health/registered-nurse-float-pool-day-shift?utm_source=github&utm_medium=bonus-list) | Charlottesville, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse, General Med Surg](https://nursingjobs.now/jobs/sentara-health/registered-nurse-general-med-surg?utm_source=github&utm_medium=bonus-list) | Hampton, VA | $41.93-$61.01/hr |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse - Observation/Surgical Short Stay - FT Nights](https://nursingjobs.now/jobs/sentara-health/registered-nurse-observation-surgical-short-stay-ft-nights?utm_source=github&utm_medium=bonus-list) | Charlottesville, VA | $41.93-$61.01/hr |  | Dec 17 |
@@ -86,7 +89,6 @@ In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursing
 | **up to $20,000** | [Registered Nurse, Surgery Unit, Multiple Positions](https://nursingjobs.now/jobs/sentara-health/registered-nurse-surgery-unit-multiple-positions?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Nov 18 |
 | **up to $15,000** | [Registered Nurse (RN) - Stepdown Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-stepdown-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 29 |
 | **up to $15,000** | [Direct Care RN - Medicine Unit](https://nursingjobs.now/jobs/sentara-health/direct-care-rn-medicine-unit?utm_source=github&utm_medium=bonus-list) | Woodridge, VA | $36-$61.01/hr |  | Dec 24 |
-| **$15,000** | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/sentara-health/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $41.93-$61.01/hr |  | Dec 23 |
 | **up to $15,000** | [RN Supervisor, Cardiac Operating room](https://nursingjobs.now/jobs/sentara-health/rn-supervisor-cardiac-operating-room?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $104,416-$154,357/yr |  | Dec 22 |
 | **up to $15,000** | [Registered Nurse - Cardiac Rehab](https://nursingjobs.now/jobs/sentara-health/registered-nurse-cardiac-rehab?utm_source=github&utm_medium=bonus-list) | Elizabeth City, NC | $41.93-$61.01/hr |  | Dec 17 |
 | **$15,000** | [Registered Nurse Emergency Department](https://nursingjobs.now/jobs/sentara-health/registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | Norfolk, VA and 1 more | $41.93-$61.01/hr |  | Dec 17 |
@@ -114,19 +116,20 @@ In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursing
 | **up to $10,000** | [Registered Nurse (RN) Physician Practice](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-physician-practice?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $38.01-$55.42/hr |  | Nov 30 |
 | **up to $10,000** | [Registered Nurse (RN) - Med/Surg Resource Pool - (Part-Time)](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-med-surg-resource-pool-part-time?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $41.93-$61.01/hr |  | Nov 24 |
 | **$10,000** | [Registered Nurse Practice Coordinator- Cardiology](https://nursingjobs.now/jobs/sentara-health/registered-nurse-practice-coordinator-cardiology?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $98,634-$142,750/yr |  | Nov 19 |
+| **up to $8,000** | [Licensed Practical Nurse - Resource Pool](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-resource-pool?utm_source=github&utm_medium=bonus-list) | Harrisonburg, VA and 1 more | $28.57-$43.04/hr |  | Dec 30 |
+| **up to $8,000** | [Licensed Practical Nurse - Telemetry and Med-Surgical](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-telemetry-and-med-surgical?utm_source=github&utm_medium=bonus-list) | Harrisonburg, VA | $28.57-$43.04/hr |  | Dec 30 |
 | **up to $8,000** | [LPN - Neuro IMC Unit](https://nursingjobs.now/jobs/sentara-health/lpn-neuro-imc-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $28.57-$43.04/hr |  | Dec 29 |
 | **$8,000** | [Licensed Practical Nurse (LPN) - Inpatient Rehab Unit](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn-inpatient-rehab-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $28.57-$43.04/hr |  | Dec 28 |
 | **$8,000** | [Licensed Practical Nurse (LPN) - Inpatient Rehabilitation Unit](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn-inpatient-rehabilitation-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $28.57-$43.04/hr |  | Dec 28 |
 | **$8,000** | [LPN- Family Medicine Elizabeth City](https://nursingjobs.now/jobs/sentara-health/lpn-family-medicine-elizabeth-city?utm_source=github&utm_medium=bonus-list) | Elizabeth City, NC | $26.10-$38.70/hr |  | Dec 21 |
 | **up to $8,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $28.57-$43.04/hr |  | Dec 18 |
-| **up to $8,000** | [Licensed Practical Nurse - Resource Pool](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-resource-pool?utm_source=github&utm_medium=bonus-list) | Woodridge, VA | $28.57-$43.04/hr |  | Dec 18 |
 | **up to $8,000** | [License Practical Nurse (LPN)](https://nursingjobs.now/jobs/sentara-health/license-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $26.10-$38.70/hr |  | Dec 17 |
 | **up to $8,000** | [Licensed Practical Nurse (LPN) - Emergency Department (ED)](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn-emergency-department-ed?utm_source=github&utm_medium=bonus-list) | Norfolk, VA and 1 more | $28.57-$43.04/hr |  | Dec 10 |
 | **up to $8,000** | [Licensed Practice Nurse](https://nursingjobs.now/jobs/sentara-health/licensed-practice-nurse?utm_source=github&utm_medium=bonus-list) | Harrisonburg, VA | $26.10-$38.70/hr |  | Dec 7 |
 | **$8,000** | [Licensed Practical Nurse (LPN) Cardiac Cath/IR Holding](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn-cardiac-cath-ir-holding?utm_source=github&utm_medium=bonus-list) | Williamsburg, VA | $28.57-$43.04/hr |  | Dec 3 |
 | **$8,000** | [Licensed Practical Nurse (LPN) - Emergency Department](https://nursingjobs.now/jobs/sentara-health/licensed-practical-nurse-lpn-emergency-department?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA and 1 more | $28.57-$43.04/hr |  | Dec 2 |
 | **up to $8,000** | [License Practical Nurse (LPN) Physician Practice](https://nursingjobs.now/jobs/sentara-health/license-practical-nurse-lpn-physician-practice?utm_source=github&utm_medium=bonus-list) | Virginia Beach, VA | $26.10-$38.70/hr |  | Nov 18 |
-| **$8,000** | [LPN - Full Time Float Nurse](https://nursingjobs.now/jobs/sentara-health/lpn-full-time-float-nurse?utm_source=github&utm_medium=bonus-list) | Nathalie, VA | $26.10-$38.70/hr |  | Nov 18 |
+| **$8,000** | [LPN - Full Time Float Nurse](https://nursingjobs.now/jobs/sentara-health/lpn-full-time-float-nurse?utm_source=github&utm_medium=bonus-list) | Nathalie, VA | $28.57-$43.04/hr |  | Nov 18 |
 | **$7,500** | [Registered Nurse (RN)- Short Stay Observation Unit](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-short-stay-observation-unit?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 23 |
 | **$7,500** | [Registered Nurse (RN) - Med / Surg Observation](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-med-surg-observation?utm_source=github&utm_medium=bonus-list) | Norfolk, VA and 1 more | $41.93-$61.01/hr |  | Dec 16 |
 | **$7,500** | [Registered Nurse (RN) - Med Surg / Specialties](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-med-surg-specialties?utm_source=github&utm_medium=bonus-list) | Norfolk, VA | $41.93-$61.01/hr |  | Dec 14 |
@@ -135,7 +138,6 @@ In North Carolina, Virginia. [Sentara Health on NursingJobs.Now](https://nursing
 | **up to $7,500** | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/sentara-health/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=bonus-list) | Harrisonburg, VA | $41.93-$61.01/hr |  | Dec 1 |
 | **$7,500** | [IV Therapy Registered Nurse - Part-time](https://nursingjobs.now/jobs/sentara-health/iv-therapy-registered-nurse-part-time?utm_source=github&utm_medium=bonus-list) | Hampton, VA | $41.93-$61.01/hr |  | Nov 30 |
 | **$7,500** | [Registered Nurse, Adult Health Rotation Program (AHEART Nurse) New Grad Only](https://nursingjobs.now/jobs/sentara-health/registered-nurse-adult-health-rotation-program-aheart-nurse-new-grad-only?utm_source=github&utm_medium=bonus-list) | Hampton, VA | $36/hr |  | Nov 17 |
-| **up to $7,500** | [Registered Nurse - Level 2 Nursery/Mother-Baby](https://nursingjobs.now/jobs/sentara-health/registered-nurse-level-2-nursery-mother-baby?utm_source=github&utm_medium=bonus-list) | Harrisonburg, VA | $41.93-$61.01/hr |  | Nov 16 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

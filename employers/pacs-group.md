@@ -5,13 +5,13 @@ description: "28 open nursing jobs at PACS Group with a sign-on bonus, up to $12
 
 # PACS Group: Nurse Sign-On Bonuses (2027)
 
-**28 open nursing jobs at PACS Group state a sign-on bonus: $5,000 in the middle, $12,000 at most. Updated Dec 30, 2026.**
+**28 open nursing jobs at PACS Group state a sign-on bonus: $5,000 in the middle, $12,000 at most. Updated Dec 31, 2026.**
 
 In California, Idaho, Ohio, South Carolina, Texas. [PACS Group on NursingJobs.Now](https://nursingjobs.now/employers/pacs-group?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ In California, Idaho, Ohio, South Carolina, Texas. [PACS Group on NursingJobs.No
 | **$6,500** | [Rn Full Time Day Shift $6,500 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/rn-full-time-day-shift-6-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Hillsboro, OH |  |  | Dec 29 |
 | **$6,500** | [Weekend Warrior Registered Nurse (RN) $6,500 Sign on Bonus](https://nursingjobs.now/jobs/pacs-group/weekend-warrior-registered-nurse-rn-6-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Hillsboro, OH |  |  | Dec 10 |
 | **$6,500** | [Full-Time Night Shift Registered Nurse (RN) $6,500 Sign on Bonus avalible](https://nursingjobs.now/jobs/pacs-group/full-time-night-shift-registered-nurse-rn-6-500-sign-on-bonus-avalible?utm_source=github&utm_medium=bonus-list) | Hillsboro, OH |  |  | Dec 9 |
-| **$6,000** | [LPN -All Shifts / $6,000 SIGN-ON BONUS!](https://nursingjobs.now/jobs/pacs-group/lpn-all-shifts-6-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Dublin, OH |  |  | Nov 16 |
+| **$5,000** | [CNA - Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/cna-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | San Antonio, TX |  |  | Dec 30 |
 | **$5,000** | [LPN Full Time Day Shift $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/lpn-full-time-day-shift-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Hillsboro, OH |  |  | Dec 29 |
 | **$5,000** | [LPN Nights $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/lpn-nights-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Orangeburg, SC | $31-$35/hr |  | Dec 29 |
 | **$5,000** | [RN Unit manager/Infection Control- $5,000 Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/rn-unit-manager-infection-control-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Union, SC | $85,000/yr |  | Dec 22 |

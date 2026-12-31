@@ -1,17 +1,17 @@
 ---
 title: "Clinic RN Sign-On Bonus Jobs by Hospital (2027)"
-description: "104 open Clinic RN jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Clinic RN Sign-On Bonus Jobs by Hospital (2027)
 
-**104 open jobs state a sign-on bonus, at 35 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 30, 2026.**
+**103 open jobs state a sign-on bonus, at 34 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 31, 2026.**
 
 [Clinic RN jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/ambulatory-care-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -45,7 +45,6 @@ description: "104 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | 1 | $5,000 | up to $5,000 |
 | [ScionHealth](../employers/scionhealth.md) | 1 | $10,000 | $10,000 |
-| [Sheridan Memorial Hospital](https://nursingjobs.now/employers/sheridan-memorial-hospital?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [TriHealth](../employers/trihealth.md) | 1 | $5,000 | $5,000 |
 | [Trinity Health](../employers/trinity-health.md) | 1 | $10,000 | $10,000 |
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 1 | $10,000 | $10,000 |
@@ -159,7 +158,6 @@ description: "104 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **$2,500** | [Clinic Nurse - Part Time - General Cardiology](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-part-time-general-cardiology?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 9 |
 | **$2,500** | [Registered Nurse RN Villagreen Primary Care Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-villagreen-primary-care-clinic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Rockford, IL | $37.60-$48.71/hr | 24 months | Dec 2 |
 | **up to $2,500** | [Registered Nurse (RN) / Family Medicine Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Yankton, SD | $29.50-$44.25/hr |  | Nov 23 |
-| **$2,500** | [Clinic RN - $2,500 Sign-on Bonus](https://nursingjobs.now/jobs/sheridan-memorial-hospital/clinic-rn-2-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Sheridan Memorial Hospital](https://nursingjobs.now/employers/sheridan-memorial-hospital?utm_source=github&utm_medium=bonus-list) | Sheridan, WY |  |  | Nov 16 |
 | **$1,500** | [RN-Outpatient Services- $1500 Sign On Bonus](https://nursingjobs.now/jobs/universal-health-services/rn-outpatient-services-1500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Atlanta, GA |  |  | Dec 4 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

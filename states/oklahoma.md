@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Oklahoma (2027)"
-description: "54 open nurse jobs in Oklahoma with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
+description: "53 open nurse jobs in Oklahoma with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Oklahoma (2027)
 
-**54 open RN and LPN jobs in Oklahoma state a sign-on bonus, at 9 employers. The middle bonus is $15,000, and the largest is up to $25,000 (CHS (Community Health Systems)). Updated Dec 30, 2026.**
+**53 open RN and LPN jobs in Oklahoma state a sign-on bonus, at 10 employers. The middle bonus is $15,000, and the largest is up to $25,000 (CHS (Community Health Systems)). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Oklahoma, with filters](https://nursingjobs.now/sign-on-bonus-jobs/oklahoma?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
@@ -19,14 +19,15 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Mercy](../employers/mercy.md) | 23 | $10,000 | up to $20,000 |
+| [Mercy](../employers/mercy.md) | 24 | $12,500 | up to $20,000 |
 | [INTEGRIS Health](../employers/integris-health.md) | 16 | $20,000 | up to $20,000 |
-| [Ascension](../employers/ascension.md) | 5 | $10,000 | up to $15,000 |
-| [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 3 | $25,000 | up to $25,000 |
+| [Ascension](../employers/ascension.md) | 3 | $10,000 | up to $15,000 |
 | [Ardent Health](../employers/ardent-health.md) | 2 | $15,000 | up to $15,000 |
+| [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 2 | $25,000 | up to $25,000 |
 | [Oklahoma Surgical Hospital](https://nursingjobs.now/employers/oklahoma-surgical-hospital?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
 | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 1 | $5,000 | $5,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 1 | $6,500 | $6,500 |
 
 ## Nurse practitioners
@@ -40,19 +41,20 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$1,000** | [Nurse Technician - Cardiac Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-cardiac-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 30 |
+| **$1,000** | [Nurse Technician - Intensive Care Unit](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 30 |
+| **$1,000** | [Nurse Technician - Med Surg Telemetry](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-med-surg-telemetry?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 30 |
+| **$1,000** | [Nurse Technician - Senior Behavioral](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-senior-behavioral?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | OK |  |  | Dec 30 |
+| **$1,000** | [Nurse Technician - Med Surg](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-med-surg?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Muskogee, OK |  |  | Dec 29 |
 | **$1,000** | [Nurse Technician - Antepartum/High Risk OB](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-antepartum-high-risk-ob?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 28 |
 | **$1,000** | [Nurse Technician - ER](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-er?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK and 1 more |  |  | Dec 28 |
 | **$1,000** | [Nurse Technician - Medical Continuous Visual Observation](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-medical-continuous-visual-observation?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 28 |
-| **$1,000** | [Nurse Technician - Intensive Care Unit](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-intensive-care-unit?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 23 |
 | **$1,000** | [Nurse Technician - Ortho/Neuro Trauma and Surgery](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-ortho-neuro-trauma-and-surgery?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 23 |
 | **$1,000** | [Nurse Technician - Cardiac Telemetry](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-cardiac-telemetry?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 22 |
 | **$1,000** | [Nurse Technician - Critical Care Float Pool](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-critical-care-float-pool?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 22 |
 | **$1,000** | [Nurse Technician - Oncology In-Patient Hospice](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-oncology-in-patient-hospice?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 22 |
 | **$1,000** | [Nurse Technician - Surgery Trauma Urology](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-surgery-trauma-urology?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 22 |
 | **$1,000** | [Nurse Technician - Cardiovascular ICU](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-cardiovascular-icu?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 21 |
-| **$1,000** | [Nurse Technician - Med Surg Telemetry](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-med-surg-telemetry?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 21 |
-| **$1,000** | [Nurse Technician - Cardiac Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-cardiac-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 17 |
-| **$1,000** | [Nurse Technician - General Surgery Trauma](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-general-surgery-trauma?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 17 |
 | **$1,000** | [Nurse Technician - Medical ICU](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-medical-icu?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 17 |
 | **$1,000** | [Nurse Technician - Cardiac Telemetry Heart Failure](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-cardiac-telemetry-heart-failure?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 15 |
 | **$1,000** | [Nurse Technician - Progressive Care Unit](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 15 |
@@ -62,7 +64,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$1,000** | [Nurse Technician - Medical Renal](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-medical-renal?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 3 |
 | **$1,000** | [Nurse Technician - Medical Pulmonary ICU](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-medical-pulmonary-icu?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Dec 1 |
 | **$1,000** | [Nurse Technician - Inpatient Rehab](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-inpatient-rehab?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Muskogee, OK |  |  | Nov 17 |
-| **$1,000** | [Nurse Technician - Senior Services](https://nursingjobs.now/jobs/saint-francis-health-system/nurse-technician-senior-services?utm_source=github&utm_medium=bonus-list) | [Saint Francis Health System](../employers/saint-francis-health-system.md) | Tulsa, OK |  |  | Nov 16 |
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -88,6 +89,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $20,000** | [Registered Nurse/Cardiac - Surgical IMC](https://nursingjobs.now/jobs/integris-health/registered-nurse-cardiac-surgical-imc?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | Oklahoma City, OK |  |  | Nov 19 |
 | **up to $20,000** | [RN - Stroke/Bariatric IMC Step Down](https://nursingjobs.now/jobs/integris-health/rn-stroke-bariatric-imc-step-down?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | OK and 1 more |  |  | Nov 17 |
 | **up to $15,000** | [Registered Nurse / Oncology Med Surg](https://nursingjobs.now/jobs/integris-health/registered-nurse-oncology-med-surg?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | Oklahoma City, OK |  |  | Dec 30 |
+| **up to $15,000** | [Registered Nurse (RN) - Behavioral Health - Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 30 |
 | **up to $15,000** | [Registered Nurse Critical Care](https://nursingjobs.now/jobs/ascension/registered-nurse-critical-care?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Murfreesboro, TN and 1 more | $40.98-$57.86/hr |  | Dec 29 |
 | **up to $15,000** | [RN - Family Birthplace (Labor & Delivery) - Nights / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-family-birthplace-labor-delivery-nights-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 23 |
 | **up to $15,000** | [RN - Med Surg - Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-med-surg-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 23 |
@@ -100,9 +102,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $15,000** | [Ada Behavioral Health - Registered Nurse - Full Time/Days - UP TO $15,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/mercy/ada-behavioral-health-registered-nurse-full-time-days-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 4 |
 | **up to $15,000** | [Registered Nurse/Dialysis](https://nursingjobs.now/jobs/integris-health/registered-nurse-dialysis?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | Oklahoma City, OK |  |  | Nov 23 |
 | **$15,000** | [Surgical Decision Unit Registered Nurse Days- $15,000 Sign On Bonus- Full Time](https://nursingjobs.now/jobs/mercy/surgical-decision-unit-registered-nurse-days-15-000-sign-on-bonus-full-time?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Nov 20 |
-| **up to $10,000** | [Registered Nurse PACU](https://nursingjobs.now/jobs/ascension/registered-nurse-pacu?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 13 more | $35.29-$57.05/hr |  | Dec 29 |
 | **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 29 |
-| **up to $10,000** | [LPN](https://nursingjobs.now/jobs/chs-community-health-systems/lpn?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Durant, OK |  |  | Dec 23 |
 | **$10,000** | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Kingfisher, OK |  |  | Dec 23 |
 | **$10,000** | [Registered Nurse - Med Surg Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Kingfisher, OK |  |  | Dec 21 |
 | **$10,000** | [RN (ER) - Full Time - Mercy Hospital Watonga](https://nursingjobs.now/jobs/mercy/rn-er-full-time-mercy-hospital-watonga?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Watonga, OK |  |  | Dec 21 |
@@ -115,8 +115,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $10,000** | [Registered Nurse Ortho Neuro](https://nursingjobs.now/jobs/ascension/registered-nurse-ortho-neuro?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 2 more | $34.29-$51.23/hr |  | Dec 1 |
 | **$10,000** | [Surgery (Operating Room) Registered Nurse (RN) - 6:30am - 5pm](https://nursingjobs.now/jobs/oklahoma-surgical-hospital/surgery-operating-room-registered-nurse-rn-6-30am-5pm?utm_source=github&utm_medium=bonus-list) | [Oklahoma Surgical Hospital](https://nursingjobs.now/employers/oklahoma-surgical-hospital?utm_source=github&utm_medium=bonus-list) | Tulsa, OK |  |  | Nov 30 |
 | **$10,000** | [RN - Full Time - Kathryn Ann Meinders Digestive Health](https://nursingjobs.now/jobs/mercy/rn-full-time-kathryn-ann-meinders-digestive-health?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | OK |  |  | Nov 25 |
-| **up to $7,500** | [Registered Nurse Cath Lab](https://nursingjobs.now/jobs/ascension/registered-nurse-cath-lab?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 14 more | $37.16-$60.90/hr |  | Dec 29 |
 | **$6,500** | [RN - Behavioral Health - Full Time - Night shift 7p-7a](https://nursingjobs.now/jobs/universal-health-services/rn-behavioral-health-full-time-night-shift-7p-7a?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Elk City, OK |  |  | Nov 24 |
+| **$5,000** | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Knoxville, TN and 24 more |  |  | Dec 20 |
 | **$5,000** | [Registered Nurse (RN) $5,000 Sign On Bonus!](https://nursingjobs.now/jobs/agape-care-group/registered-nurse-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Agape Care Group](https://nursingjobs.now/employers/agape-care-group?utm_source=github&utm_medium=bonus-list) | Muskogee, OK and 2 more |  |  | Dec 16 |
 | **$5,000** | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Dec 11 |
 | **$5,000** | [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Oklahoma City, OK |  |  | Dec 2 |

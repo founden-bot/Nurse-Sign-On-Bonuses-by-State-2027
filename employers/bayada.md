@@ -1,17 +1,17 @@
 ---
 title: "BAYADA Home Health Care: Nurse Sign-On Bonuses (2027)"
-description: "51 open nursing jobs at BAYADA Home Health Care with a sign-on bonus, up to $15,000. Updated every day."
+description: "48 open nursing jobs at BAYADA Home Health Care with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # BAYADA Home Health Care: Nurse Sign-On Bonuses (2027)
 
-**51 open nursing jobs at BAYADA Home Health Care state a sign-on bonus: $2,500 in the middle, $15,000 at most. Updated Dec 30, 2026.**
+**48 open nursing jobs at BAYADA Home Health Care state a sign-on bonus: $2,500 in the middle, $15,000 at most. Updated Dec 31, 2026.**
 
-In Arizona, California, Colorado, Delaware, Florida, Hawaii, Maine, Massachusetts, Missouri, New Hampshire, New Jersey, North Carolina, Ohio, Pennsylvania, South Carolina, Vermont, Virginia. [BAYADA Home Health Care on NursingJobs.Now](https://nursingjobs.now/employers/bayada?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
+In Arizona, California, Colorado, Delaware, Florida, Hawaii, Maine, Massachusetts, Missouri, New Hampshire, New Jersey, North Carolina, Ohio, Pennsylvania, Vermont, Virginia. [BAYADA Home Health Care on NursingJobs.Now](https://nursingjobs.now/employers/bayada?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -22,7 +22,6 @@ In Arizona, California, Colorado, Delaware, Florida, Hawaii, Maine, Massachusett
 | **$6,000** | [Registered Nurse, HICU - Pediatrics](https://nursingjobs.now/jobs/bayada/registered-nurse-hicu-pediatrics?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $48-$52/hr |  | Dec 18 |
 | **$5,000** | [Registered Nurse, (RN) - Home Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-visits?utm_source=github&utm_medium=bonus-list) | Monroe, NC and 1 more |  |  | Dec 29 |
 | **$5,000** | [Registered Nurse, (RN) - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health-visits?utm_source=github&utm_medium=bonus-list) | Charlotte, NC and 2 more | $53-$63/hr |  | Dec 29 |
-| **$5,000** | [Registered Nurse, (RN) - Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-health?utm_source=github&utm_medium=bonus-list) | Huntersville, NC and 13 more |  |  | Dec 29 |
 | **$5,000** | [Registered Nurse, RN, Senior Living Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-senior-living-visits?utm_source=github&utm_medium=bonus-list) | Doylestown, PA and 1 more | $62-$72/hr |  | Dec 24 |
 | **$5,000** | [Registered Nurse - Home Health Visits RN](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits-rn?utm_source=github&utm_medium=bonus-list) | Brockton, MA | $60.00-$65.00/hr |  | Dec 22 |
 | **$5,000** | [Private Duty Home Care - RN](https://nursingjobs.now/jobs/bayada/private-duty-home-care-rn?utm_source=github&utm_medium=bonus-list) | West Mifflin, PA and 4 more |  |  | Dec 21 |
@@ -47,7 +46,6 @@ In Arizona, California, Colorado, Delaware, Florida, Hawaii, Maine, Massachusett
 | **$2,000** | [Registered Nurse (RN) - 1:1 Homecare](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-1-1-homecare?utm_source=github&utm_medium=bonus-list) | Henrico, VA | up to $42/hr |  | Nov 23 |
 | **$2,000** | [Overnight Licensed Practical Nurse (LPN) - 1:1 Homecare](https://nursingjobs.now/jobs/bayada/overnight-licensed-practical-nurse-lpn-1-1-homecare?utm_source=github&utm_medium=bonus-list) | Richmond, VA | up to $36/hr |  | Nov 19 |
 | **$2,000** | [Licensed Practical Nurse (LPN) - 1:1 Private Duty Homecare](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-1-1-private-duty-homecare?utm_source=github&utm_medium=bonus-list) | Providence Forge, VA | up to $36/hr |  | Nov 19 |
-| **$1,500** | [Licensed Practical Nurse (LPN) - Homecare Visits](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-lpn-homecare-visits?utm_source=github&utm_medium=bonus-list) | Lee's Summit, MO |  |  | Dec 17 |
 | **$1,500** | [Licensed Practical Nurse In Home Visits](https://nursingjobs.now/jobs/bayada/licensed-practical-nurse-in-home-visits?utm_source=github&utm_medium=bonus-list) | Lebanon, MO |  |  | Dec 16 |
 | **$1,500** | [In Home LPN or RN](https://nursingjobs.now/jobs/bayada/in-home-lpn-or-rn?utm_source=github&utm_medium=bonus-list) | Lake Ozark, MO |  |  | Dec 16 |
 | **$1,500** | [Registered Nurse (RN)- Home care visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-home-care-visits?utm_source=github&utm_medium=bonus-list) | Kansas City, MO |  |  | Dec 7 |
@@ -55,7 +53,6 @@ In Arizona, California, Colorado, Delaware, Florida, Hawaii, Maine, Massachusett
 | **$1,200** | [Private Duty Nurse - Part Time (LPN/RN)](https://nursingjobs.now/jobs/bayada/private-duty-nurse-part-time-lpn-rn?utm_source=github&utm_medium=bonus-list) | Manchester, PA |  |  | Dec 9 |
 | **$1,200** | [Pediatric Nurse Home Care (LPN or RN)](https://nursingjobs.now/jobs/bayada/pediatric-nurse-home-care-lpn-or-rn?utm_source=github&utm_medium=bonus-list) | Shrewsbury, PA |  |  | Dec 9 |
 | **$1,000** | [RN - Infant Nurse](https://nursingjobs.now/jobs/bayada/rn-infant-nurse?utm_source=github&utm_medium=bonus-list) | Bensalem Township, PA | $36-$40/hr |  | Dec 29 |
-| **$1,000** | [LPN - Infant Home Care Nurse](https://nursingjobs.now/jobs/bayada/lpn-infant-home-care-nurse?utm_source=github&utm_medium=bonus-list) | Bensalem Township, PA and 1 more | $28-$39/hr |  | Dec 29 |
 | **$1,000** | [CNA/Personal Support Assistant - Special Needs Caregiver](https://nursingjobs.now/jobs/bayada/cna-personal-support-assistant-special-needs-caregiver?utm_source=github&utm_medium=bonus-list) | Lihue, HI | $21/hr |  | Dec 24 |
 | **$1,000** | [RN - Home Care Nurse](https://nursingjobs.now/jobs/bayada/rn-home-care-nurse?utm_source=github&utm_medium=bonus-list) | Quakertown, PA | up to $35/hr |  | Dec 18 |
 | **$1,000** | [LPN - Home Care Nurse](https://nursingjobs.now/jobs/bayada/lpn-home-care-nurse?utm_source=github&utm_medium=bonus-list) | Quakertown, PA and 1 more | up to $32/hr |  | Dec 18 |

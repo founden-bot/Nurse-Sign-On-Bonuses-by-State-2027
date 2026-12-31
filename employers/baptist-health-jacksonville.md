@@ -1,17 +1,17 @@
 ---
 title: "Baptist Health (Jacksonville): Nurse Sign-On Bonuses (2027)"
-description: "30 open nursing jobs at Baptist Health (Jacksonville) with a sign-on bonus, up to $10,000. Updated every day."
+description: "29 open nursing jobs at Baptist Health (Jacksonville) with a sign-on bonus, up to $10,000. Updated every day."
 ---
 
 # Baptist Health (Jacksonville): Nurse Sign-On Bonuses (2027)
 
-**30 open nursing jobs at Baptist Health (Jacksonville) state a sign-on bonus: $4,375 in the middle, $10,000 at most. Updated Dec 30, 2026.**
+**29 open nursing jobs at Baptist Health (Jacksonville) state a sign-on bonus: $3,750 in the middle, $10,000 at most. Updated Dec 31, 2026.**
 
 In Florida. [Baptist Health (Jacksonville) on NursingJobs.Now](https://nursingjobs.now/employers/baptist-health-jacksonville?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -22,7 +22,6 @@ In Florida. [Baptist Health (Jacksonville) on NursingJobs.Now](https://nursingjo
 | **$7,500** | [Registered Nurse, Behavioral Health, Full Time Nights, Baptist Health](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-behavioral-health-full-time-nights-baptist-health?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 21 |
 | **up to $7,500** | [Registered Nurse, Emergency Department, Full-Time, Nights, Baptist Clay](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-emergency-department-full-time-nights-baptist-clay?utm_source=github&utm_medium=bonus-list) | Baptist Clay, FL and 1 more |  |  | Dec 18 |
 | **up to $7,500** | [Registered Nurse, Emergency Department, Full-Time, Nights, Baptist ED North](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-emergency-department-full-time-nights-baptist-ed-north?utm_source=github&utm_medium=bonus-list) | Baptist ED North, FL |  |  | Dec 10 |
-| **$6,000** | [Assistant Nurse Manager, Main Operating Room, Baptist Downtown](https://nursingjobs.now/jobs/baptist-health-jacksonville/assistant-nurse-manager-main-operating-room-baptist-downtown?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Nov 16 |
 | **$5,000** | [Registered Nurse, Neuro ICU Nights, Baptist Jacksonville](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-neuro-icu-nights-baptist-jacksonville?utm_source=github&utm_medium=bonus-list) | Jacksonville, FL |  |  | Dec 23 |
 | **$5,000** | [Registered Nurse, Med Surg, Nights, Baptist Nassau](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-med-surg-nights-baptist-nassau?utm_source=github&utm_medium=bonus-list) | Fernandina Beach, FL |  |  | Dec 21 |
 | **up to $5,000** | [Registered Nurse, Emergency Department, Full-Time, Evenings, Baptist Nassau](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-emergency-department-full-time-evenings-baptist-nassau?utm_source=github&utm_medium=bonus-list) | Fernandina Beach, FL |  |  | Dec 18 |

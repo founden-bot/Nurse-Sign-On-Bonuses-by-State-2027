@@ -1,17 +1,17 @@
 ---
 title: "Centers Health Care: Nurse Sign-On Bonuses (2027)"
-description: "82 open nursing jobs at Centers Health Care with a sign-on bonus, up to $10,000. Updated every day."
+description: "80 open nursing jobs at Centers Health Care with a sign-on bonus, up to $10,000. Updated every day."
 ---
 
 # Centers Health Care: Nurse Sign-On Bonuses (2027)
 
-**82 open nursing jobs at Centers Health Care state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Dec 30, 2026.**
+**80 open nursing jobs at Centers Health Care state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Dec 31, 2026.**
 
 In New York. [Centers Health Care on NursingJobs.Now](https://nursingjobs.now/employers/centers-health-care?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -51,7 +51,6 @@ In New York. [Centers Health Care on NursingJobs.Now](https://nursingjobs.now/em
 | **$5,000** | [Licensed Practical Nurse (LPN) - Fairport, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-fairport-ny?utm_source=github&utm_medium=bonus-list) | Fairport, NY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN) $5000 Sign On Bonus - Rochester, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-5000-sign-on-bonus-rochester-ny?utm_source=github&utm_medium=bonus-list) | Rochester, NY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN) - New Paltz, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-new-paltz-ny?utm_source=github&utm_medium=bonus-list) | New Paltz, NY |  |  | Dec 18 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Kingston, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-kingston-ny?utm_source=github&utm_medium=bonus-list) | Kingston, NY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN) - Poughkeepsie, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-poughkeepsie-ny?utm_source=github&utm_medium=bonus-list) | Poughkeepsie, NY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN) - Troy, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-troy-ny?utm_source=github&utm_medium=bonus-list) | Troy, NY |  |  | Dec 18 |
 | **$5,000** | [RN Cart Nurse - Buffalo, NY](https://nursingjobs.now/jobs/centers-health-care/rn-cart-nurse-buffalo-ny?utm_source=github&utm_medium=bonus-list) | Buffalo, NY |  |  | Dec 18 |
@@ -71,7 +70,6 @@ In New York. [Centers Health Care on NursingJobs.Now](https://nursingjobs.now/em
 | **$5,000** | [Registered Nurse (RN) Supervisor - Canandaigua, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-supervisor-canandaigua-ny?utm_source=github&utm_medium=bonus-list) | Canandaigua, NY |  |  | Dec 17 |
 | **$5,000** | [Registered Nurse (RN) Unit Manager - Syracuse, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-unit-manager-syracuse-ny?utm_source=github&utm_medium=bonus-list) | Syracuse, NY |  |  | Dec 17 |
 | **$5,000** | [Registered Nurse (RN) Supervisor - Syracuse, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-supervisor-syracuse-ny?utm_source=github&utm_medium=bonus-list) | Syracuse, NY | $90,000-$97,500/yr |  | Dec 17 |
-| **$4,000** | [Licensed Practical Nurse (LPN) - NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-ny?utm_source=github&utm_medium=bonus-list) | NY |  |  | Dec 18 |
 | **$4,000** | [Licensed Practical Nurse (LPN) - Saratoga Springs, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-saratoga-springs-ny?utm_source=github&utm_medium=bonus-list) | Saratoga Springs, NY |  |  | Dec 18 |
 | **$3,500** | [Certified Nursing Assistant (CNA) - Troy, NY](https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-troy-ny?utm_source=github&utm_medium=bonus-list) | Troy, NY |  |  | Dec 18 |
 | **$3,500** | [Certified Nursing Assistant (CNA) - Bath, NY](https://nursingjobs.now/jobs/centers-health-care/certified-nursing-assistant-cna-bath-ny?utm_source=github&utm_medium=bonus-list) | Bath, NY |  |  | Dec 18 |

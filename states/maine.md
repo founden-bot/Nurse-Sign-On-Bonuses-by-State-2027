@@ -5,13 +5,13 @@ description: "15 open nurse jobs in Maine with a sign-on bonus, $5,000 in the mi
 
 # Nurse Sign-On Bonuses in Maine (2027)
 
-**15 open RN and LPN jobs in Maine state a sign-on bonus, at 8 employers. The middle bonus is $5,000, and the largest is $25,000 (MaineGeneral Health). Updated Dec 30, 2026.**
+**15 open RN and LPN jobs in Maine state a sign-on bonus, at 8 employers. The middle bonus is $5,000, and the largest is $25,000 (MaineGeneral Health). Updated Dec 31, 2026.**
 
 [Every sign-on bonus job in Maine, with filters](https://nursingjobs.now/sign-on-bonus-jobs/maine?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
 
 ## By employer
 
