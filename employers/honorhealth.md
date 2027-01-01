@@ -1,17 +1,17 @@
 ---
 title: "HonorHealth: Nurse Sign-On Bonuses (2027)"
-description: "28 open nursing jobs at HonorHealth with a sign-on bonus, up to $20,000. Updated every day."
+description: "29 open nursing jobs at HonorHealth with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # HonorHealth: Nurse Sign-On Bonuses (2027)
 
-**28 open nursing jobs at HonorHealth state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**29 open nursing jobs at HonorHealth state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In Arizona. [HonorHealth on NursingJobs.Now](https://nursingjobs.now/employers/honorhealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -31,6 +31,7 @@ In Arizona. [HonorHealth on NursingJobs.Now](https://nursingjobs.now/employers/h
 | **up to $15,000** | [RN Free Standing ER Lake Pleasant Mids](https://nursingjobs.now/jobs/honorhealth/rn-free-standing-er-lake-pleasant-mids?utm_source=github&utm_medium=bonus-list) | Peoria, AZ |  |  | Dec 18 |
 | **up to $15,000** | [RN Supervisor Free Standing ER Prasada Nights](https://nursingjobs.now/jobs/honorhealth/rn-supervisor-free-standing-er-prasada-nights?utm_source=github&utm_medium=bonus-list) | Surprise, AZ |  |  | Dec 10 |
 | **up to $15,000** | [RN Emergency Department ER Mids/Nights](https://nursingjobs.now/jobs/honorhealth/rn-emergency-department-er-mids-nights?utm_source=github&utm_medium=bonus-list) | Phoenix, AZ |  |  | Dec 1 |
+| **up to $10,000** | [RN Case Manager Deer Valley](https://nursingjobs.now/jobs/honorhealth/rn-case-manager-deer-valley?utm_source=github&utm_medium=bonus-list) | Phoenix, AZ |  |  | Dec 31 |
 | **up to $10,000** | [RN Observation - FT Nights](https://nursingjobs.now/jobs/honorhealth/rn-observation-ft-nights?utm_source=github&utm_medium=bonus-list) | Phoenix, AZ |  |  | Dec 28 |
 | **up to $10,000** | [RN Med/Surg 6E Neuro Stroke](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-6e-neuro-stroke?utm_source=github&utm_medium=bonus-list) | Scottsdale, AZ |  |  | Dec 17 |
 | **up to $10,000** | [RN Cardiac Telemetry / Advanced Care](https://nursingjobs.now/jobs/honorhealth/rn-cardiac-telemetry-advanced-care?utm_source=github&utm_medium=bonus-list) | Scottsdale, AZ |  |  | Dec 16 |

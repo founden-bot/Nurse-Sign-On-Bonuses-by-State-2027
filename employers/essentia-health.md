@@ -1,17 +1,17 @@
 ---
 title: "Essentia Health: Nurse Sign-On Bonuses (2027)"
-description: "48 open nursing jobs at Essentia Health with a sign-on bonus, up to $100,000. Updated every day."
+description: "46 open nursing jobs at Essentia Health with a sign-on bonus, up to $100,000. Updated every day."
 ---
 
 # Essentia Health: Nurse Sign-On Bonuses (2027)
 
-**48 open nursing jobs at Essentia Health state a sign-on bonus: $7,500 in the middle, $100,000 at most. Updated Dec 31, 2026.**
+**46 open nursing jobs at Essentia Health state a sign-on bonus: $7,500 in the middle, $100,000 at most. Updated Jan 1, 2027.**
 
 In Minnesota, North Dakota, Wisconsin. [Essentia Health on NursingJobs.Now](https://nursingjobs.now/employers/essentia-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -49,8 +49,6 @@ In Minnesota, North Dakota, Wisconsin. [Essentia Health on NursingJobs.Now](http
 | **$7,500** | [Registered Nurse - Vascular Access (IV Team) - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-vascular-access-iv-team-duluth-mn?utm_source=github&utm_medium=bonus-list) | Duluth, MN |  |  | Nov 25 |
 | **up to $7,500** | [Registered Nurse (RN) - Float Pool - Full Time - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-float-pool-full-time-fargo-nd?utm_source=github&utm_medium=bonus-list) | Fargo, ND |  |  | Nov 25 |
 | **up to $7,500** | [RN - New Grad Nurse Resident - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-new-grad-nurse-resident-duluth-mn?utm_source=github&utm_medium=bonus-list) | Duluth, MN |  |  | Nov 17 |
-| **$7,500** | [RN - Critical Care Neurotrauma - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-critical-care-neurotrauma-duluth-mn?utm_source=github&utm_medium=bonus-list) | Duluth, MN |  |  | Nov 16 |
-| **$7,500** | [RN - Critical Care Float Pool - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/rn-critical-care-float-pool-duluth-mn?utm_source=github&utm_medium=bonus-list) | Duluth, MN |  |  | Nov 16 |
 | **$2,500** | [LPN or Certified Medical Assistant (CMA) - Podiatry - Baxter, MN](https://nursingjobs.now/jobs/essentia-health/lpn-or-certified-medical-assistant-cma-podiatry-baxter-mn?utm_source=github&utm_medium=bonus-list) | Baxter, MN |  |  | Dec 18 |
 | **$2,500** | [LPN or Certified Medical Assistant - Podiatry - Baxter, MN](https://nursingjobs.now/jobs/essentia-health/lpn-or-certified-medical-assistant-podiatry-baxter-mn?utm_source=github&utm_medium=bonus-list) | Baxter, MN |  |  | Dec 18 |
 | **$2,500** | [LPN or Certified Medical Assistant - Orthopedics - Baxter, MN](https://nursingjobs.now/jobs/essentia-health/lpn-or-certified-medical-assistant-orthopedics-baxter-mn?utm_source=github&utm_medium=bonus-list) | Baxter, MN |  |  | Dec 18 |

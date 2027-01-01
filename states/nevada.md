@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Nevada (2027)"
-description: "14 open nurse jobs in Nevada with a sign-on bonus, $4,500 in the middle, by hospital and amount. Updated every day."
+description: "15 open nurse jobs in Nevada with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Nevada (2027)
 
-**14 open RN and LPN jobs in Nevada state a sign-on bonus, at 4 employers. The middle bonus is $4,500, and the largest is $15,000 (Universal Health Services). Updated Dec 31, 2026.**
+**15 open RN and LPN jobs in Nevada state a sign-on bonus, at 5 employers. The middle bonus is $5,000, and the largest is $15,000 (Universal Health Services). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Nevada, with filters](https://nursingjobs.now/sign-on-bonus-jobs/nevada?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -22,6 +22,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Universal Health Services](../employers/universal-health-services.md) | 6 | $7,500 | $15,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $4,000 | $10,000 |
 | [LifeCare Home Health](https://nursingjobs.now/employers/lifecare-home-health?utm_source=github&utm_medium=bonus-list) | 3 | $2,000 | $2,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 1 | $5,000 | $5,000 |
 | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 
 ## Nurse practitioners
@@ -39,6 +40,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN, Home Health - Las Vegas, NV](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-las-vegas-nv?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Las Vegas, NV | $29.00-$52.00/hr |  | Dec 18 |
 | **$10,000** | [REGISTERED NURSE, Med/Tele Unit - Full Time Nights \* $10,000.00 Sign-On Bonus\*](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-tele-unit-full-time-nights-10-000-00-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Sparks, NV | $36.25-$53.02/hr |  | Dec 11 |
 | **$10,000** | [CVOR REGISTERED NURSE, Operating Room, Full Time $10,000 SIGN ON BONUS](https://nursingjobs.now/jobs/universal-health-services/cvor-registered-nurse-operating-room-full-time-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Reno, NV | $62/hr |  | Dec 11 |
+| **$5,000** | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | West Chester Township, OH and 7 more |  |  | Dec 31 |
 | **$5,000** | [REGISTERED NURSE, Med/Surg III Unit - Full Time Days \* $5,000.00 Sign-On Bonus\*](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-surg-iii-unit-full-time-days-5-000-00-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Sparks, NV | $36.25-$53.02/hr |  | Dec 4 |
 | **$5,000** | [REGISTERED NURSE, Med/Surg Unit, Full-Time Days $5,000 Sign-On](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-surg-unit-full-time-days-5-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Reno, NV | $36.25-$53.02/hr |  | Nov 19 |
 | **$5,000** | [REGISTERED NURSE, Med/Surg Unit, Full-Time Nights$5,000 Sign-On](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-med-surg-unit-full-time-nights-5-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Reno, NV | $36.25-$53.02/hr |  | Nov 19 |

@@ -1,17 +1,17 @@
 ---
 title: "Corewell Health: Nurse Sign-On Bonuses (2027)"
-description: "54 open nursing jobs at Corewell Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "55 open nursing jobs at Corewell Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Corewell Health: Nurse Sign-On Bonuses (2027)
 
-**54 open nursing jobs at Corewell Health state a sign-on bonus: $1,500 in the middle, up to $15,000 at most. Updated Dec 31, 2026.**
+**55 open nursing jobs at Corewell Health state a sign-on bonus: $1,500 in the middle, up to $15,000 at most. Updated Jan 1, 2027.**
 
 In Michigan. [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employers/corewell-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@ In Michigan. [Corewell Health on NursingJobs.Now](https://nursingjobs.now/employ
 | **up to $10,000** | [RN Ortho Neuro](https://nursingjobs.now/jobs/corewell-health/rn-ortho-neuro?utm_source=github&utm_medium=bonus-list) | St. Joseph, MI |  |  | Dec 23 |
 | **$10,000** | [RN ED Full-time Nights](https://nursingjobs.now/jobs/corewell-health/rn-ed-full-time-nights?utm_source=github&utm_medium=bonus-list) | Greenville, MI |  | 24 months | Dec 22 |
 | **up to $10,000** | [Advanced Care at Home RN](https://nursingjobs.now/jobs/corewell-health/advanced-care-at-home-rn?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 20 |
+| **up to $10,000** | [RN Behavioral Health](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | St. Joseph, MI |  |  | Dec 17 |
 | **up to $10,000** | [RN Medical Surgical](https://nursingjobs.now/jobs/corewell-health/rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | Niles, MI |  |  | Dec 17 |
 | **up to $10,000** | [RN Homecare Wyoming](https://nursingjobs.now/jobs/corewell-health/rn-homecare-wyoming?utm_source=github&utm_medium=bonus-list) | Grand Rapids, MI |  |  | Dec 10 |
 | **up to $10,000** | [RN MS](https://nursingjobs.now/jobs/corewell-health/rn-ms?utm_source=github&utm_medium=bonus-list) | Fremont, MI |  |  | Dec 7 |

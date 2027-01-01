@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Louisiana (2027)"
-description: "54 open nurse jobs in Louisiana with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "52 open nurse jobs in Louisiana with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Louisiana (2027)
 
-**54 open RN and LPN jobs in Louisiana state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (Lake Charles Memorial Health System). Updated Dec 31, 2026.**
+**52 open RN and LPN jobs in Louisiana state a sign-on bonus, at 12 employers. The middle bonus is $10,000, and the largest is up to $25,000 (Lake Charles Memorial Health System). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Louisiana, with filters](https://nursingjobs.now/sign-on-bonus-jobs/louisiana?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [FMOL Health](../employers/fmol-health.md) | 20 | $10,000 | $20,000 |
+| [FMOL Health](../employers/fmol-health.md) | 19 | $10,000 | $20,000 |
 | [LCMC Health](../employers/lcmc-health.md) | 13 | $15,000 | up to $15,000 |
 | [Carpenter Health Network](../employers/carpenter-health-network.md) | 6 | $5,000 | $8,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 2 | $10,000 | $10,000 |
@@ -28,7 +28,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Lake Charles Memorial Health System](https://nursingjobs.now/employers/lake-charles-memorial-health-system?utm_source=github&utm_medium=bonus-list) | 2 | $15,000 | up to $25,000 |
 | [Ochsner Health](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $10,000 |
 | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | 1 | $3,000 | $3,000 |
-| [Nightingale](https://nursingjobs.now/employers/nightingale?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
 | [Pediatric Home Service](../employers/pediatric-home-service.md) | 1 | $5,000 | $5,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 1 | $10,000 | $10,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 1 | $5,000 | $5,000 |
@@ -92,7 +91,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Afterhours Registered Nurse- Hospice 7on/7off schedule](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-registered-nurse-hospice-7on-7off-schedule?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Shreveport, LA | $70,832-$106,248/yr |  | Nov 30 |
 | **$10,000** | [Registered Nurse -Rehabilitation FT Nights](https://nursingjobs.now/jobs/fmol-health/registered-nurse-rehabilitation-ft-nights?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Nov 23 |
 | **$10,000** | [Registered Nurse - HV4 FT Days](https://nursingjobs.now/jobs/fmol-health/registered-nurse-hv4-ft-days?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Nov 23 |
-| **$10,000** | [Registered Nurse FT - Tower OR](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-tower-or?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Nov 16 |
 | **$8,000** | [Registered Nurse (RN) - $8k Sign On Bonus](https://nursingjobs.now/jobs/carpenter-health-network/registered-nurse-rn-8k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Carpenter Health Network](../employers/carpenter-health-network.md) | Houma, LA |  |  | Dec 17 |
 | **$7,500** | [Registered Nurse (RN) - $7500 Sign On Bonus](https://nursingjobs.now/jobs/carpenter-health-network/registered-nurse-rn-7500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Carpenter Health Network](../employers/carpenter-health-network.md) | Monroe, LA |  |  | Dec 17 |
 | **$6,000** | [Licensed Practical Nurse- Nephrology FT Nights](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-nephrology-ft-nights?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Nov 23 |
@@ -109,7 +107,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$2,500** | [LPN Home Health / $2,500 Sign-On Bonus](https://nursingjobs.now/jobs/elara-caring/lpn-home-health-2-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Marrero, LA |  |  | Nov 24 |
 | **$2,000** | [Licensed Practical Nurse, Adult Cardiothoracic Surgery Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-adult-cardiothoracic-surgery-clinic?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Lafayette, LA |  | 12 months | Dec 11 |
 | **$2,000** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/biolife-plasma-services/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC and 8 more |  |  | Dec 11 |
-| **$1,500** | [LPN / RN](https://nursingjobs.now/jobs/nightingale/lpn-rn?utm_source=github&utm_medium=bonus-list) | [Nightingale](https://nursingjobs.now/employers/nightingale?utm_source=github&utm_medium=bonus-list) | Bastrop, LA |  |  | Dec 17 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

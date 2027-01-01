@@ -5,13 +5,13 @@ description: "7 open nurse jobs in Rhode Island with a sign-on bonus, $10,000 in
 
 # Nurse Sign-On Bonuses in Rhode Island (2027)
 
-**7 open RN and LPN jobs in Rhode Island state a sign-on bonus, at 3 employers. The middle bonus is $10,000, and the largest is $10,000 (UnitedHealth Group). Updated Dec 31, 2026.**
+**7 open RN and LPN jobs in Rhode Island state a sign-on bonus, at 3 employers. The middle bonus is $10,000, and the largest is $10,000 (UnitedHealth Group). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Rhode Island, with filters](https://nursingjobs.now/sign-on-bonus-jobs/rhode-island?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,9 +19,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [UnitedHealth Group](../employers/unitedhealth-group.md) | 5 | $10,000 | $10,000 |
+| [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $10,000 | $10,000 |
+| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 2 | $7,500 | $7,500 |
 | [Care New England](https://nursingjobs.now/employers/care-new-england?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
-| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 1 | $7,500 | $7,500 |
 
 ## Nurse practitioners
 
@@ -29,7 +29,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$20,000** | [NP or PA - HouseCalls - Bristol, Newport, Washington - RI (Spanish Speaking)](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-bristol-newport-washington-ri-spanish-speaking?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Bristol, RI |  |  | Dec 10 |
 | **$20,000** | [NP - Senior Community Care in Providence - Kent and Washington Counties, RI](https://nursingjobs.now/jobs/unitedhealth-group/np-senior-community-care-in-providence-kent-and-washington-counties-ri?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Providence, RI |  |  | Dec 4 |
-| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 59 more |  |  | Dec 24 |
+| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 56 more |  |  | Dec 24 |
 | **$5,000** | [NP - Per Diem - Senior Community Care - Multiple counties](https://nursingjobs.now/jobs/unitedhealth-group/np-per-diem-senior-community-care-multiple-counties?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Barrington, RI | $53.00-$79.00/hr |  | Dec 28 |
 
 ## Nursing assistants
@@ -45,12 +45,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$10,000** | [RN Admit](https://nursingjobs.now/jobs/unitedhealth-group/rn-admit?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - EAST BAY/PAWTUCKET/CENTRAL FALLS](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-east-bay-pawtucket-central-falls?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - KENT/WASHINGTON COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-kent-washington-counties?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - WASHINGTON/SOUTH COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-washington-south-counties?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [Nurse Manager Labor and Delivery Evenings/Nights $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/care-new-england/nurse-manager-labor-and-delivery-evenings-nights-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Care New England](https://nursingjobs.now/employers/care-new-england?utm_source=github&utm_medium=bonus-list) | Providence, RI |  |  | Nov 25 |
+| **$7,500** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Bristol, RI and 2 more |  |  | Dec 26 |
 | **$7,500** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/greentree-healthcare-management/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Bristol, RI and 1 more | $45-$58/hr |  | Dec 26 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

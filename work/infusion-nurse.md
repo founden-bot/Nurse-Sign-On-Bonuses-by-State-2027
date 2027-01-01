@@ -1,28 +1,27 @@
 ---
 title: "Infusion nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "29 open Infusion nurse jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Infusion nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**30 open jobs state a sign-on bonus, at 20 employers. The middle bonus is $10,000, half are between $7,500 and $15,000. Updated Dec 31, 2026.**
+**29 open jobs state a sign-on bonus, at 21 employers. The middle bonus is $10,000, half are between $7,500 and $15,000. Updated Jan 1, 2027.**
 
 [Infusion nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/infusion-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 4 | $15,000 | up to $15,000 |
-| [UPMC](../employers/upmc.md) | 3 | $6,000 | up to $15,000 |
 | [LifeWorks Wellness Center](https://nursingjobs.now/employers/lifeworks-wellness-center?utm_source=github&utm_medium=bonus-list) | 2 | $1,000 | $1,000 |
 | [Mercy](../employers/mercy.md) | 2 | $15,000 | up to $20,000 |
-| [Penn State Health](../employers/penn-state-health.md) | 2 | $10,000 | $10,000 |
 | [Sentara Health](../employers/sentara-health.md) | 2 | $11,250 | $15,000 |
+| [UPMC](../employers/upmc.md) | 2 | $10,500 | up to $15,000 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 2 | $10,000 | up to $10,000 |
 | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 1 | $15,000 | $15,000 |
 | [Essentia Health](../employers/essentia-health.md) | 1 | $7,500 | $7,500 |
@@ -32,10 +31,12 @@ description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the m
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 1 | $15,000 | $15,000 |
 | [Monument Health](../employers/monument-health.md) | 1 | $10,000 | up to $10,000 |
 | [OSF HealthCare](../employers/osf-healthcare.md) | 1 | $8,000 | $8,000 |
+| [Penn State Health](../employers/penn-state-health.md) | 1 | $10,000 | $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $2,000 | $2,000 |
 | [UChicago Medicine](../employers/uchicago-medicine.md) | 1 | $7,500 | up to $7,500 |
 | [United Health Services (New York)](../employers/united-health-services-new-york.md) | 1 | $15,000 | up to $15,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 1 | $5,000 | $5,000 |
+| [Unity Health](../employers/unity-health.md) | 1 | $2,000 | $2,000 |
 | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | 1 | $20,000 | $20,000 |
 
 ## The jobs, the largest bonus first
@@ -57,7 +58,6 @@ description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the m
 | **up to $10,000** | [Staff Nurse - Holden Cancer Center Chemo Infusion Suite (75% - 100%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-holden-cancer-center-chemo-infusion-suite-75-100?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - L11 Pediatric Cancer Center Infusion 60%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-l11-pediatric-cancer-center-infusion-60?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **$10,000** | [RN Registered Nurse Infusion - Cancer Infusion](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-infusion-cancer-infusion?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Enola, PA |  |  | Dec 18 |
-| **$10,000** | [RN Registered Nurse Infusion - Infusion Services](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-infusion-infusion-services?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Reading, PA |  |  | Dec 16 |
 | **$10,000** | [Registered Nurse FT Days - Outpatient Infusion](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-days-outpatient-infusion?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Dec 15 |
 | **$10,000** | [RN - Registered Nurse - Oncology Infusion](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-oncology-infusion?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | OK |  |  | Dec 2 |
 | **up to $10,000** | [Infusion RN / Cancer Care Institute - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/infusion-rn-cancer-care-institute-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | [Monument Health](../employers/monument-health.md) | Rapid City, SD | $32.00-$40.00/hr |  | Nov 19 |
@@ -66,8 +66,8 @@ description: "30 open Infusion nurse jobs with a sign-on bonus, $10,000 in the m
 | **$7,500** | [IV Therapy Registered Nurse - Part-time](https://nursingjobs.now/jobs/sentara-health/iv-therapy-registered-nurse-part-time?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Hampton, VA | $41.93-$61.01/hr |  | Nov 30 |
 | **$7,500** | [Registered Nurse - Vascular Access (IV Team) - Duluth, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-vascular-access-iv-team-duluth-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Duluth, MN |  |  | Nov 25 |
 | **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Erie, PA and 6 more | $36.50-$53.28/hr |  | Dec 30 |
-| **$6,000** | [Professional Staff Nurse, ONC (RN) - Medical Oncology/Infusion - (FLEX F/T)](https://nursingjobs.now/jobs/upmc/professional-staff-nurse-onc-rn-medical-oncology-infusion-flex-f-t?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA | $40-$49.66/hr |  | Nov 16 |
 | **$5,000** | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Fishkill, NY and 1 more | $29.00-$52.00/hr |  | Dec 21 |
+| **$2,000** | [Infusion Nurse RN, FT, $2000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/infusion-nurse-rn-ft-2000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR |  |  | Dec 31 |
 | **$2,000** | [Registered Nurse- Chemotherapy Infusion (Bluffton)](https://nursingjobs.now/jobs/musc-health/registered-nurse-chemotherapy-infusion-bluffton?utm_source=github&utm_medium=bonus-list) | [MUSC Health](../employers/musc-health.md) | Bluffton, SC |  |  | Dec 29 |
 | **$2,000** | [RN, Infusion (Medical Oncology/Oral Chemo)](https://nursingjobs.now/jobs/sanford-health/rn-infusion-medical-oncology-oral-chemo?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Marshfield, WI | $32.00-$48.00/hr |  | Nov 18 |
 | **$1,000** | [Infusion Nurse (hiring bonus)](https://nursingjobs.now/jobs/lifeworks-wellness-center/infusion-nurse-hiring-bonus?utm_source=github&utm_medium=bonus-list) | [LifeWorks Wellness Center](https://nursingjobs.now/employers/lifeworks-wellness-center?utm_source=github&utm_medium=bonus-list) | Clearwater, FL | $38/hr |  | Dec 1 |

@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Texas (2027)"
-description: "252 open nurse jobs in Texas with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
+description: "255 open nurse jobs in Texas with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Texas (2027)
 
-**252 open RN and LPN jobs in Texas state a sign-on bonus, at 87 employers. The middle bonus is $5,000, and the largest is $30,000 (Universal Health Services). Updated Dec 31, 2026.**
+**255 open RN and LPN jobs in Texas state a sign-on bonus, at 89 employers. The middle bonus is $5,000, and the largest is $30,000 (Universal Health Services). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Texas, with filters](https://nursingjobs.now/sign-on-bonus-jobs/texas?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,31 +19,30 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 37 | $10,000 | $20,000 |
+| [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 36 | $10,000 | $20,000 |
 | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | 27 | $10,000 | $15,000 |
-| [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | 16 | $5,000 | $10,000 |
-| [Providence](../employers/providence.md) | 13 | $10,000 | up to $20,000 |
+| [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | 17 | $5,000 | $10,000 |
+| [Providence](../employers/providence.md) | 12 | $10,000 | up to $20,000 |
 | [Caraday Healthcare](../employers/caraday-healthcare.md) | 11 | $3,000 | $6,000 |
 | [HMG Healthcare](../employers/hmg-healthcare.md) | 9 | $5,000 | $7,500 |
 | [Universal Health Services](../employers/universal-health-services.md) | 9 | $5,000 | $30,000 |
-| [AdventHealth](../employers/adventhealth.md) | 8 | $10,000 | up to $15,000 |
+| [AdventHealth](../employers/adventhealth.md) | 6 | $10,000 | $15,000 |
 | [Parkland Health](../employers/parkland-health.md) | 6 | $8,000 | $10,000 |
+| [UnitedHealth Group](../employers/unitedhealth-group.md) | 5 | $5,000 | $10,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 4 | $7,500 | $10,000 |
 | [Nexion Health](../employers/nexion-health.md) | 4 | $5,500 | $7,500 |
-| [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $5,000 | $10,000 |
 | [All Med Search](../employers/all-med-search.md) | 3 | $20,000 | up to $20,000 |
-| [Ascension](../employers/ascension.md) | 3 | $10,000 | up to $10,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 3 | $5,000 | $10,000 |
 | [Lifespace Communities](https://nursingjobs.now/employers/lifespace-communities?utm_source=github&utm_medium=bonus-list) | 3 | $2,000 | $2,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 2 | $3,750 | $5,000 |
 | [Ardent Health](../employers/ardent-health.md) | 2 | $15,000 | up to $15,000 |
+| [Ascension](../employers/ascension.md) | 2 | $7,500 | up to $10,000 |
 | [Avir at Adams](https://nursingjobs.now/employers/avir-at-adams?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
+| [Avir at Azalea Heights](https://nursingjobs.now/employers/avir-at-azalea-heights?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Baird](https://nursingjobs.now/employers/avir-at-baird?utm_source=github&utm_medium=bonus-list) | 2 | $3,000 | $3,000 |
 | [Avir at Bandera](https://nursingjobs.now/employers/avir-at-bandera?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Borger](https://nursingjobs.now/employers/avir-at-borger?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Camp Wood](https://nursingjobs.now/employers/avir-at-camp-wood?utm_source=github&utm_medium=bonus-list) | 2 | $3,000 | $3,000 |
 | [Avir at Cisco](https://nursingjobs.now/employers/avir-at-cisco?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $3,000 |
-| [Avir at Coronado](https://nursingjobs.now/employers/avir-at-coronado?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
-| [Avir at Corpus Christi](https://nursingjobs.now/employers/avir-at-corpus-christi?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Elkhart](https://nursingjobs.now/employers/avir-at-elkhart?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Enchanted Rock](https://nursingjobs.now/employers/avir-at-enchanted-rock?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Fredericksburg](https://nursingjobs.now/employers/avir-at-fredericksburg?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
@@ -51,6 +50,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Avir at Kerrville](https://nursingjobs.now/employers/avir-at-kerrville?utm_source=github&utm_medium=bonus-list) | 2 | $1,500 | $1,500 |
 | [Avir at Kingsland](https://nursingjobs.now/employers/avir-at-kingsland?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Lancaster](https://nursingjobs.now/employers/avir-at-lancaster?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
+| [Avir at Lindale](https://nursingjobs.now/employers/avir-at-lindale?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
+| [Avir at Pampa](https://nursingjobs.now/employers/avir-at-pampa?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Park Bend](https://nursingjobs.now/employers/avir-at-park-bend?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Pecos](https://nursingjobs.now/employers/avir-at-pecos?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Portland](https://nursingjobs.now/employers/avir-at-portland?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
@@ -58,16 +59,19 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Avir at Stephenville](https://nursingjobs.now/employers/avir-at-stephenville?utm_source=github&utm_medium=bonus-list) | 2 | $2,500 | $2,500 |
 | [Avir at Temple West](https://nursingjobs.now/employers/avir-at-temple-west?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
 | [Avir at Western Hills](https://nursingjobs.now/employers/avir-at-western-hills?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
+| [Avir at Weston](https://nursingjobs.now/employers/avir-at-weston?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | $2,000 |
+| [Creative Solutions in Healthcare](https://nursingjobs.now/employers/creative-solutions-in-healthcare?utm_source=github&utm_medium=bonus-list) | 2 | $3,750 | $5,000 |
 | [AIDS Healthcare Foundation](https://nursingjobs.now/employers/aids-healthcare-foundation?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [American Oncology Network](https://nursingjobs.now/employers/american-oncology-network?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | $7,500 |
 | [Angels Care Home Health](https://nursingjobs.now/employers/angels-care-home-health?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Angels of Care Pediatric Home Health](https://nursingjobs.now/employers/angels-of-care-pediatric-home-health?utm_source=github&utm_medium=bonus-list) | 1 | $500 | $500 |
 | [Avir at Arbor Terrace](https://nursingjobs.now/employers/avir-at-arbor-terrace?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
-| [Avir at Azalea Heights](https://nursingjobs.now/employers/avir-at-azalea-heights?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Bradburn](https://nursingjobs.now/employers/avir-at-bradburn?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Center](https://nursingjobs.now/employers/avir-at-center?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Childress](https://nursingjobs.now/employers/avir-at-childress?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Citizens Trail](https://nursingjobs.now/employers/avir-at-citizens-trail?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
+| [Avir at Coronado](https://nursingjobs.now/employers/avir-at-coronado?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
+| [Avir at Corpus Christi](https://nursingjobs.now/employers/avir-at-corpus-christi?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Corsicana](https://nursingjobs.now/employers/avir-at-corsicana?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Dripping Springs](https://nursingjobs.now/employers/avir-at-dripping-springs?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Giddings](https://nursingjobs.now/employers/avir-at-giddings?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
@@ -82,20 +86,18 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Avir at Luling](https://nursingjobs.now/employers/avir-at-luling?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [Avir at Memorial](https://nursingjobs.now/employers/avir-at-memorial?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Monahans](https://nursingjobs.now/employers/avir-at-monahans?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
-| [Avir at Pampa](https://nursingjobs.now/employers/avir-at-pampa?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Paris](https://nursingjobs.now/employers/avir-at-paris?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at San Angelo](https://nursingjobs.now/employers/avir-at-san-angelo?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
+| [Avir at Schertz](https://nursingjobs.now/employers/avir-at-schertz?utm_source=github&utm_medium=bonus-list) | 1 | $1,000 | $1,000 |
 | [Avir at Snyder](https://nursingjobs.now/employers/avir-at-snyder?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Town Creek](https://nursingjobs.now/employers/avir-at-town-creek?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
-| [Avir at Weston](https://nursingjobs.now/employers/avir-at-weston?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Avir at Woodlands](https://nursingjobs.now/employers/avir-at-woodlands?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [CHRISTUS Health](https://nursingjobs.now/employers/christus-health?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 1 | $10,000 | $10,000 |
-| [Caregiver, Inc.](https://nursingjobs.now/employers/caregiver-inc?utm_source=github&utm_medium=bonus-list) | 1 | $1,500 | $1,500 |
 | [Carpenter Health Network](../employers/carpenter-health-network.md) | 1 | $10,000 | $10,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 1 | $15,000 | $15,000 |
-| [Creative Solutions in Healthcare](https://nursingjobs.now/employers/creative-solutions-in-healthcare?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
+| [Community Options](https://nursingjobs.now/employers/community-options?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Elara Caring](../employers/elara-caring.md) | 1 | $2,500 | $2,500 |
 | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 1 | $3,000 | $3,000 |
 | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | up to $10,000 |
@@ -152,13 +154,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Full-time HouseCalls Nurse Practitioner - Harris and Montgomery Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-harris-and-montgomery-counties-tx?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Houston, TX |  |  | Dec 28 |
 | **$10,000** | [Full-time HouseCalls Nurse Practitioner - Hays and Travis Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-hays-and-travis-counties-tx?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | San Marcos, TX |  |  | Dec 28 |
 
-The 40 largest of 51.
+The 40 largest of 52.
 
 ## Nursing assistants
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$5,000** | [CNA - Sign On Bonus](https://nursingjobs.now/jobs/pacs-group/cna-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | San Antonio, TX |  |  | Dec 30 |
+| **$5,000** | [CNA: Double Weekends](https://nursingjobs.now/jobs/pacs-group/cna-double-weekends?utm_source=github&utm_medium=bonus-list) | [PACS Group](../employers/pacs-group.md) | San Antonio, TX |  |  | Dec 30 |
 | **$5,000** | [CNA/Certified Nurse Assistant $5,000 SIGN ON BONUS](https://nursingjobs.now/jobs/hmg-healthcare/cna-certified-nurse-assistant-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [HMG Healthcare](../employers/hmg-healthcare.md) | Abilene, TX |  |  | Dec 28 |
 | **$5,000** | [\*CNA - FT - $5,000.00 Sign on Bonus - Cross Timbers](https://nursingjobs.now/jobs/nexion-health/cna-ft-5-000-00-sign-on-bonus-cross-timbers?utm_source=github&utm_medium=bonus-list) | [Nexion Health](../employers/nexion-health.md) | Flower Mound, TX |  |  | Dec 11 |
 | **$5,000** | [Certified Medication Aide](https://nursingjobs.now/jobs/erickson-senior-living/certified-medication-aide?utm_source=github&utm_medium=bonus-list) | [Erickson Senior Living](../employers/erickson-senior-living.md) | Springfield, VA and 4 more | $17.05-$26.25/hr |  | Dec 7 |
@@ -213,7 +215,6 @@ The 40 largest of 68.
 | **$20,000** | [EP Lab RN 20k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/ep-lab-rn-20k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Fort Worth, TX |  |  | Dec 2 |
 | **up to $20,000** | [House Supervisor (RN) - Nights](https://nursingjobs.now/jobs/universal-health-services/house-supervisor-rn-nights?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Cape Girardeau, MO and 2 more |  |  | Dec 1 |
 | **$15,000** | [RN ED](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | McKinney, TX and 3 more |  |  | Dec 30 |
-| **up to $15,000** | [RN Emergency Department](https://nursingjobs.now/jobs/adventhealth/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Riverview, FL and 2 more | $31.85-$62.53/hr |  | Dec 28 |
 | **$15,000** | [Registered Nurse - Emergency Department - Nights $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 28 |
 | **$15,000** | [Registered Nurse - Intermediate Care Unit - FT Days ($15,000 Sign-on Bonus)](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-intermediate-care-unit-ft-days-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 28 |
 | **$15,000** | [RN ECMO ICU](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ecmo-icu?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 22 |
@@ -232,7 +233,6 @@ The 40 largest of 68.
 | **up to $15,000** | [Charge Registered Nurse / RN ER](https://nursingjobs.now/jobs/ardent-health/charge-registered-nurse-rn-er?utm_source=github&utm_medium=bonus-list) | [Ardent Health](../employers/ardent-health.md) | Albuquerque, NM and 2 more |  |  | Dec 7 |
 | **$15,000** | [RN NICU FT Weekend Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-nicu-ft-weekend-nights?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 7 |
 | **$15,000** | [RN NICU FT Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-nicu-ft-nights?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX and 1 more |  |  | Dec 7 |
-| **$15,000** | [RN Cath Lab 15k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-cath-lab-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 1 |
 | **$15,000** | [BH Registered Nurse - Emergency Department - Nights $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/bh-registered-nurse-emergency-department-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 25 |
 | **$15,000** | [Registered Nurse - Emergency Department - Mids 1-1 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-1-1-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 24 |
 | **$15,000** | [EP RN 15k Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/ep-rn-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Nov 19 |
@@ -240,16 +240,15 @@ The 40 largest of 68.
 | **$15,000** | [RN Med Oncology Nights 15K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-med-oncology-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Grapevine, TX |  |  | Nov 18 |
 | **$15,000** | [RN Medical Surgical Telemetry Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-medical-surgical-telemetry-nights?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Rowlett, TX |  |  | Nov 17 |
 | **$10,000** | [RN - Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Polson, MT and 3 more | $36.08-$94.06/hr |  | Dec 30 |
+| **$10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Tacoma, WA and 43 more |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse ICU Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-icu-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Tavares, FL and 3 more | $31.85-$62.53/hr | 24 months | Dec 30 |
 | **$10,000** | [Licensed Practical Nurse (LPN)/Licensed Vocational Nurse (LVN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-licensed-vocational-nurse-lvn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Billings, MT and 2 more |  |  | Dec 29 |
-| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 29 |
 | **$10,000** | [RN Neuro ICU FT Day](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-neuro-icu-ft-day?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 29 |
 | **$10,000** | [RN Emergency Department](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX and 2 more |  |  | Dec 29 |
 | **up to $10,000** | [Registered Nurse- ICU Days](https://nursingjobs.now/jobs/adventhealth/registered-nurse-icu-days?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Winter Garden, FL and 3 more | $31.85-$62.53/hr |  | Dec 29 |
 | **$10,000** | [RN - General Surgery Telemetry - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-general-surgery-telemetry-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 29 |
 | **up to $10,000** | [Critical Care Ground Nurse](https://nursingjobs.now/jobs/phi-air-medical/critical-care-ground-nurse?utm_source=github&utm_medium=bonus-list) | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | Austin, TX |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse - Emergency Department - Nights $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Richardson, Texas and 1 more |  |  | Dec 28 |
-| **$10,000** | [Acute Care RN - Cardiac ICU](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 24 |
 | **$10,000** | [Acute Care RN - Intermediate Cardiac Care](https://nursingjobs.now/jobs/providence/acute-care-rn-intermediate-cardiac-care?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 24 |
 | **$10,000** | [Cardiac ICU Registered Nurse - FT Nights](https://nursingjobs.now/jobs/ut-southwestern-medical-center/cardiac-icu-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
 | **$10,000** | [Operating Room RN Cardiothoracic](https://nursingjobs.now/jobs/ut-southwestern-medical-center/operating-room-rn-cardiothoracic?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
@@ -262,7 +261,7 @@ The 40 largest of 68.
 | **$10,000** | [RN ED FT Evening](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-ed-ft-evening?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Irving, TX |  |  | Dec 22 |
 | **$10,000** | [RN ICU FT Nights](https://nursingjobs.now/jobs/chs-community-health-systems/rn-icu-ft-nights?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Bullhead City, AZ and 1 more |  |  | Dec 21 |
 | **$10,000** | [Senior Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/parkland-health/senior-registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | [Parkland Health](../employers/parkland-health.md) | Dallas, TX |  |  | Dec 21 |
-| **$10,000** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL and 4 more | $33.61-$62.53/hr |  | Dec 18 |
+| **up to $10,000** | [Acute Care RN - Recovery](https://nursingjobs.now/jobs/providence/acute-care-rn-recovery?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Dec 20 |
 | **$10,000** | [Registered Nurse - Corpus Christi](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-corpus-christi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Corpus Christi, TX | $38.09-$57.13/hr |  | Dec 18 |
 | **$10,000** | [Registered Nurse (RN) - $10k Sign On Bonus](https://nursingjobs.now/jobs/carpenter-health-network/registered-nurse-rn-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Carpenter Health Network](../employers/carpenter-health-network.md) | Huntsville, TX |  |  | Dec 17 |
 | **$10,000** | [RN ICU FT Nights 10K Sign On Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-ft-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Fort Worth, TX |  |  | Dec 17 |
@@ -297,7 +296,6 @@ The 40 largest of 68.
 | **$10,000** | [RN - Urology Stroke - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-urology-stroke-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 3 |
 | **$10,000** | [RN - Med Surg Cardio - Nights - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-med-surg-cardio-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 2 |
 | **$10,000** | [RN - Medical Surgical Cardio - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-medical-surgical-cardio-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 1 |
-| **up to $10,000** | [Acute Care RN - Medical Surgical](https://nursingjobs.now/jobs/providence/acute-care-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Nov 30 |
 | **up to $10,000** | [Acute Care RN - Oncology](https://nursingjobs.now/jobs/providence/acute-care-rn-oncology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Nov 30 |
 | **$10,000** | [RN - Surgery Telemetry - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-surgery-telemetry-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 25 |
 | **$10,000** | [RN - Medical Surgical - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-medical-surgical-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 24 |
@@ -322,12 +320,16 @@ The 40 largest of 68.
 | **$6,000** | [LPN LVN - Medical Surgical](https://nursingjobs.now/jobs/providence/lpn-lvn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Plainview, TX | $23.84-$36.47/hr |  | Dec 30 |
 | **$6,000** | [RN Charge Nurse $6k Sign On Bonus for Full-Time](https://nursingjobs.now/jobs/caraday-healthcare/rn-charge-nurse-6k-sign-on-bonus-for-full-time?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | San Angelo, TX |  |  | Dec 17 |
 | **$6,000** | [Weekend LVN/LPN - Flatonia Rehabilitation Center](https://nursingjobs.now/jobs/nexion-health/weekend-lvn-lpn-flatonia-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | [Nexion Health](../employers/nexion-health.md) | Flatonia, TX |  |  | Dec 14 |
+| **$5,000** | [RN Cardiac Step Down - 5k Bonus Nights](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-cardiac-step-down-5k-bonus-nights?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Jan 1 |
+| **$5,000** | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | West Chester Township, OH and 7 more |  |  | Dec 31 |
+| **$5,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/community-options/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Community Options](https://nursingjobs.now/employers/community-options?utm_source=github&utm_medium=bonus-list) | Rio Rancho, NM and 3 more |  |  | Dec 31 |
 | **$5,000** | [Charge Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/charge-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Tampa, FL and 9 more |  |  | Dec 30 |
 | **$5,000** | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/avir-at-woodlands/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=bonus-list) | [Avir at Woodlands](https://nursingjobs.now/employers/avir-at-woodlands?utm_source=github&utm_medium=bonus-list) | Eastland, TX |  |  | Dec 30 |
 | **$5,000** | [Registered Nurse - Emergency Department Days](https://nursingjobs.now/jobs/parkland-health/registered-nurse-emergency-department-days?utm_source=github&utm_medium=bonus-list) | [Parkland Health](../employers/parkland-health.md) | Dallas, TX |  |  | Dec 30 |
 | **$5,000** | [\*LVN/LPN - FT - Cross Timbers - $5,000.00 sign on bonus for FT](https://nursingjobs.now/jobs/nexion-health/lvn-lpn-ft-cross-timbers-5-000-00-sign-on-bonus-for-ft?utm_source=github&utm_medium=bonus-list) | [Nexion Health](../employers/nexion-health.md) | Flower Mound, TX |  |  | Dec 29 |
 | **$5,000** | [Licensed Practical Nurse Med Surg](https://nursingjobs.now/jobs/ascension/licensed-practical-nurse-med-surg?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Wichita, KS and 2 more | $22.75-$31/hr |  | Dec 28 |
 | **$5,000** | [Director of Nursing (DON)](https://nursingjobs.now/jobs/avir-at-hico/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Avir at Hico](https://nursingjobs.now/employers/avir-at-hico?utm_source=github&utm_medium=bonus-list) | Hico, TX |  |  | Dec 28 |
+| **$5,000** | [RN Director of Nursing - Long-Term Care $5,000 Sign-on Bonus](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/rn-director-of-nursing-long-term-care-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Creative Solutions in Healthcare](https://nursingjobs.now/employers/creative-solutions-in-healthcare?utm_source=github&utm_medium=bonus-list) | Dumas, TX |  |  | Dec 23 |
 | **$5,000** | [ECMO Specialist RN Nights 5K Bonus](https://nursingjobs.now/jobs/ut-southwestern-medical-center/ecmo-specialist-rn-nights-5k-bonus?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
 | **$5,000** | [RN, Cardiovascular ICU - FT Nights - 5K Bonus](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-cardiovascular-icu-ft-nights-5k-bonus?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
 | **$5,000** | [RN Float Pool - ICU - 5k Bonus Nights](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-float-pool-icu-5k-bonus-nights?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
@@ -338,7 +340,6 @@ The 40 largest of 68.
 | **$5,000** | [RN, Rapid Response Team - FT Nights - 5K Bonus](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-rapid-response-team-ft-nights-5k-bonus?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
 | **$5,000** | [RN, Surgical ICU - FT Nights - 5K Bonus](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-surgical-icu-ft-nights-5k-bonus?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
 | **$5,000** | [RN Tele Days 5k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-tele-days-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 21 |
-| **$5,000** | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Knoxville, TN and 24 more |  |  | Dec 20 |
 | **$5,000** | [RN Tele Nights 5k Sign on Bonus](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-tele-nights-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Dallas, TX |  |  | Dec 17 |
 | **$5,000** | [LVN Charge Nurse ( with a $5000 Sign on Bonus Full-Time)](https://nursingjobs.now/jobs/caraday-healthcare/lvn-charge-nurse-with-a-5000-sign-on-bonus-full-time?utm_source=github&utm_medium=bonus-list) | [Caraday Healthcare](../employers/caraday-healthcare.md) | San Angelo, TX |  |  | Dec 17 |
 | **$5,000** | [RN ICU Nights](https://nursingjobs.now/jobs/baylor-scott-and-white-health/rn-icu-nights?utm_source=github&utm_medium=bonus-list) | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | Grapevine, TX and 3 more |  |  | Dec 16 |
@@ -375,9 +376,8 @@ The 40 largest of 68.
 | **$3,000** | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/avir-at-baird/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=bonus-list) | [Avir at Baird](https://nursingjobs.now/employers/avir-at-baird?utm_source=github&utm_medium=bonus-list) | Baird, TX |  |  | Dec 9 |
 | **$3,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/avir-at-baird/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Avir at Baird](https://nursingjobs.now/employers/avir-at-baird?utm_source=github&utm_medium=bonus-list) | Baird, TX |  |  | Dec 9 |
 | **$3,000** | [Licensed Vocational Nurse (LVN)](https://nursingjobs.now/jobs/avir-at-cisco/licensed-vocational-nurse-lvn?utm_source=github&utm_medium=bonus-list) | [Avir at Cisco](https://nursingjobs.now/employers/avir-at-cisco?utm_source=github&utm_medium=bonus-list) | Cisco, TX |  |  | Dec 7 |
-| **$3,000** | [HOUSE SUPV (RN) Weekend Days (Sign On Bonus)](https://nursingjobs.now/jobs/universal-health-services/house-supv-rn-weekend-days-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Austin, TX |  |  | Nov 19 |
 
-The 171 largest of 252. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/texas?utm_source=github&utm_medium=bonus-list).
+The 169 largest of 255. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/texas?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

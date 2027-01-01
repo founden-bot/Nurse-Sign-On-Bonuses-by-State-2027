@@ -1,17 +1,17 @@
 ---
 title: "Centers Health Care: Nurse Sign-On Bonuses (2027)"
-description: "80 open nursing jobs at Centers Health Care with a sign-on bonus, up to $10,000. Updated every day."
+description: "79 open nursing jobs at Centers Health Care with a sign-on bonus, up to $10,000. Updated every day."
 ---
 
 # Centers Health Care: Nurse Sign-On Bonuses (2027)
 
-**80 open nursing jobs at Centers Health Care state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Dec 31, 2026.**
+**79 open nursing jobs at Centers Health Care state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Jan 1, 2027.**
 
 In New York. [Centers Health Care on NursingJobs.Now](https://nursingjobs.now/employers/centers-health-care?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -27,7 +27,6 @@ In New York. [Centers Health Care on NursingJobs.Now](https://nursingjobs.now/em
 | **$7,500** | [Licensed Practical Nurse (LPN) $7500 Bonus - Buffalo, NY](https://nursingjobs.now/jobs/centers-health-care/licensed-practical-nurse-lpn-7500-bonus-buffalo-ny?utm_source=github&utm_medium=bonus-list) | Buffalo, NY |  |  | Dec 18 |
 | **$7,500** | [Regional Nurse - Syracuse, NY](https://nursingjobs.now/jobs/centers-health-care/regional-nurse-syracuse-ny?utm_source=github&utm_medium=bonus-list) | Syracuse, NY |  |  | Dec 17 |
 | **$7,500** | [Registered Nurse (RN) Supervisor - Buffalo, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-supervisor-buffalo-ny?utm_source=github&utm_medium=bonus-list) | Buffalo, NY |  |  | Dec 17 |
-| **$7,000** | [MDS Coordinator - NY](https://nursingjobs.now/jobs/centers-health-care/mds-coordinator-ny?utm_source=github&utm_medium=bonus-list) | NY |  |  | Dec 18 |
 | **$5,000** | [Registered Nurse (RN) Supervisor - Granville, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-supervisor-granville-ny?utm_source=github&utm_medium=bonus-list) | Granville, NY | $80,000-$95,000/yr |  | Dec 18 |
 | **$5,000** | [Registered Nurse (RN) Team Member - Elizabethtown, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-team-member-elizabethtown-ny?utm_source=github&utm_medium=bonus-list) | Elizabethtown, NY | $40-$45/hr |  | Dec 18 |
 | **$5,000** | [Registered Nurse (RN) Team Member - Plattsburgh, NY](https://nursingjobs.now/jobs/centers-health-care/registered-nurse-rn-team-member-plattsburgh-ny?utm_source=github&utm_medium=bonus-list) | Plattsburgh, NY | $40-$45/hr |  | Dec 18 |

@@ -5,13 +5,13 @@ description: "42 open nursing jobs at Life Care Centers of America with a sign-o
 
 # Life Care Centers of America: Nurse Sign-On Bonuses (2027)
 
-**42 open nursing jobs at Life Care Centers of America state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Dec 31, 2026.**
+**42 open nursing jobs at Life Care Centers of America state a sign-on bonus: $5,000 in the middle, $10,000 at most. Updated Jan 1, 2027.**
 
 In Arizona, Colorado, Florida, Georgia, Idaho, Indiana, Kansas, Kentucky, Massachusetts, Michigan, Missouri, North Carolina, Ohio, Oregon, Tennessee, Texas, Washington. [Life Care Centers of America on NursingJobs.Now](https://nursingjobs.now/employers/life-care-centers-of-america?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ In Arizona, Colorado, Florida, Georgia, Idaho, Indiana, Kansas, Kentucky, Massac
 | **$7,500** | [RN Registered Nurse $7,500 Sign On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Banner Elk, NC and 8 more |  |  | Dec 30 |
 | **$7,500** | [RN Registered Nurse $7,500 Sign-On Bonus, 11 p.m. - 7 a.m.](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-7-500-sign-on-bonus-11-p-m-7-a-m?utm_source=github&utm_medium=bonus-list) | Banner Elk, NC |  |  | Dec 30 |
 | **$7,500** | [RN Registered Nurse Nightshift 6:30pm-6:30am, FT, $7,500 Sign On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-nightshift-6-30pm-6-30am-ft-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Banner Elk, NC |  |  | Dec 30 |
+| **$7,500** | [LPN Licensed Practical Nurse $7,500 Sign on Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Banner Elk, NC and 2 more |  |  | Dec 30 |
 | **$7,500** | [Registered Nurse (RN) Supervisor $7,500 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/registered-nurse-rn-supervisor-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Andover, KS |  |  | Dec 28 |
 | **$7,500** | [LPN Licensed Practical Nurse $7,500 Sign-On Bonus for Qualified Candidates](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus-for-qualified-candidates?utm_source=github&utm_medium=bonus-list) | St. Louis, MO |  |  | Dec 23 |
 | **$6,000** | [Staff Development Coordinator (Registered Nurse/RN) SDC/IPIC](https://nursingjobs.now/jobs/life-care-centers-of-america/staff-development-coordinator-registered-nurse-rn-sdc-ipic?utm_source=github&utm_medium=bonus-list) | Denver, CO | $48-$50/hr |  | Dec 16 |
@@ -45,7 +46,6 @@ In Arizona, Colorado, Florida, Georgia, Idaho, Indiana, Kansas, Kentucky, Massac
 | **$3,500** | [Staffing Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/staffing-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | Ooltewah, TN |  |  | Dec 22 |
 | **$3,500** | [RN Staffing Coordinator](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-staffing-coordinator?utm_source=github&utm_medium=bonus-list) | Ooltewah, TN and 1 more |  |  | Dec 22 |
 | **$3,500** | [LPN Licensed Practical Nurse $3,500 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-3-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | West Lafayette, IN |  |  | Dec 21 |
-| **$3,500** | [Certified Nursing Assistant (CNA) - Baylor Shift $3,500 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-nursing-assistant-cna-baylor-shift-3-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Bruceton, TN |  |  | Nov 16 |
 | **$3,000** | [RN Registered Nurse Charge Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-charge-nurse?utm_source=github&utm_medium=bonus-list) | Corpus Christi, TX |  |  | Dec 22 |
 | **$3,000** | [Admissions Nurse (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/admissions-nurse-licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 3 more |  |  | Dec 21 |
 | **$3,000** | [Admissions Nurse (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/admissions-nurse-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 2 more |  |  | Dec 21 |

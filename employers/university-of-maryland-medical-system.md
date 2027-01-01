@@ -1,17 +1,17 @@
 ---
 title: "University of Maryland Medical System: Nurse Sign-On Bonuses (2027)"
-description: "30 open nursing jobs at University of Maryland Medical System with a sign-on bonus, up to $20,000. Updated every day."
+description: "29 open nursing jobs at University of Maryland Medical System with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # University of Maryland Medical System: Nurse Sign-On Bonuses (2027)
 
-**30 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**29 open nursing jobs at University of Maryland Medical System state a sign-on bonus: $15,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In Maryland. [University of Maryland Medical System on NursingJobs.Now](https://nursingjobs.now/employers/university-of-maryland-medical-system?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -25,7 +25,6 @@ In Maryland. [University of Maryland Medical System on NursingJobs.Now](https://
 | **$20,000** | [Registered Nurse (RN) - Neuro Oncology Stroke](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-neuro-oncology-stroke?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 16 |
 | **$20,000** | [Registered Nurse (RN) - Observation Unit](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-observation-unit?utm_source=github&utm_medium=bonus-list) | Largo, MD and 1 more |  |  | Dec 16 |
 | **$20,000** | [Registered Nurse, Emergency Department, Mid-Shift (12p-12:30a)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-emergency-department-mid-shift-12p-12-30a?utm_source=github&utm_medium=bonus-list) | Bowie, MD | $43.30-$54.90/hr |  | Dec 15 |
-| **$20,000** | [Clinical Nurse II, ICU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-icu?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 10 |
 | **up to $20,000** | [Registered Nurse (RN) - Mother Baby](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-mother-baby?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 10 |
 | **$20,000** | [Registered Nurse (RN) - Cardiac ICU](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-icu?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 9 |
 | **$20,000** | [Registered Nurse (RN) - Cardiac EP Lab - Transcare](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-cardiac-ep-lab-transcare?utm_source=github&utm_medium=bonus-list) | Largo, MD | $43.30-$54.90/hr |  | Dec 3 |

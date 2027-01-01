@@ -1,17 +1,17 @@
 ---
 title: "Monument Health: Nurse Sign-On Bonuses (2027)"
-description: "34 open nursing jobs at Monument Health with a sign-on bonus, up to $25,000. Updated every day."
+description: "33 open nursing jobs at Monument Health with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Monument Health: Nurse Sign-On Bonuses (2027)
 
-**34 open nursing jobs at Monument Health state a sign-on bonus: $25,000 in the middle, up to $25,000 at most. Updated Dec 31, 2026.**
+**33 open nursing jobs at Monument Health state a sign-on bonus: $25,000 in the middle, up to $25,000 at most. Updated Jan 1, 2027.**
 
 In South Dakota. [Monument Health on NursingJobs.Now](https://nursingjobs.now/employers/monument-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@ In South Dakota. [Monument Health on NursingJobs.Now](https://nursingjobs.now/em
 | **up to $25,000** | [LPN / Orthopedic Surgery Clinic - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/lpn-orthopedic-surgery-clinic-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $25.00-$28.73/hr |  | Dec 9 |
 | **up to $25,000** | [LPN or Medical Assistant / House Float - Flormann - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/lpn-or-medical-assistant-house-float-flormann-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $20.45-$28.73/hr |  | Dec 1 |
 | **up to $25,000** | [LPN or MA / Primary Care / Flormann St - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/lpn-or-ma-primary-care-flormann-st-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $20.45-$28.73/hr |  | Nov 30 |
-| **up to $25,000** | [LPN / Family Medicine Residency - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/lpn-family-medicine-residency-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $25.00-$28.73/hr |  | Nov 17 |
 | **$15,000** | [Supervisor Nurse / Cardiology Clinic - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/supervisor-nurse-cardiology-clinic-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD |  |  | Nov 24 |
 | **up to $10,000** | [Registered Nurse Patient Navigator / Palliative Care - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/registered-nurse-patient-navigator-palliative-care-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $32.00-$40.00/hr |  | Dec 30 |
 | **up to $10,000** | [Circulator RN / Orthopedic and Specialty Hospital - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/circulator-rn-orthopedic-and-specialty-hospital-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | Rapid City, SD | $32.00-$40.00/hr |  | Dec 29 |

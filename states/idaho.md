@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Idaho (2027)"
-description: "13 open nurse jobs in Idaho with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "14 open nurse jobs in Idaho with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Idaho (2027)
 
-**13 open RN and LPN jobs in Idaho state a sign-on bonus, at 7 employers. The middle bonus is $10,000, and the largest is $20,000 (ScionHealth). Updated Dec 31, 2026.**
+**14 open RN and LPN jobs in Idaho state a sign-on bonus, at 7 employers. The middle bonus is $10,000, and the largest is $20,000 (ScionHealth). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Idaho, with filters](https://nursingjobs.now/sign-on-bonus-jobs/idaho?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 3 | $5,000 | $10,000 |
+| [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 4 | $6,250 | $10,000 |
 | [ScionHealth](../employers/scionhealth.md) | 3 | $10,000 | $20,000 |
 | [Trinity Health](../employers/trinity-health.md) | 2 | $10,000 | $10,000 |
 | [Vibra Healthcare](../employers/vibra-healthcare.md) | 2 | $20,000 | $20,000 |
@@ -53,7 +53,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$20,000** | [Registered Nurse (RN) PCU Full-Time Nights](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-pcu-full-time-nights?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Lewiston, ID |  |  | Dec 30 |
+| **$20,000** | [Registered Nurse (RN) PCU Full-Time Nights](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-pcu-full-time-nights?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Lewiston, ID |  |  | Jan 1 |
 | **$20,000** | [RN Registered Nurse RN Full Time Nights ICU RN 20K](https://nursingjobs.now/jobs/vibra-healthcare/rn-registered-nurse-rn-full-time-nights-icu-rn-20k?utm_source=github&utm_medium=bonus-list) | [Vibra Healthcare](../employers/vibra-healthcare.md) | Boise, ID |  |  | Nov 25 |
 | **$20,000** | [RN Registered Nurse RN Full Time Nights Med Surg RN 20K](https://nursingjobs.now/jobs/vibra-healthcare/rn-registered-nurse-rn-full-time-nights-med-surg-rn-20k?utm_source=github&utm_medium=bonus-list) | [Vibra Healthcare](../employers/vibra-healthcare.md) | Boise, ID |  |  | Nov 25 |
 | **$10,000** | [RN Registered Nurse $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Lewiston, ID and 3 more |  |  | Dec 29 |
@@ -61,6 +61,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN Circulator Ten Mile Surgery Center- $10,000 Sign on bonus!](https://nursingjobs.now/jobs/trinity-health/rn-circulator-ten-mile-surgery-center-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Meridian, ID | $37.06-$55.60/hr |  | Dec 9 |
 | **$10,000** | [RN Circulator Ten Mile Surgery Center- Full Time- $10,000 Sign on bonus](https://nursingjobs.now/jobs/trinity-health/rn-circulator-ten-mile-surgery-center-full-time-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Meridian, ID | $42.62-$63.39/hr |  | Dec 2 |
 | **$10,000** | [Registered Nurse (RN) Float Pool Full-Time Days](https://nursingjobs.now/jobs/scionhealth/registered-nurse-rn-float-pool-full-time-days?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Lewiston, ID |  |  | Nov 27 |
+| **$7,500** | [LPN Licensed Practical Nurse $7,500 Sign on Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/lpn-licensed-practical-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Banner Elk, NC and 2 more |  |  | Dec 30 |
 | **$5,000** | [Care Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/care-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Post Falls, ID and 8 more |  |  | Dec 29 |
 | **$5,000** | [Unit Care Coordinator (Licensed Practical Nurse/LPN)](https://nursingjobs.now/jobs/life-care-centers-of-america/unit-care-coordinator-licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Post Falls, ID and 9 more |  |  | Dec 29 |
 | **$5,000** | [Registered/Licensed Practical Nurse](https://nursingjobs.now/jobs/caregiver-inc/registered-licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [Caregiver, Inc.](https://nursingjobs.now/employers/caregiver-inc?utm_source=github&utm_medium=bonus-list) | Boise, ID | $55,000-$75,000/yr |  | Dec 25 |

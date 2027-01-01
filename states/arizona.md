@@ -5,13 +5,13 @@ description: "133 open nurse jobs in Arizona with a sign-on bonus, $10,000 in th
 
 # Nurse Sign-On Bonuses in Arizona (2027)
 
-**133 open RN and LPN jobs in Arizona state a sign-on bonus, at 17 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 31, 2026.**
+**133 open RN and LPN jobs in Arizona state a sign-on bonus, at 17 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Arizona, with filters](https://nursingjobs.now/sign-on-bonus-jobs/arizona?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,23 +19,23 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Banner Health](../employers/banner-health.md) | 49 | $15,000 | $20,000 |
-| [HonorHealth](../employers/honorhealth.md) | 28 | $15,000 | $20,000 |
+| [Banner Health](../employers/banner-health.md) | 48 | $15,000 | $20,000 |
+| [HonorHealth](../employers/honorhealth.md) | 29 | $15,000 | $20,000 |
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 20 | $10,000 | $20,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 6 | $12,500 | up to $20,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 7 | $10,000 | up to $20,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 6 | $6,250 | $7,500 |
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 5 | $10,000 | up to $20,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 4 | $7,500 | $12,000 |
 | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | 3 | $7,500 | up to $7,500 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 3 | $25,000 | up to $25,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 2 | $662 | $680 |
 | [BAYADA Home Health Care](../employers/bayada.md) | 1 | $3,500 | $3,500 |
 | [Humana](../employers/humana.md) | 1 | $5,000 | $5,000 |
 | [Kingman Regional Medical Center](https://nursingjobs.now/employers/kingman-regional-medical-center?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 1 | $5,000 | $5,000 |
 | [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | up to $15,000 |
-| [Sanford Health](../employers/sanford-health.md) | 1 | $20,000 | $20,000 |
+| [Sanford Health](../employers/sanford-health.md) | 1 | $8,000 | $8,000 |
+| [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $645 | $645 |
 
 ## Nurse practitioners
 
@@ -56,7 +56,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$3,000** | [Certified Patient Care Assistant LNA CNA WIS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-lna-cna-wis?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Mesa, AZ |  |  | Dec 30 |
 | **$3,000** | [Certified Patient Care Assistant Ortho Trauma](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-ortho-trauma?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 30 |
 | **$3,000** | [Certified Patient Care Assistant Medical PCU](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-medical-pcu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 29 |
 | **$3,000** | [Certified Patient Care Assistant CNA LNA DS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-lna-ds?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Gilbert, AZ |  |  | Dec 28 |
@@ -65,7 +64,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Certified Patient Care Assistant Cardiac Progressive Care Unit](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cardiac-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Glendale, AZ |  |  | Dec 19 |
 | **$3,000** | [Certified Patient Care Assistant PCU Unit](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-pcu-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Chandler, AZ |  |  | Dec 19 |
 | **$3,000** | [Certified Patient Care Assistant Med Surg Unit](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-med-surg-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Apache Junction, AZ |  |  | Dec 18 |
-| **$3,000** | [Certified Patient Care Assistant Medical Surgical](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Glendale, AZ |  |  | Dec 18 |
 | **$3,000** | [Certified Patient Care Assistant Observation Unit DS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-observation-unit-ds?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 18 |
 | **$3,000** | [Certified Patient Care Assistant PCU NS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-pcu-ns?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Queen Creek, AZ |  |  | Dec 18 |
 | **$3,000** | [Certified Patient Care Assistant Pulmonary DS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-pulmonary-ds?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 18 |
@@ -88,6 +86,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$3,000** | [Certified Patient Care Assistant CNA LNA Ortho Spine NS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-lna-ortho-spine-ns?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Mesa, AZ |  |  | Dec 2 |
 | **$3,000** | [Certified Patient Care Assistant Renal Diabetic NS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-renal-diabetic-ns?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Mesa, AZ |  |  | Dec 2 |
 | **$3,000** | [Certified Patient Care Assistant Med Surg Oncology](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Nov 23 |
+| **$1,500** | [Certified Patient Care Assistant CNA LNA ICU](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-cna-lna-icu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Gilbert, AZ |  |  | Dec 16 |
 | **$1,500** | [Certified Patient Care Assistant PCU General NS](https://nursingjobs.now/jobs/banner-health/certified-patient-care-assistant-pcu-general-ns?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Mesa, AZ |  |  | Dec 3 |
 | **$800** | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Longmont, CO and 7 more |  |  | Dec 29 |
 | **$500** | [Medication Technician with a $500 Sign On Bonus](https://nursingjobs.now/jobs/brookdale-senior-living/medication-technician-with-a-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Brookdale Senior Living](../employers/brookdale-senior-living.md) | Tucson, AZ |  |  | Dec 7 |
@@ -104,20 +103,17 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [RN Coordinator - Operating Room](https://nursingjobs.now/jobs/honorhealth/rn-coordinator-operating-room?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 28 |
 | **$20,000** | [RN Operating Room - Piper Surgery](https://nursingjobs.now/jobs/honorhealth/rn-operating-room-piper-surgery?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 28 |
 | **up to $20,000** | [RN CVOR FT Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-cvor-ft-days?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Tucson, AZ |  |  | Dec 21 |
-| **$20,000** | [Registered Nurse RN Neuro Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 18 |
 | **$20,000** | [Registered Nurse Clinical Nurse Lead Oncology Unit - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-clinical-nurse-lead-oncology-unit-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 17 |
 | **up to $20,000** | [RN Cath Lab - FT Days](https://nursingjobs.now/jobs/honorhealth/rn-cath-lab-ft-days?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Phoenix, AZ |  |  | Dec 17 |
 | **up to $20,000** | [Registered Nurse - RN - Emergency](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Sierra Vista, AZ and 2 more |  |  | Dec 17 |
 | **$20,000** | [RN Interventional Radiology](https://nursingjobs.now/jobs/honorhealth/rn-interventional-radiology?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 17 |
-| **$20,000** | [Registered Nurse RN Oncology Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-oncology-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 16 |
 | **$20,000** | [Registered Nurse RN Surgical Step Down](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-surgical-step-down?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 16 |
 | **$20,000** | [Registered Nurse RN Pediatric Operating Room](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-pediatric-operating-room?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Mesa, AZ |  |  | Dec 15 |
-| **$20,000** | [RN / Registered Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Auburn, NE and 2 more |  |  | Dec 14 |
 | **$20,000** | [Registered Nurse RN CVICU ICU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-cvicu-icu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 11 |
 | **$20,000** | [RN Supervisor Operating Room](https://nursingjobs.now/jobs/honorhealth/rn-supervisor-operating-room?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 9 |
 | **$20,000** | [RN Operating Room](https://nursingjobs.now/jobs/honorhealth/rn-operating-room?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ and 1 more |  |  | Dec 7 |
 | **$20,000** | [RN Operating Room - Evenings](https://nursingjobs.now/jobs/honorhealth/rn-operating-room-evenings?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ and 1 more |  |  | Dec 7 |
-| **$15,000** | [RN ED Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-ed-days?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Sahuarita, AZ |  |  | Dec 30 |
+| **$15,000** | [RN ED Days](https://nursingjobs.now/jobs/chs-community-health-systems/rn-ed-days?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Tucson, AZ and 1 more |  |  | Dec 31 |
 | **up to $15,000** | [Flight Nurse](https://nursingjobs.now/jobs/phi-air-medical/flight-nurse?utm_source=github&utm_medium=bonus-list) | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | Troy, MI and 10 more |  |  | Dec 30 |
 | **$15,000** | [Registered Nurse (RN)- Main ED Nights - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-rn-main-ed-nights-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 29 |
 | **$15,000** | [Registered Nurse RN Emergency Department](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Payson, AZ and 9 more |  |  | Dec 29 |
@@ -145,7 +141,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$15,000** | [Registered Nurse - Labor & Delivery - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-labor-delivery-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 14 |
 | **$15,000** | [Associate Director RN Emergency](https://nursingjobs.now/jobs/banner-health/associate-director-rn-emergency?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 14 |
 | **$15,000** | [Registered Nurse RN PCU Telemetry](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-pcu-telemetry?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Queen Creek, AZ and 1 more |  |  | Dec 14 |
-| **$15,000** | [Registered Nurse RN Tele General PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-tele-general-pcu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 14 |
 | **$15,000** | [Registered Nurse RN Neuro ICU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-icu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ |  |  | Dec 11 |
 | **$15,000** | [Registered Nurse RN Robotics Navigator OR Operating Room](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-robotics-navigator-or-operating-room?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City West, AZ |  |  | Dec 11 |
 | **up to $15,000** | [RN Supervisor Free Standing ER Prasada Nights](https://nursingjobs.now/jobs/honorhealth/rn-supervisor-free-standing-er-prasada-nights?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Surprise, AZ |  |  | Dec 10 |
@@ -159,8 +154,12 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $15,000** | [Registered Nurse - RN - Intermediate Medical Care - IMC](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-intermediate-medical-care-imc?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ and 2 more |  |  | Nov 23 |
 | **up to $15,000** | [Registered Nurse - RN - Medical-Surgical-Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-telemetry?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ |  |  | Nov 23 |
 | **$12,000** | [Manager Registered Nurse Behavioral Health](https://nursingjobs.now/jobs/acadia-healthcare/manager-registered-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Tucson, AZ |  |  | Nov 30 |
+| **up to $10,000** | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Paris, KY and 37 more |  |  | Dec 31 |
+| **up to $10,000** | [RN Case Manager Deer Valley](https://nursingjobs.now/jobs/honorhealth/rn-case-manager-deer-valley?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Phoenix, AZ |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Gallatin, TN and 12 more |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse - TMC Rincon Med Surg - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-tmc-rincon-med-surg-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 30 |
+| **$10,000** | [Registered Nurse RN Neuro Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-neuro-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 30 |
+| **up to $10,000** | [Registered Nurse RN Oncology Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-oncology-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse RN PreOp PACU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-preop-pacu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ and 2 more |  |  | Dec 30 |
 | **up to $10,000** | [Registered Nurse RN GI Ortho Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-gi-ortho-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 29 |
 | **$10,000** | [Registered Nurse RN General PCU](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-general-pcu?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Phoenix, AZ and 1 more |  |  | Dec 28 |
@@ -204,6 +203,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse RN CVOR Cardiovascular Operating Room](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-cvor-cardiovascular-operating-room?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Tucson, AZ and 1 more |  |  | Dec 1 |
 | **up to $10,000** | [Emergency Department Director (RN)](https://nursingjobs.now/jobs/lifepoint-health/emergency-department-director-rn?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Lake Havasu City, AZ |  |  | Nov 25 |
 | **up to $10,000** | [RN Med/Surg Neuro Tele](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-neuro-tele?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Nov 24 |
+| **$8,000** | [RN - Registered Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Hutchinson, KS and 3 more |  |  | Dec 31 |
 | **up to $7,500** | [Registered Nurse RN Cardiac Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-cardiac-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City, AZ |  |  | Dec 29 |
 | **up to $7,500** | [RN Florence Emergency Department Nights PT](https://nursingjobs.now/jobs/honorhealth/rn-florence-emergency-department-nights-pt?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Florence, AZ |  |  | Dec 21 |
 | **up to $7,500** | [Registered Nurse RN General Acute Care Unit](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-general-acute-care-unit?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sun City West, AZ |  |  | Dec 18 |
@@ -217,7 +217,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $5,000** | [RN Telemetry - PT Nights](https://nursingjobs.now/jobs/honorhealth/rn-telemetry-pt-nights?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Phoenix, AZ |  |  | Dec 29 |
 | **$5,000** | [PreOp/PACU Nurse (RN)-Surgery Center](https://nursingjobs.now/jobs/atlas-healthcare-partners/preop-pacu-nurse-rn-surgery-center?utm_source=github&utm_medium=bonus-list) | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | Greeley, CO and 2 more |  |  | Dec 28 |
 | **up to $5,000** | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 23 |
-| **$5,000** | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Knoxville, TN and 24 more |  |  | Dec 20 |
+| **$5,000** | [Licensed Practical Nurse (LPN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/licensed-practical-nurse-lpn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Knoxville, TN and 23 more |  |  | Dec 20 |
 | **up to $5,000** | [RN Progressive Cardiac Care](https://nursingjobs.now/jobs/honorhealth/rn-progressive-cardiac-care?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 16 |
 | **$5,000** | [Case Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/case-manager-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Mesa, AZ | $37-$45/hr |  | Dec 11 |
 | **$5,000** | [Registered Nurse RN FT Sign On](https://nursingjobs.now/jobs/acadia-healthcare/registered-nurse-rn-ft-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Tucson, AZ |  |  | Dec 8 |
@@ -227,7 +227,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$2,500** | [FT LPN Nights Sign On Bonus](https://nursingjobs.now/jobs/acadia-healthcare/ft-lpn-nights-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Tucson, AZ |  |  | Dec 14 |
 | **$2,500** | [Charge Nurse (RN or LVN) / All Shifts](https://nursingjobs.now/jobs/outfield-healthcare-partners/charge-nurse-rn-or-lvn-all-shifts?utm_source=github&utm_medium=bonus-list) | [Outfield Healthcare Partners](https://nursingjobs.now/employers/outfield-healthcare-partners?utm_source=github&utm_medium=bonus-list) | Phoenix, AZ | $27-$40/hr |  | Nov 18 |
 | **$2,000** | [LPN Hospice Home Visits - Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/lpn-hospice-home-visits-flagstaff-az?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Flagstaff, AZ | $28.70-$43.05/hr |  | Dec 1 |
-| **$680** | [Travel Registered Nurse - Intensive Care Unit - Cardiac - Fort Defiance, AZ](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-intensive-care-unit-cardiac-fort-defiance-az?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Fort Defiance, AZ | $3,399/wk |  | Dec 21 |
 | **$645** | [Travel Registered Nurse - OB - Labor & Delivery - Fort Defiance, AZ](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-fort-defiance-az?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Fort Defiance, AZ | $3,399/wk |  | Dec 15 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

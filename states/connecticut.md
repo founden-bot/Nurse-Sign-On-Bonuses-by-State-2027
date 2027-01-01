@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Connecticut (2027)"
-description: "24 open nurse jobs in Connecticut with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
+description: "25 open nurse jobs in Connecticut with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Connecticut (2027)
 
-**24 open RN and LPN jobs in Connecticut state a sign-on bonus, at 12 employers. The middle bonus is $5,000, and the largest is up to $30,000 (Hartford HealthCare). Updated Dec 31, 2026.**
+**25 open RN and LPN jobs in Connecticut state a sign-on bonus, at 13 employers. The middle bonus is $5,000, and the largest is up to $30,000 (Hartford HealthCare). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Connecticut, with filters](https://nursingjobs.now/sign-on-bonus-jobs/connecticut?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -25,6 +25,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 3 | $10,000 | $10,000 |
 | [Ark Healthcare and Rehabilitation at Branford Hills](https://nursingjobs.now/employers/ark-healthcare-and-rehabilitation-at-branford-hills?utm_source=github&utm_medium=bonus-list) | 2 | $2,000 | up to $3,000 |
 | [UniversaCare](https://nursingjobs.now/employers/universacare?utm_source=github&utm_medium=bonus-list) | 2 | $6,250 | $7,500 |
+| [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [Autumn Lake Healthcare at Norwalk](https://nursingjobs.now/employers/autumn-lake-healthcare-at-norwalk?utm_source=github&utm_medium=bonus-list) | 1 | $2,000 | $2,000 |
 | [Caring Hospice Services](../employers/caring-hospice-services.md) | 1 | $8,000 | $8,000 |
 | [Civita Care Center at Danbury](https://nursingjobs.now/employers/civita-care-center-at-danbury?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -37,6 +38,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **$25,000** | [NP or PA - HouseCalls - Dual Statewide Traveler - CT & RI - Spanish Speaking Required](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-dual-statewide-traveler-ct-ri-spanish-speaking-required?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | New Britain, CT |  |  | Dec 10 |
+| **$20,000** | [NP or PA - Housecalls in Hartford and Litchfield Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-hartford-and-litchfield-counties-ct?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Hartford, CT |  |  | Dec 31 |
 | **$20,000** | [NP or PA - HouseCalls in Hartford and New Haven Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-hartford-and-new-haven-counties-ct?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Hartford, CT |  |  | Dec 30 |
 | **$20,000** | [NP or PA - HouseCalls in Fairfield and New Haven Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-fairfield-and-new-haven-counties-ct?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Bridgeport, CT |  |  | Dec 28 |
 | **$20,000** | [NP or PA HouseCalls in Middlesex and New London Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-middlesex-and-new-london-counties-ct?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Middletown, CT |  |  | Dec 28 |
@@ -48,7 +50,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$13,500** | [Urgent Care Physician Assistant or Nurse Practitioner Float $13,500 Sign On Bonus](https://nursingjobs.now/jobs/gohealth-urgent-care/urgent-care-physician-assistant-or-nurse-practitioner-float-13-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GoHealth Urgent Care](../employers/gohealth-urgent-care.md) | Torrington, CT | $116,818-$158,100/yr |  | Dec 18 |
 | **$13,500** | [Urgent Care Physician Assistant or Nurse Practitioner $13,500 Sign On Bonus](https://nursingjobs.now/jobs/gohealth-urgent-care/urgent-care-physician-assistant-or-nurse-practitioner-13-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GoHealth Urgent Care](../employers/gohealth-urgent-care.md) | Torrington, CT and 2 more | $116,818-$158,100/yr |  | Dec 1 |
 | **$13,500** | [Nurse Practitioner-Physician Assistant - Float - Sign On Bonus](https://nursingjobs.now/jobs/gohealth-urgent-care/nurse-practitioner-physician-assistant-float-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [GoHealth Urgent Care](../employers/gohealth-urgent-care.md) | Downtown Hartford, CT and 2 more |  |  | Nov 30 |
-| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 59 more |  |  | Dec 24 |
+| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 56 more |  |  | Dec 24 |
 
 ## Nursing assistants
 
@@ -83,6 +85,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [RN Nursing Supervisor (EVENING SHIFT)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-evening-shift?utm_source=github&utm_medium=bonus-list) | [Masonicare](../employers/masonicare.md) | Wallingford, CT | $37.98-$52/hr |  | Nov 22 |
 | **$5,000** | [RN Nursing Supervisor (NIGHT SHIFT)](https://nursingjobs.now/jobs/masonicare/rn-nursing-supervisor-night-shift?utm_source=github&utm_medium=bonus-list) | [Masonicare](../employers/masonicare.md) | Wallingford, CT | $37.98-$52/hr |  | Nov 22 |
 | **$5,000** | [RN Homecare Weekend Admission Nurse (SIGN-ON BONUS)](https://nursingjobs.now/jobs/masonicare/rn-homecare-weekend-admission-nurse-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Masonicare](../employers/masonicare.md) | Wallingford, CT | $40-$54/hr |  | Nov 20 |
+| **$3,000** | [Hospice Registered Nurse Case Manager RNCM](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-case-manager-rncm?utm_source=github&utm_medium=bonus-list) | [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | Des Moines, IA and 21 more |  |  | Dec 26 |
 | **up to $3,000** | [RN Supervisor Sign On Bonus Up to $3000](https://nursingjobs.now/jobs/ark-healthcare-and-rehabilitation-at-branford-hills/rn-supervisor-sign-on-bonus-up-to-3000?utm_source=github&utm_medium=bonus-list) | [Ark Healthcare and Rehabilitation at Branford Hills](https://nursingjobs.now/employers/ark-healthcare-and-rehabilitation-at-branford-hills?utm_source=github&utm_medium=bonus-list) | N/a, CT |  |  | Dec 17 |
 | **$2,500** | [RN Field Case Manager - Care at Home](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-case-manager-care-at-home?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Manchester, CT | $60,200-$107,400/yr |  | Dec 9 |
 | **$2,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/civita-care-center-at-newington/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Civita Care Center at Newington](https://nursingjobs.now/employers/civita-care-center-at-newington?utm_source=github&utm_medium=bonus-list) | Newington, CT | $31.83-$34.58/hr |  | Dec 29 |

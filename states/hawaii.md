@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Hawaii (2027)"
-description: "5 open nurse jobs in Hawaii with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
+description: "6 open nurse jobs in Hawaii with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Hawaii (2027)
 
-**5 open RN and LPN jobs in Hawaii state a sign-on bonus, at 2 employers. The middle bonus is $5,000, and the largest is $5,000 (UnitedHealth Group). Updated Dec 31, 2026.**
+**6 open RN and LPN jobs in Hawaii state a sign-on bonus, at 3 employers. The middle bonus is $5,000, and the largest is $5,000 (Kaiser Permanente). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Hawaii, with filters](https://nursingjobs.now/sign-on-bonus-jobs/hawaii?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -20,6 +20,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 4 | $5,000 | $5,000 |
+| [Kaiser Permanente](../employers/kaiser-permanente.md) | 1 | $5,000 | $5,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $1,000 | $1,000 |
 
 ## Nurse practitioners
@@ -42,6 +43,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **$5,000** | [LPN - Clinic II (Meds)](https://nursingjobs.now/jobs/kaiser-permanente/lpn-clinic-ii-meds?utm_source=github&utm_medium=bonus-list) | [Kaiser Permanente](../employers/kaiser-permanente.md) | Wailuku, HI and 5 more | $31.79-$37.62/hr |  | Dec 31 |
 | **$5,000** | [RN Health Coordinator - Field Based on Oahu, HI](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-on-oahu-hi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Honolulu, HI | $28.27-$50.48/hr |  | Dec 12 |
 | **$5,000** | [RN Health Coordinator - Field Based West Hawaii](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-west-hawaii?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Kailua-Kona, HI | $29.00-$52.00/hr |  | Dec 9 |
 | **$5,000** | [RN Health Coordinator - Field Based in Hilo, HI](https://nursingjobs.now/jobs/unitedhealth-group/rn-health-coordinator-field-based-in-hilo-hi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Hilo, HI | $29.00-$52.00/hr |  | Dec 8 |

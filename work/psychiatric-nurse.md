@@ -1,31 +1,31 @@
 ---
 title: "Psych nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
+description: "120 open Psych nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
 ---
 
 # Psych nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**124 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $12,500, half are between $10,000 and $15,000. Updated Dec 31, 2026.**
+**120 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $12,500, half are between $10,000 and $15,000. Updated Jan 1, 2027.**
 
 [Psych nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/psychiatric-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 20 | $12,500 | up to $12,500 |
+| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 18 | $12,500 | up to $12,500 |
 | [Universal Health Services](../employers/universal-health-services.md) | 11 | $10,000 | up to $30,000 |
 | [Avera Health](../employers/avera-health.md) | 10 | $15,000 | $20,000 |
 | [Mercy](../employers/mercy.md) | 7 | $10,000 | up to $15,000 |
 | [Carilion Clinic](../employers/carilion-clinic.md) | 6 | $25,000 | $25,000 |
-| [UPMC](../employers/upmc.md) | 6 | $11,250 | $15,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 5 | $10,000 | $20,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 4 | $10,000 | $15,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 4 | $12,500 | $20,000 |
 | [OSF HealthCare](../employers/osf-healthcare.md) | 4 | $20,000 | $20,000 |
+| [UPMC](../employers/upmc.md) | 4 | $7,500 | $15,000 |
 | [Boys Town](../employers/boys-town.md) | 3 | $10,000 | $10,000 |
 | [CoxHealth](../employers/coxhealth.md) | 3 | $10,000 | up to $10,000 |
 | [Pine Rest Christian Mental Health Services](https://nursingjobs.now/employers/pine-rest-christian-mental-health-services?utm_source=github&utm_medium=bonus-list) | 3 | $20,000 | $20,000 |
@@ -36,7 +36,6 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | [Elara Caring](../employers/elara-caring.md) | 2 | $5,000 | $5,000 |
 | [Emerson Hospital](../employers/emerson-hospital.md) | 2 | $7,000 | $8,000 |
 | [Guthrie](../employers/guthrie.md) | 2 | $37,500 | up to $50,000 |
-| [Monarch](../employers/monarch.md) | 2 | $5,000 | $5,000 |
 | [Oswego Health](../employers/oswego-health.md) | 2 | $15,000 | $15,000 |
 | [Tanner Health](../employers/tanner-health.md) | 2 | $10,000 | $10,000 |
 | [Akron Children's](../employers/akron-childrens.md) | 1 | $5,000 | $5,000 |
@@ -47,16 +46,17 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 1 | $15,000 | $15,000 |
 | [Cheyenne Regional Medical Center](https://nursingjobs.now/employers/cheyenne-regional-medical-center?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 1 | $4,800 | $4,800 |
+| [Corewell Health](../employers/corewell-health.md) | 1 | $10,000 | up to $10,000 |
 | [FMOL Health](../employers/fmol-health.md) | 1 | $10,000 | $10,000 |
 | [Freeman Health System](../employers/freeman-health-system.md) | 1 | $20,000 | $20,000 |
 | [Hartford HealthCare](https://nursingjobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=bonus-list) | 1 | $15,000 | up to $15,000 |
 | [INTEGRIS Health](../employers/integris-health.md) | 1 | $15,000 | up to $15,000 |
+| [Monarch](https://nursingjobs.now/employers/monarch?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Monument Health](../employers/monument-health.md) | 1 | $10,000 | up to $10,000 |
 | [Northern Light Health](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 1 | $10,000 | $10,000 |
 | [Perimeter Healthcare](../employers/perimeter-healthcare.md) | 1 | $7,000 | $7,000 |
 | [RHA Health Services](../employers/rha-health-services.md) | 1 | $5,000 | $5,000 |
-| [Sanford Health](../employers/sanford-health.md) | 1 | $15,000 | $15,000 |
 
 ## The jobs, the largest bonus first
 
@@ -64,6 +64,7 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 |---|---|---|---|---|---|---|
 | **up to $50,000** | [Registered Nurse - Psych - Full Time - Days - Weekends](https://nursingjobs.now/jobs/guthrie/registered-nurse-psych-full-time-days-weekends?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Sayre, PA |  |  | Dec 7 |
 | **up to $30,000** | [Psych Registered Nurse RN, Day Shift](https://nursingjobs.now/jobs/universal-health-services/psych-registered-nurse-rn-day-shift?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Byron Center, MI |  |  | Nov 17 |
+| **$25,000** | [RN - Child/Adolescent Mental Health - Roanoke - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-child-adolescent-mental-health-roanoke-nights?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Roanoke, VA | $33.52-$50.28/hr |  | Dec 31 |
 | **$25,000** | [RN - Adult Mental Health - New River Valley - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-adult-mental-health-new-river-valley-nights?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Christiansburg, VA | $33.52-$50.28/hr |  | Dec 29 |
 | **$25,000** | [Registered Nurse (RN) - Behavioral Health - Maryview Medical Center](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-behavioral-health-maryview-medical-center?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Portsmouth, VA | $34.33-$54.93/hr |  | Dec 22 |
 | **$25,000** | [RN - Adult Mental Health - Roanoke - Weekend Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-adult-mental-health-roanoke-weekend-nights?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Roanoke, VA | $33.52-$50.28/hr |  | Dec 17 |
@@ -71,7 +72,6 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **$25,000** | [RN - Adult Mental Health - Roanoke - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-adult-mental-health-roanoke-nights?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Roanoke, VA | $33.52-$50.28/hr |  | Dec 15 |
 | **$25,000** | [RN - Adult Mental Health - Roanoke - Weekend Days](https://nursingjobs.now/jobs/carilion-clinic/rn-adult-mental-health-roanoke-weekend-days?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Roanoke, VA | $33.52-$50.28/hr |  | Dec 15 |
 | **up to $25,000** | [Registered Nurse - Psych Services - Full Time - Days](https://nursingjobs.now/jobs/guthrie/registered-nurse-psych-services-full-time-days?utm_source=github&utm_medium=bonus-list) | [Guthrie](../employers/guthrie.md) | Cortland, NY | $39.00-$54.12/hr |  | Dec 1 |
-| **$25,000** | [RN - Child/Adolescent Mental Health - Roanoke - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-child-adolescent-mental-health-roanoke-nights?utm_source=github&utm_medium=bonus-list) | [Carilion Clinic](../employers/carilion-clinic.md) | Roanoke, VA | $33.52-$50.28/hr |  | Dec 1 |
 | **$20,000** | [Registered Nurse - Geri Psych - Full-Time Days - $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/freeman-health-system/registered-nurse-geri-psych-full-time-days-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Freeman Health System](../employers/freeman-health-system.md) | MO |  |  | Dec 18 |
 | **$20,000** | [Registered Nurse RN Medical Psych](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-medical-psych?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Urbana, IL | $40.80-$53.70/hr | 24 months | Dec 11 |
 | **$20,000** | [Registered Nurse RN Psych Acute](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-psych-acute?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Urbana, IL | $40.80-$53.70/hr | 24 months | Dec 11 |
@@ -86,8 +86,6 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **up to $15,000** | [Registered Nurse (RN) - Behavioral Health - Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 30 |
 | **$15,000** | [Staff Nurse, Addiction Medicine](https://nursingjobs.now/jobs/upmc/staff-nurse-addiction-medicine?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | McKeesport, PA |  |  | Dec 23 |
 | **$15,000** | [RN Behavioral Health Weekend Days - $15,000 Sign-On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-behavioral-health-weekend-days-15-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Poplar Bluff, MO |  |  | Dec 23 |
-| **$15,000** | [Psychiatric Staff Nurse - 90% Integrated Health and Aging Program (IHAP, 12th Floor) Day/Evening (3) 12-hour shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-90-integrated-health-and-aging-program-ihap-12th-floor-day?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA |  | 24 months | Dec 23 |
-| **up to $15,000** | [Psychiatric Staff Nurse - 90% Comprehensive Recovery Services (CRS 9th Floor) Day/Night (3) 12 hour shifts](https://nursingjobs.now/jobs/upmc/psychiatric-staff-nurse-90-comprehensive-recovery-services-crs-9th-floor-day-night-3-12?utm_source=github&utm_medium=bonus-list) | [UPMC](../employers/upmc.md) | Pittsburgh, PA |  |  | Dec 23 |
 | **up to $15,000** | [Registered Nurse (RN, Psych, Behavioral Health, Crisis, Acute) - Inpatient Dual Diagnosis](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-psych-behavioral-health-crisis-acute-inpatient-dual-diagnosis?utm_source=github&utm_medium=bonus-list) | [Hartford HealthCare](https://nursingjobs.now/employers/hartford-healthcare?utm_source=github&utm_medium=bonus-list) | Manchester, CT |  |  | Dec 23 |
 | **$15,000** | [Registered Nurse RN Behavioral Health Adults](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-behavioral-health-adults?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Scottsdale, AZ |  |  | Dec 19 |
 | **$15,000** | [Graduate Nurse - Inpatient Psych](https://nursingjobs.now/jobs/oswego-health/graduate-nurse-inpatient-psych?utm_source=github&utm_medium=bonus-list) | [Oswego Health](../employers/oswego-health.md) | Oswego, NY | $34.68/hr |  | Dec 17 |
@@ -108,7 +106,6 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **up to $15,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN)/ Behavioral Health Adult Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-behavioral-health-adult-unit?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $25.00-$49.50/hr |  | Nov 23 |
 | **up to $15,000** | [Registered Nurse (RN) or Licensed Practice Nurse (LPN) / Behavioral Health Adult Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practice-nurse-lpn-behavioral-health-adult-unit?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $25.00-$49.50/hr |  | Nov 23 |
 | **$15,000** | [Registered Nurse Psych](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-psych?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Lexington, KY |  |  | Nov 20 |
-| **$15,000** | [RN - Behavioral Health Resident Clinic](https://nursingjobs.now/jobs/sanford-health/rn-behavioral-health-resident-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 17 |
 | **$14,000** | [Psych RN, Float/Pediatric Inpatient, 2nd Shift](https://nursingjobs.now/jobs/pine-rest-christian-mental-health-services/psych-rn-float-pediatric-inpatient-2nd-shift?utm_source=github&utm_medium=bonus-list) | [Pine Rest Christian Mental Health Services](https://nursingjobs.now/employers/pine-rest-christian-mental-health-services?utm_source=github&utm_medium=bonus-list) | MI |  |  | Nov 19 |
 | **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (1JPE) 50-90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-1jpe-50-90?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (2JPW) 100%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-2jpw-100?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
@@ -127,8 +124,6 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **up to $12,500** | [Staff Nurse - Medicine Psychiatric Unit (3BT) - 60% WEO Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-medicine-psychiatric-unit-3bt-60-weo-nights?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Nursing Float Pool - Adult Behavioral Health Tier 1 Day Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-nursing-float-pool-adult-behavioral-health-tier-1-day-shifts?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 20 |
 | **up to $12,500** | [Staff Nurse - Nursing Float Pool - Adult Behavioral Health Tier 1 Night Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-nursing-float-pool-adult-behavioral-health-tier-1-night-shifts?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 20 |
-| **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) Weekend Option Day/Evening](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-weekend-option-day-evening?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
-| **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) Weekend Option Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-weekend-option-nights?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
 | **up to $12,500** | [Staff Nurse - Geriatric Psychiatry Unit (2JPE) Weekend Option](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-geriatric-psychiatry-unit-2jpe-weekend-option?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
 | **$10,000** | [Assessment Specialist, RN, SW, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/assessment-specialist-rn-sw-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Holyoke, MA | $38.30-$51.70/hr |  | Dec 30 |
 | **$10,000** | [Registered Nurse II- Psych](https://nursingjobs.now/jobs/northern-light-health/registered-nurse-ii-psych?utm_source=github&utm_medium=bonus-list) | [Northern Light Health](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=bonus-list) | Bangor, ME | $32.65-$50.11/hr |  | Dec 24 |
@@ -136,6 +131,7 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **up to $10,000** | [Registered Nurse - Adult Psych - Full Time - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-adult-psych-full-time-night-shift?utm_source=github&utm_medium=bonus-list) | [CoxHealth](../employers/coxhealth.md) | Springfield, MO |  |  | Dec 19 |
 | **up to $10,000** | [Registered Nurse - Adult Psych - Part Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-adult-psych-part-time-day-shift?utm_source=github&utm_medium=bonus-list) | [CoxHealth](../employers/coxhealth.md) | Springfield, MO |  |  | Dec 19 |
 | **$10,000** | [RN Behavioral Health Psych Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-behavioral-health-psych-home-health?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Clinton, SC | $34.46-$51.69/hr |  | Dec 18 |
+| **up to $10,000** | [RN Behavioral Health](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | St. Joseph, MI |  |  | Dec 17 |
 | **up to $10,000** | [RN - Behavioral Health - Full Time - Nights](https://nursingjobs.now/jobs/mercy/rn-behavioral-health-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | St. Louis, MO |  |  | Dec 17 |
 | **$10,000** | [Behavioral Health RN Interview Day / Mercy Hospital STL](https://nursingjobs.now/jobs/mercy/behavioral-health-rn-interview-day-mercy-hospital-stl?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | St. Louis, MO |  |  | Dec 16 |
 | **$10,000** | [Registered Nurse - Pediatric Behavioral Health, Full time Nights (11PM - 7:30AM) SIGN-ON BONUS](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-pediatric-behavioral-health-full-time-nights-11pm-7-30am-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Chicago, IL | $42-$52/hr |  | Dec 15 |
@@ -172,14 +168,14 @@ description: "124 open Psych nurse jobs with a sign-on bonus, $12,500 in the mid
 | **up to $6,000** | [RN-Med/Psych- days](https://nursingjobs.now/jobs/university-hospitals/rn-med-psych-days?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 23 |
 | **up to $6,000** | [Registered Nurse - Adult Psych - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-adult-psych-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | [CoxHealth](../employers/coxhealth.md) | Springfield, MO |  |  | Dec 21 |
 | **$6,000** | [Behavioral Health Registered Nurse (RN) Psychiatric / Mental Health Nurse - $6,000 Sign On Bonus!](https://nursingjobs.now/jobs/emerson-hospital/behavioral-health-registered-nurse-rn-psychiatric-mental-health-nurse-6-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Emerson Hospital](../employers/emerson-hospital.md) | Concord, MA | $37.88-$75.78/hr |  | Dec 4 |
+| **$5,000** | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | West Chester Township, OH and 7 more |  |  | Dec 31 |
 | **$5,000** | [Psych RN Home Health](https://nursingjobs.now/jobs/elara-caring/psych-rn-home-health?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Chicopee, MA | $85,000-$90,000/yr |  | Dec 28 |
-| **$5,000** | [Psychiatric Registered Nurse / RN -- Relationship-Based Community Care. $5K Sign-on Bonus](https://nursingjobs.now/jobs/monarch/psychiatric-registered-nurse-rn-relationship-based-community-care-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Monarch](../employers/monarch.md) | Charlotte, NC and 2 more |  |  | Dec 18 |
+| **$5,000** | [Psychiatric Registered Nurse / RN -- Relationship-Based Community Care. $5K Sign-on Bonus](https://nursingjobs.now/jobs/monarch/psychiatric-registered-nurse-rn-relationship-based-community-care-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Monarch](https://nursingjobs.now/employers/monarch?utm_source=github&utm_medium=bonus-list) | Charlotte, NC and 1 more |  |  | Dec 18 |
 | **$5,000** | [Registered Nurse (RN) Child & Adolescent Psychiatry Clinic (Part-Time)](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-child-adolescent-psychiatry-clinic-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 17 |
-| **$5,000** | [Part Time RN - Behavioral Health](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/part-time-rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | [Cheyenne Regional Medical Center](https://nursingjobs.now/employers/cheyenne-regional-medical-center?utm_source=github&utm_medium=bonus-list) | Cheyenne, WY |  |  | Dec 17 |
+| **$5,000** | [Outpatient Behavioral Health RN](https://nursingjobs.now/jobs/cheyenne-regional-medical-center/outpatient-behavioral-health-rn?utm_source=github&utm_medium=bonus-list) | [Cheyenne Regional Medical Center](https://nursingjobs.now/employers/cheyenne-regional-medical-center?utm_source=github&utm_medium=bonus-list) | Cheyenne, WY |  |  | Dec 17 |
 | **$5,000** | [Behavioral Health Registered Nurse RN SIGN ON BONUS](https://nursingjobs.now/jobs/elara-caring/behavioral-health-registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Elara Caring](../employers/elara-caring.md) | Chicopee, MA | $85,000-$90,000/yr |  | Dec 9 |
 | **$5,000** | [Behavioral Health Registered Nurse (RN) - Night Shift $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/rha-health-services/behavioral-health-registered-nurse-rn-night-shift-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [RHA Health Services](../employers/rha-health-services.md) | Asheville, NC |  |  | Dec 4 |
 | **$5,000** | [Staff Nurse: Behavioral Health Unit](https://nursingjobs.now/jobs/akron-childrens/staff-nurse-behavioral-health-unit?utm_source=github&utm_medium=bonus-list) | [Akron Children's](../employers/akron-childrens.md) | Akron, OH |  | 24 months | Nov 20 |
-| **$5,000** | [Psychiatric Registered Nurse / RN - $5K Sign-on Bonus](https://nursingjobs.now/jobs/monarch/psychiatric-registered-nurse-rn-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Monarch](../employers/monarch.md) | Concord, NC and 1 more |  |  | Nov 17 |
 | **$4,800** | [Psychiatric Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/psychiatric-clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $27.97-$41.60/hr |  | Nov 19 |
 | **up to $3,000** | [RN-Med/Psych- Part time - Variable shifts](https://nursingjobs.now/jobs/university-hospitals/rn-med-psych-part-time-variable-shifts?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 23 |
 | **up to $3,000** | [RN-Med/Psych- Part time - days](https://nursingjobs.now/jobs/university-hospitals/rn-med-psych-part-time-days?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 17 |

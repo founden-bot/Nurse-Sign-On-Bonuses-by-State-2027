@@ -1,17 +1,17 @@
 ---
 title: "University of Iowa Health Care: Nurse Sign-On Bonuses (2027)"
-description: "220 open nursing jobs at University of Iowa Health Care with a sign-on bonus, up to $20,000. Updated every day."
+description: "216 open nursing jobs at University of Iowa Health Care with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # University of Iowa Health Care: Nurse Sign-On Bonuses (2027)
 
-**220 open nursing jobs at University of Iowa Health Care state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**216 open nursing jobs at University of Iowa Health Care state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In Iowa. [University of Iowa Health Care on NursingJobs.Now](https://nursingjobs.now/employers/university-of-iowa-health-care?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -30,7 +30,6 @@ In Iowa. [University of Iowa Health Care on NursingJobs.Now](https://nursingjobs
 | **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) 60-100%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-60-100?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) 60% M-F Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-60-m-f-nights?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) 80% Nights set schedule or Rotating](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-80-nights-set-schedule-or-rotating?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
-| **up to $12,500** | [Staff Nurse - Adult Short Stay Unit (LL JCP) - Weekend Option Night Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-short-stay-unit-ll-jcp-weekend-option-night-shifts?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Cardiothoracic - Surgery Center 60-100%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-cardiothoracic-surgery-center-60-100?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Cardiothoracic Surgery Center (WEO)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-cardiothoracic-surgery-center-weo?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Child Psychiatry (1JPW) 50%-90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-child-psychiatry-1jpw-50-90?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
@@ -107,11 +106,10 @@ In Iowa. [University of Iowa Health Care on NursingJobs.Now](https://nursingjobs
 | **up to $12,500** | [Staff Nurse - Stem Cell Transplant & Cellular Therapies Unit (3JCP) Night Shifts 50% - 90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-stem-cell-transplant-cellular-therapies-unit-3jcp-night-shifts-50-90?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 20 |
 | **up to $12,500** | [Surgery Center Eye Team Staff Nurse - 100%](https://nursingjobs.now/jobs/university-of-iowa-health-care/surgery-center-eye-team-staff-nurse-100?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 20 |
 | **up to $12,500** | [Staff Nurse - 50% -100% - DeGowin Blood Center Patient Procedure Unit](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-50-100-degowin-blood-center-patient-procedure-unit?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
-| **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) Weekend Option Day/Evening](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-weekend-option-day-evening?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
-| **up to $12,500** | [Staff Nurse - Adult Psychiatry Unit (7RC) Weekend Option Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-psychiatry-unit-7rc-weekend-option-nights?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
 | **up to $12,500** | [Staff Nurse - Geriatric Psychiatry Unit (2JPE) Weekend Option](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-geriatric-psychiatry-unit-2jpe-weekend-option?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
 | **up to $12,500** | [Staff Nurse - Medicine Specialty Unit (6RC) - 60% Weekend Option, Day Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-medicine-specialty-unit-6rc-60-weekend-option-day-shifts?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
 | **up to $12,500** | [Staff Nurse - Transplant and Urology Surgery Center (WEO)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-transplant-and-urology-surgery-center-weo?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 16 |
+| **up to $10,000** | [Staff Nurse - OBGYN Clinic (North Dodge) (90%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-obgyn-clinic-north-dodge-90?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 31 |
 | **up to $10,000** | [Staff Nurse - Neonatal Intensive Care Unit (NICU - Level 8) 90%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-neonatal-intensive-care-unit-nicu-level-8-90?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 29 |
 | **up to $10,000** | [Staff Nurse - Northgate Family Medicine Clinic (60%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-northgate-family-medicine-clinic-60?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 29 |
 | **up to $10,000** | [Staff Nurse - Maternal Child - 90% Days (0700-1930) - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-maternal-child-90-days-0700-1930-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 28 |
@@ -136,9 +134,7 @@ In Iowa. [University of Iowa Health Care on NursingJobs.Now](https://nursingjobs
 | **up to $10,000** | [Staff Nurse - 4C Surgical - 90% Nights - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-4c-surgical-90-nights-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - 4C Surgical-Orthopedic - WEO - 60% Days - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-4c-surgical-orthopedic-weo-60-days-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - 4C Surgical - WEO 60% Nights - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-4c-surgical-weo-60-nights-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
-| **up to $10,000** | [Staff Nurse - 5T Telemetry - 60% Nights - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-5t-telemetry-60-nights-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - 5T Telemetry - 60% Nights WEO - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-5t-telemetry-60-nights-weo-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
-| **up to $10,000** | [Staff Nurse - 5Telemetry - 90% Nights (1900-0730) - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-5telemetry-90-nights-1900-0730-downtown-campus?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - 7JPP Postpartum & Newborn Unit - 50 - 90% Straight Nights](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-7jpp-postpartum-newborn-unit-50-90-straight-nights?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse Adult Neurology/Epilepsy Monitoring (2BT) - 60% Night Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-neurology-epilepsy-monitoring-2bt-60-night-shifts?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse Adult Neurology/Epilepsy Monitoring (2BT) - 90%- Day Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-adult-neurology-epilepsy-monitoring-2bt-90-day-shifts?utm_source=github&utm_medium=bonus-list) | Iowa City, IA |  |  | Dec 22 |

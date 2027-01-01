@@ -1,44 +1,42 @@
 ---
 title: "Clinic RN Sign-On Bonus Jobs by Hospital (2027)"
-description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "101 open Clinic RN jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Clinic RN Sign-On Bonus Jobs by Hospital (2027)
 
-**103 open jobs state a sign-on bonus, at 34 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 31, 2026.**
+**101 open jobs state a sign-on bonus, at 33 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Jan 1, 2027.**
 
 [Clinic RN jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/ambulatory-care-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Avera Health](../employers/avera-health.md) | 19 | $6,000 | $10,000 |
+| [Avera Health](../employers/avera-health.md) | 18 | $6,000 | $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 13 | $15,000 | $15,000 |
-| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 11 | $10,000 | up to $10,000 |
+| [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 12 | $10,000 | up to $10,000 |
+| [Providence](../employers/providence.md) | 8 | $5,000 | $15,000 |
 | [OSF HealthCare](../employers/osf-healthcare.md) | 7 | $5,000 | $5,000 |
-| [Providence](../employers/providence.md) | 7 | $5,000 | $15,000 |
 | [Nebraska Medicine](../employers/nebraska-medicine.md) | 6 | $5,000 | $5,000 |
-| [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | 4 | $7,500 | $10,000 |
 | [SEARHC](../employers/searhc.md) | 4 | $25,000 | $25,000 |
-| [CommonSpirit Health](../employers/commonspirit-health.md) | 3 | $4,800 | $20,000 |
+| [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | $7,500 |
 | [SolutionHealth](../employers/solutionhealth.md) | 3 | $10,000 | $10,000 |
 | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 2 | $10,000 | $10,000 |
+| [CommonSpirit Health](../employers/commonspirit-health.md) | 2 | $12,400 | $20,000 |
 | [Sentara Health](../employers/sentara-health.md) | 2 | $10,000 | $10,000 |
 | [Access: Supports for Living](https://nursingjobs.now/employers/access-supports-for-living?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | $7,500 |
 | [AdventHealth](../employers/adventhealth.md) | 1 | $10,000 | up to $10,000 |
 | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 1 | $15,000 | up to $15,000 |
 | [Bassett Healthcare Network](../employers/bassett-healthcare-network.md) | 1 | $20,000 | $20,000 |
-| [Baxter Health](../employers/baxter-health.md) | 1 | $5,000 | $5,000 |
 | [Boys Town](../employers/boys-town.md) | 1 | $10,000 | up to $10,000 |
-| [CGH Medical Center](../employers/cgh-medical-center.md) | 1 | $10,000 | $10,000 |
 | [Citizens Memorial](../employers/citizens-memorial.md) | 1 | $10,000 | up to $10,000 |
 | [LifePoint Health](../employers/lifepoint-health.md) | 1 | $10,000 | $10,000 |
-| [Monarch](../employers/monarch.md) | 1 | $5,000 | $5,000 |
+| [Monarch](https://nursingjobs.now/employers/monarch?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Monument Health](../employers/monument-health.md) | 1 | $10,000 | up to $10,000 |
 | [MultiCare Health System](../employers/multicare-health-system.md) | 1 | $10,000 | $10,000 |
 | [Oswego Health](../employers/oswego-health.md) | 1 | $15,000 | $15,000 |
@@ -50,6 +48,7 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | [Tucson Medical Center](../employers/tucson-medical-center.md) | 1 | $10,000 | $10,000 |
 | [Tufts Medicine](https://nursingjobs.now/employers/tufts-medicine?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | up to $10,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 1 | $10,000 | $10,000 |
+| [Unity Health](../employers/unity-health.md) | 1 | $2,000 | $2,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 1 | $1,500 | $1,500 |
 
 ## The jobs, the largest bonus first
@@ -73,6 +72,7 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **$15,000** | [RN - Vascular Clinic](https://nursingjobs.now/jobs/sanford-health/rn-vascular-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Dec 2 |
 | **$15,000** | [RN - Foot and Ankle Clinic](https://nursingjobs.now/jobs/sanford-health/rn-foot-and-ankle-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 19 |
 | **$15,000** | [RN Procedures - Neurology Clinic](https://nursingjobs.now/jobs/sanford-health/rn-procedures-neurology-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 19 |
+| **up to $10,000** | [Staff Nurse - OBGYN Clinic (North Dodge) (90%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-obgyn-clinic-north-dodge-90?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse Infectious Disease Clinic](https://nursingjobs.now/jobs/multicare-health-system/registered-nurse-infectious-disease-clinic?utm_source=github&utm_medium=bonus-list) | [MultiCare Health System](../employers/multicare-health-system.md) | Puyallup, Washington and 1 more | $45.62-$65.66/hr | 24 months | Dec 29 |
 | **up to $10,000** | [Staff Nurse - Northgate Family Medicine Clinic (60%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-northgate-family-medicine-clinic-60?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 29 |
 | **up to $10,000** | [Staff Nurse - OBGYN Clinic (North Dodge) (60%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-obgyn-clinic-north-dodge-60?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 28 |
@@ -85,7 +85,6 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **up to $10,000** | [Staff Nurse - Urology Clinic (50% -100%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-urology-clinic-50-100?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **$10,000** | [RN Senior Advantage Clinic](https://nursingjobs.now/jobs/unitedhealth-group/rn-senior-advantage-clinic?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Everett, WA | $29.00-$52.00/hr |  | Dec 18 |
 | **$10,000** | [Registered Nurse-Physician Practice](https://nursingjobs.now/jobs/sentara-health/registered-nurse-physician-practice?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Norfolk, VA and 1 more | $38.01-$55.42/hr |  | Dec 17 |
-| **$10,000** | [Outpatient Registered Nurse - RN - New Albany, MS](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-new-albany-ms?utm_source=github&utm_medium=bonus-list) | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | New Albany, MS |  |  | Dec 17 |
 | **up to $10,000** | [Registered Nurse (RN)- Clinic](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-clinic?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 17 |
 | **up to $10,000** | [Staff Nurse -Digestive Health Clinic (50%)](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-digestive-health-clinic-50?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
 | **up to $10,000** | [Staff Nurse - Neurology Clinic (Movement Division RN) 60%](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-neurology-clinic-movement-division-rn-60?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 16 |
@@ -113,7 +112,6 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **$10,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / UroGyn Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-urogyn-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 23 |
 | **$10,000** | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Clyde, NC |  | 24 months | Nov 18 |
 | **$10,000** | [RN - Walk In Clinic](https://nursingjobs.now/jobs/sanford-health/rn-walk-in-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $29.50-$44.50/hr |  | Nov 18 |
-| **$10,000** | [RN, Clinic Education and QI Coordinator-$$](https://nursingjobs.now/jobs/cgh-medical-center/rn-clinic-education-and-qi-coordinator?utm_source=github&utm_medium=bonus-list) | [CGH Medical Center](../employers/cgh-medical-center.md) | IL | $35.72-$53.58/hr |  | Nov 17 |
 | **$7,500** | [RN - Clinic (Float)](https://nursingjobs.now/jobs/access-supports-for-living/rn-clinic-float?utm_source=github&utm_medium=bonus-list) | [Access: Supports for Living](https://nursingjobs.now/employers/access-supports-for-living?utm_source=github&utm_medium=bonus-list) | Middletown, NY | $48.07/hr |  | Dec 11 |
 | **$7,500** | [Outpatient Registered Nurse - RN - Harrisburg, PA](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-harrisburg-pa?utm_source=github&utm_medium=bonus-list) | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | Harrisburg, PA | $39.88-$48.22/hr |  | Dec 10 |
 | **$7,500** | [Outpatient Registered Nurse - RN - New Bloomfield, PA](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-new-bloomfield-pa?utm_source=github&utm_medium=bonus-list) | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | New Bloomfield, PA | $39.88-$48.22/hr |  | Nov 23 |
@@ -127,17 +125,17 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / Infectious Disease Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-infectious?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $20.25-$44.25/hr |  | Nov 23 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / McGreevy 7th Ave Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-mcgreevy-7th-ave?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $20.25-$44.25/hr |  | Nov 23 |
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Spencer Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-spencer-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Spencer, IA | $22.50-$44.25/hr |  | Nov 23 |
-| **$5,000** | [Clinic RN](https://nursingjobs.now/jobs/providence/clinic-rn?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Medford, OR and 1 more | $37.41-$60.84/hr |  | Dec 23 |
+| **$5,000** | [Clinic RN - UROLOGY](https://nursingjobs.now/jobs/providence/clinic-rn-urology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Medford, OR and 1 more | $39.19-$65.27/hr |  | Dec 31 |
+| **$5,000** | [Clinic RN](https://nursingjobs.now/jobs/providence/clinic-rn?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Medford, OR | $39.19-$60.84/hr |  | Dec 23 |
 | **up to $5,000** | [Clinic Nurse](https://nursingjobs.now/jobs/sarah-bush-lincoln/clinic-nurse?utm_source=github&utm_medium=bonus-list) | [Sarah Bush Lincoln](../employers/sarah-bush-lincoln.md) | Mattoon, IL and 1 more | $20.59-$37/hr |  | Dec 21 |
 | **$5,000** | [Clinic Nurse - Ophthalmology](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-ophthalmology?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 18 |
 | **$5,000** | [Clinic Nurse - Women's Health](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-women-s-health?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 18 |
-| **$5,000** | [Registered Nurse (RN), Clinic - Baxter Health College Street Family Clinic](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-clinic-baxter-health-college-street-family-clinic?utm_source=github&utm_medium=bonus-list) | [Baxter Health](../employers/baxter-health.md) | Mountain Home, AR |  |  | Dec 16 |
 | **$5,000** | [Clinic RN - Full Time](https://nursingjobs.now/jobs/providence/clinic-rn-full-time?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Medford, OR | $39.19-$60.84/hr |  | Dec 15 |
 | **$5,000** | [Clinic Nurse - Internal Medicine Specialty](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-internal-medicine-specialty?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 15 |
+| **$5,000** | [Clinic RN - Neurology](https://nursingjobs.now/jobs/providence/clinic-rn-neurology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Medford, OR | $39.19-$60.84/hr |  | Dec 9 |
 | **$5,000** | [Registered Nurse - Primary Care](https://nursingjobs.now/jobs/trihealth/registered-nurse-primary-care?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Cincinnati, OH |  |  | Dec 8 |
 | **$5,000** | [Clinic Nurse - Multi-Organ Transplant](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-multi-organ-transplant?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 8 |
-| **$5,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / Family Med Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-family-med-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | O'Neill, NE | $20.25-$44.25/hr |  | Dec 7 |
-| **$5,000** | [Registered Nurse, Crisis & Urgent Care Services](https://nursingjobs.now/jobs/monarch/registered-nurse-crisis-urgent-care-services?utm_source=github&utm_medium=bonus-list) | [Monarch](../employers/monarch.md) | Concord, NC |  |  | Dec 7 |
+| **$5,000** | [Registered Nurse, Crisis & Urgent Care Services](https://nursingjobs.now/jobs/monarch/registered-nurse-crisis-urgent-care-services?utm_source=github&utm_medium=bonus-list) | [Monarch](https://nursingjobs.now/employers/monarch?utm_source=github&utm_medium=bonus-list) | Concord, NC |  |  | Dec 7 |
 | **$5,000** | [Clinic RN - Cardiology](https://nursingjobs.now/jobs/providence/clinic-rn-cardiology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Spokane, WA and 1 more | $37.41-$68.03/hr |  | Dec 2 |
 | **$5,000** | [Registered Nurse RN Family Practice Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-family-practice-clinic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Chenoa, IL and 1 more | $31.84-$47.52/hr |  | Dec 2 |
 | **$5,000** | [Clinic Nurse - Pain Clinic at Village Pointe](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-pain-clinic-at-village-pointe?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 2 |
@@ -149,15 +147,14 @@ description: "103 open Clinic RN jobs with a sign-on bonus, $10,000 in the middl
 | **$5,000** | [Registered Nurse RN Clinic Float](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-clinic-float?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Bloomington, IL | $31.84-$47.52/hr |  | Nov 20 |
 | **$5,000** | [Outpatient Registered Nurse - RN - Colville, WA](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-colville-wa?utm_source=github&utm_medium=bonus-list) | [Fresenius Medical Care](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=bonus-list) | Colville, WA | $29.00-$50.00/hr |  | Nov 20 |
 | **$4,800** | [Family Clinic RN Lead](https://nursingjobs.now/jobs/commonspirit-health/family-clinic-rn-lead?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $29.36-$43.68/hr |  | Nov 19 |
-| **$4,800** | [Lead Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/lead-clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $29.36-$43.68/hr |  | Nov 17 |
 | **$4,000** | [Registered Nurse RN Endocrinology Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-endocrinology-clinic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Rockford, IL | $37.60-$48.71/hr | 24 months | Dec 2 |
-| **$3,000** | [Clinic RN - NEUROLOGY](https://nursingjobs.now/jobs/providence/clinic-rn-neurology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Richland, WA and 1 more | $39.19-$60.84/hr |  | Dec 11 |
 | **$3,000** | [Registered Nurse - Primary Care](https://nursingjobs.now/jobs/premise-health/registered-nurse-primary-care?utm_source=github&utm_medium=bonus-list) | [Premise Health](https://nursingjobs.now/employers/premise-health?utm_source=github&utm_medium=bonus-list) | Elko, Nevada | $33.60-$42.00/hr |  | Dec 10 |
 | **$3,000** | [Clinic RN and Associate Clinic RN - Rheumatology](https://nursingjobs.now/jobs/providence/clinic-rn-and-associate-clinic-rn-rheumatology?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Kennewick, WA |  |  | Dec 4 |
 | **$3,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / McGreevy Main 7th Ave Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-mcgreevy-main-7th-ave-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 24 |
 | **$2,500** | [Clinic Nurse - Part Time - General Cardiology](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-part-time-general-cardiology?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 9 |
 | **$2,500** | [Registered Nurse RN Villagreen Primary Care Clinic](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-rn-villagreen-primary-care-clinic?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Rockford, IL | $37.60-$48.71/hr | 24 months | Dec 2 |
 | **up to $2,500** | [Registered Nurse (RN) / Family Medicine Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | Yankton, SD | $29.50-$44.25/hr |  | Nov 23 |
+| **$2,000** | [Registered Nurse Clinic RN, FT, $2,000 sign-on-bonus](https://nursingjobs.now/jobs/unity-health/registered-nurse-clinic-rn-ft-2-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Unity Health](../employers/unity-health.md) | Searcy, AR |  |  | Dec 31 |
 | **$1,500** | [RN-Outpatient Services- $1500 Sign On Bonus](https://nursingjobs.now/jobs/universal-health-services/rn-outpatient-services-1500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Atlanta, GA |  |  | Dec 4 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)

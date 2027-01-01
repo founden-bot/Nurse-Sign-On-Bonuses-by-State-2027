@@ -1,17 +1,17 @@
 ---
 title: "UnitedHealth Group: Nurse Sign-On Bonuses (2027)"
-description: "402 open nursing jobs at UnitedHealth Group with a sign-on bonus, up to $40,000. Updated every day."
+description: "405 open nursing jobs at UnitedHealth Group with a sign-on bonus, up to $40,000. Updated every day."
 ---
 
 # UnitedHealth Group: Nurse Sign-On Bonuses (2027)
 
-**402 open nursing jobs at UnitedHealth Group state a sign-on bonus: $10,000 in the middle, $40,000 at most. Updated Dec 31, 2026.**
+**405 open nursing jobs at UnitedHealth Group state a sign-on bonus: $10,000 in the middle, $40,000 at most. Updated Jan 1, 2027.**
 
 In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, District of Columbia, Florida, Georgia, Hawaii, Idaho, Illinois, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Michigan, Minnesota, Mississippi, Missouri, Nevada, New Hampshire, New Jersey, New Mexico, New York, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Virginia, Washington, West Virginia, Wisconsin. [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -79,6 +79,7 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **$25,000** | [Nurse Practitioner - HouseCalls - Statewide Traveler, CA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ca?utm_source=github&utm_medium=bonus-list) | Sacramento, CA |  |  | Dec 7 |
 | **$25,000** | [Nurse Practitioner - HouseCalls - Statewide Traveler, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ia?utm_source=github&utm_medium=bonus-list) | Des Moines, IA |  |  | Dec 4 |
 | **$25,000** | [Advanced Practice Provider, HouseCalls - Idaho Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/advanced-practice-provider-housecalls-idaho-statewide-traveler?utm_source=github&utm_medium=bonus-list) | Boise, ID |  |  | Dec 1 |
+| **$20,000** | [NP or PA - Housecalls in Hartford and Litchfield Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-hartford-and-litchfield-counties-ct?utm_source=github&utm_medium=bonus-list) | Hartford, CT |  |  | Dec 31 |
 | **$20,000** | [Full-time HouseCalls Nurse Practitioner - Grayson and Fannin Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-grayson-and-fannin-counties-tx?utm_source=github&utm_medium=bonus-list) | Sherman, TX |  |  | Dec 30 |
 | **$20,000** | [Full-time HouseCalls Nurse Practitioner - Harrison, Marion, Gregg Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-harrison-marion-gregg-counties-tx?utm_source=github&utm_medium=bonus-list) | Marshall, TX |  |  | Dec 30 |
 | **$20,000** | [NP or PA - HouseCalls in Hartford and New Haven Counties, CT](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-hartford-and-new-haven-counties-ct?utm_source=github&utm_medium=bonus-list) | Hartford, CT |  |  | Dec 30 |
@@ -158,7 +159,6 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **$20,000** | [Nurse Practitioner - HouseCalls - Kent, New Castle - DE](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-kent-new-castle-de?utm_source=github&utm_medium=bonus-list) | Dover, DE |  |  | Dec 9 |
 | **$20,000** | [Nurse Practitioner or PA HouseCalls - Bernalillo, Valencia, NM](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-or-pa-housecalls-bernalillo-valencia-nm?utm_source=github&utm_medium=bonus-list) | Albuquerque, NM |  |  | Dec 9 |
 | **up to $20,000** | [Telephonic Nurse Practitioner - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-nj-license-required?utm_source=github&utm_medium=bonus-list) | Newark, NJ and 1 more |  |  | Dec 9 |
-| **up to $20,000** | [Telephonic Nurse Practitioner (Part-Time) - NJ License Required](https://nursingjobs.now/jobs/unitedhealth-group/telephonic-nurse-practitioner-part-time-nj-license-required?utm_source=github&utm_medium=bonus-list) | Newark, NJ and 1 more |  |  | Dec 9 |
 | **$20,000** | [NP or PA HouseCalls in Hertford, Gates, and Chowan Counties, NC](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-in-hertford-gates-and-chowan-counties-nc?utm_source=github&utm_medium=bonus-list) | Ahoskie, NC |  |  | Dec 7 |
 | **$20,000** | [Nurse Practitioner, HouseCalls - Adair, Macon, Sullivan Counties, MO](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-adair-macon-sullivan-counties-mo?utm_source=github&utm_medium=bonus-list) | Kirksville, MO |  |  | Dec 7 |
 | **$20,000** | [Nurse Practitioner, HouseCalls - Lincoln, Pike Counties, MO](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-lincoln-pike-counties-mo?utm_source=github&utm_medium=bonus-list) | Bowling Green, MO |  |  | Dec 7 |
@@ -181,6 +181,7 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **$15,000** | [RN Clinical Manager Hospice - Boston](https://nursingjobs.now/jobs/unitedhealth-group/rn-clinical-manager-hospice-boston?utm_source=github&utm_medium=bonus-list) | Boston, MA | $118,000-$122,968/yr |  | Dec 18 |
 | **$15,000** | [RN Admit (Weekday)](https://nursingjobs.now/jobs/unitedhealth-group/rn-admit-weekday?utm_source=github&utm_medium=bonus-list) | Marlborough, MA | $41.71-$62.57/hr |  | Dec 2 |
 | **$15,000** | [RN Admit (Weekend Role)](https://nursingjobs.now/jobs/unitedhealth-group/rn-admit-weekend-role?utm_source=github&utm_medium=bonus-list) | Marlborough, MA | $41.71-$62.57/hr |  | Dec 2 |
+| **$10,000** | [Nurse Practitioner or Physician Assistant HouseCalls - Marion, Johnson - IN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-or-physician-assistant-housecalls-marion-johnson-in?utm_source=github&utm_medium=bonus-list) | Indianapolis, IN |  |  | Dec 31 |
 | **$10,000** | [Full-time HouseCalls Nurse Practitioner - Bexar and Medina Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-bexar-and-medina-counties-tx?utm_source=github&utm_medium=bonus-list) | San Antonio, TX |  |  | Dec 30 |
 | **$10,000** | [Full-time HouseCalls Nurse Practitioner - Dallas and Ellis Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-dallas-and-ellis-counties-tx?utm_source=github&utm_medium=bonus-list) | Dallas, TX |  |  | Dec 30 |
 | **$10,000** | [Full-time HouseCalls Nurse Practitioner - Hunt and Rockwall Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-hunt-and-rockwall-counties-tx?utm_source=github&utm_medium=bonus-list) | Greenville, TX |  |  | Dec 30 |
@@ -244,6 +245,7 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **$10,000** | [Part Time Nurse Practitioner, HouseCalls - Drew, Desha Counties AR](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-drew-desha-counties-ar?utm_source=github&utm_medium=bonus-list) | Monticello, AR |  |  | Dec 28 |
 | **$10,000** | [Part Time Nurse Practitioner, HouseCalls - Ouachita, Union Counties, AR](https://nursingjobs.now/jobs/unitedhealth-group/part-time-nurse-practitioner-housecalls-ouachita-union-counties-ar?utm_source=github&utm_medium=bonus-list) | El Dorado, AR |  |  | Dec 28 |
 | **$10,000** | [Part-time (24 hpw) HouseCalls Nurse Practitioner - Llano and Blanco Counties, TX](https://nursingjobs.now/jobs/unitedhealth-group/part-time-24-hpw-housecalls-nurse-practitioner-llano-and-blanco-counties-tx?utm_source=github&utm_medium=bonus-list) | Kingsland, TX |  |  | Dec 24 |
+| **$10,000** | [Part-time (20 hpw) HouseCalls Nurse Practitioner or Physician Assistant - Washita and Custer Counties, OK](https://nursingjobs.now/jobs/unitedhealth-group/part-time-20-hpw-housecalls-nurse-practitioner-or-physician-assistant-washita-and-custer?utm_source=github&utm_medium=bonus-list) | Custer City, OK |  |  | Dec 23 |
 | **$10,000** | [House Calls NP or PA - Dillon and Marion Counties SC](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-np-or-pa-dillon-and-marion-counties-sc?utm_source=github&utm_medium=bonus-list) | Dillon, SC |  |  | Dec 22 |
 | **$10,000** | [Nurse Practitioner, HouseCalls- Barton, Jasper , Missouri](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-barton-jasper-missouri?utm_source=github&utm_medium=bonus-list) | Joplin, MO |  |  | Dec 22 |
 | **$10,000** | [Nurse Practitioner, HouseCalls- Bates, Cedar, St. Clair, Vernon Missouri](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-bates-cedar-st-clair-vernon-missouri?utm_source=github&utm_medium=bonus-list) | Nevada, MO |  |  | Dec 22 |
@@ -322,13 +324,13 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **$10,000** | [Hospice Executive Director (RN)](https://nursingjobs.now/jobs/unitedhealth-group/hospice-executive-director-rn?utm_source=github&utm_medium=bonus-list) | Edina, MN | $93,156-$139,734/yr |  | Dec 2 |
 | **$10,000** | [Nurse Practitioner or Physician Assistant SCC, Part Time - Elkhart, St. Joseph, Kosciusko, and Marshall, IN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-or-physician-assistant-scc-part-time-elkhart-st-joseph-kosciusko-and?utm_source=github&utm_medium=bonus-list) | Goshen, IN |  |  | Dec 2 |
 | **$10,000** | [Registered Nurse, Home Health (Weekend Role)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-weekend-role?utm_source=github&utm_medium=bonus-list) | West Bridgewater, MA | $41.71-$62.57/hr |  | Dec 2 |
-| **$10,000** | [RN Admit](https://nursingjobs.now/jobs/unitedhealth-group/rn-admit?utm_source=github&utm_medium=bonus-list) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - EAST BAY/PAWTUCKET/CENTRAL FALLS](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-east-bay-pawtucket-central-falls?utm_source=github&utm_medium=bonus-list) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - KENT/WASHINGTON COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-kent-washington-counties?utm_source=github&utm_medium=bonus-list) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - WASHINGTON/SOUTH COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-washington-south-counties?utm_source=github&utm_medium=bonus-list) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=bonus-list) | Warwick, RI | $38.09-$57.13/hr |  | Dec 1 |
 | **$10,000** | [Afterhours Registered Nurse- Hospice 7on/7off schedule](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-registered-nurse-hospice-7on-7off-schedule?utm_source=github&utm_medium=bonus-list) | Shreveport, LA | $70,832-$106,248/yr |  | Nov 30 |
 | **$10,000** | [NP or PA - HouseCalls - De Kalb, Noble, Steuben, IN](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-de-kalb-noble-steuben-in?utm_source=github&utm_medium=bonus-list) | Fort Wayne, IN |  |  | Nov 30 |
+| **$7,500** | [RN Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | Covington, GA and 1 more | $36.27-$54.41/hr |  | Dec 31 |
 | **$7,500** | [RN Field Case Manager, Care at Home - King, Pierce or Snohomish County, WA](https://nursingjobs.now/jobs/unitedhealth-group/rn-field-case-manager-care-at-home-king-pierce-or-snohomish-county-wa?utm_source=github&utm_medium=bonus-list) | Seattle, WA | $91,500-$137,000/yr |  | Dec 30 |
 | **$7,500** | [Office Nurse Manager RN](https://nursingjobs.now/jobs/unitedhealth-group/office-nurse-manager-rn?utm_source=github&utm_medium=bonus-list) | Wilson, NC | $85,196-$95,000/yr |  | Dec 29 |
 | **$7,500** | [RN On-Call After Hours Hospice - Milford, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-on-call-after-hours-hospice-milford-de?utm_source=github&utm_medium=bonus-list) | Milford, DE | $79,600-$119,400/yr |  | Dec 23 |
@@ -336,23 +338,20 @@ In Alabama, Arizona, Arkansas, California, Colorado, Connecticut, Delaware, Dist
 | **up to $7,500** | [Hospice RN Nurse](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-nurse?utm_source=github&utm_medium=bonus-list) | Roseburg, OR | $100,000-$114,400/yr |  | Dec 22 |
 | **$7,500** | [RN Registered Nurse Weekend](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-weekend?utm_source=github&utm_medium=bonus-list) | Lawrenceville, GA | $36.27-$54.41/hr |  | Dec 17 |
 | **$7,500** | [RN Sleep Medicine Corvallis, OR](https://nursingjobs.now/jobs/unitedhealth-group/rn-sleep-medicine-corvallis-or?utm_source=github&utm_medium=bonus-list) | Corvallis, OR | $29.00-$52.00/hr |  | Dec 17 |
-| **$7,500** | [Registered Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-ft?utm_source=github&utm_medium=bonus-list) | Monroe, GA and 1 more | $32.65-$57.13/hr |  | Dec 16 |
+| **$7,500** | [Registered Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-ft?utm_source=github&utm_medium=bonus-list) | Monroe, GA | $38.09-$57.13/hr |  | Dec 16 |
 | **$7,500** | [Afterhours RN-7on/7off](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-7on-7off?utm_source=github&utm_medium=bonus-list) | Bowling Green, MO | $67,104-$100,656/yr |  | Dec 15 |
 | **$7,500** | [Registered Nurse Home Health $7,500 Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-7-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Austintown Township, OH and 1 more | $36.27-$59.15/hr |  | Dec 14 |
 | **$7,500** | [Registered Nurse, Senior Community Care - Rockaway and Long Beach](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-senior-community-care-rockaway-and-long-beach?utm_source=github&utm_medium=bonus-list) | Long Beach, NY | $60,200-$107,400/yr |  | Dec 11 |
-| **$7,500** | [RN Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse?utm_source=github&utm_medium=bonus-list) | Monroe, GA | $36.27-$54.41/hr |  | Dec 8 |
 | **$7,500** | [RN \* Sign On Bonus $7,500 (At Home Healthcare-Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-sign-on-bonus-7-500-at-home-healthcare-denver?utm_source=github&utm_medium=bonus-list) | Denver, CO | $39.90-$59.85/hr |  | Dec 7 |
 | **$7,500** | [RN Case Manager- Hospice- Tucson](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-tucson?utm_source=github&utm_medium=bonus-list) | Tucson, AZ | $83,200-$93,600/yr |  | Dec 2 |
 | **$7,500** | [Hospice FT RN Case Manager- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-ft-rn-case-manager-flagstaff-az?utm_source=github&utm_medium=bonus-list) | Flagstaff, AZ | $79,600-$119,400/yr |  | Dec 1 |
 | **$7,500** | [Hospice RN Case Manager After Hours Weekends- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-after-hours-weekends-flagstaff-az?utm_source=github&utm_medium=bonus-list) | Flagstaff, AZ | $74,560-$111,840/yr |  | Dec 1 |
+| **$5,000** | [LPN - Burlington - Atrius Health](https://nursingjobs.now/jobs/unitedhealth-group/lpn-burlington-atrius-health?utm_source=github&utm_medium=bonus-list) | Burlington, MA | $20.00-$36.00/hr |  | Dec 31 |
 | **$5,000** | [Licensed Practical Nurse FT](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-ft?utm_source=github&utm_medium=bonus-list) | Monroe, GA | $23.63-$37.31/hr |  | Dec 29 |
 | **$5,000** | [NP - Per Diem - Senior Community Care - Multiple counties](https://nursingjobs.now/jobs/unitedhealth-group/np-per-diem-senior-community-care-multiple-counties?utm_source=github&utm_medium=bonus-list) | Barrington, RI | $53.00-$79.00/hr |  | Dec 28 |
 | **$5,000** | [Hospice RN - Fayetteville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-fayetteville-nc-full-time?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC | $79,000-$84,000/yr |  | Dec 23 |
-| **$5,000** | [NP/PA, Patient Connect, Per Assessment, Senior Community Care - Lewis, Thurston Counties WA](https://nursingjobs.now/jobs/unitedhealth-group/np-pa-patient-connect-per-assessment-senior-community-care-lewis-thurston-counties-wa?utm_source=github&utm_medium=bonus-list) | Chehalis, WA | $90.00-$155.00/hr |  | Dec 23 |
-| **$5,000** | [Registered Nurse RN Weekend SIGN ON BONUS 5,000](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn-weekend-sign-on-bonus-5-000?utm_source=github&utm_medium=bonus-list) | Spring Hill, FL | $34.46-$51.69/hr |  | Dec 23 |
-| **$5,000** | [Licensed Practical Nurse (LPN) - Annual Wellness Visits](https://nursingjobs.now/jobs/unitedhealth-group/licensed-practical-nurse-lpn-annual-wellness-visits?utm_source=github&utm_medium=bonus-list) | Gahanna, OH | $20-$36/hr |  | Dec 22 |
 
-The 336 largest of 402. [All of them, with filters](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=bonus-list).
+The 335 largest of 405. [All of them, with filters](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

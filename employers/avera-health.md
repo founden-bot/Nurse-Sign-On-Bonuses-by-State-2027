@@ -1,17 +1,17 @@
 ---
 title: "Avera Health: Nurse Sign-On Bonuses (2027)"
-description: "119 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
+description: "117 open nursing jobs at Avera Health with a sign-on bonus, up to $100,000. Updated every day."
 ---
 
 # Avera Health: Nurse Sign-On Bonuses (2027)
 
-**119 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Dec 31, 2026.**
+**117 open nursing jobs at Avera Health state a sign-on bonus: $10,000 in the middle, $100,000 at most. Updated Jan 1, 2027.**
 
 In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on NursingJobs.Now](https://nursingjobs.now/employers/avera-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -30,7 +30,6 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **up to $18,000** | [Licensed Practical Nurse (LPN) or Registered Nurse (RN) / Transitional Care Unit](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-or-registered-nurse-rn-transitional-care-unit?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $25.00-$49.50/hr |  | Nov 24 |
 | **$18,000** | [Registered Nurse (RN) / Behavioral Health Senior Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-behavioral-health-senior-unit?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr | 36 months | Nov 23 |
 | **$18,000** | [Registered Nurse (RN) / The Link](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-the-link?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr | 36 months | Nov 23 |
-| **up to $15,000** | [Registered Nurse (RN) / ICU](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-icu?utm_source=github&utm_medium=bonus-list) | Mitchell, SD and 1 more | $33.00-$49.50/hr |  | Dec 24 |
 | **$15,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-long-term-care?utm_source=github&utm_medium=bonus-list) | Creighton, NE and 5 more | $25-$52.50/hr |  | Dec 24 |
 | **up to $15,000** | [Registered Nurse (RN) / Cardiac Rehab](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-cardiac-rehab?utm_source=github&utm_medium=bonus-list) | Pierre, SD | $29.50-$44.25/hr |  | Dec 22 |
 | **up to $15,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Behavioral Health / Addiction Adolescent Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-behavioral-health-addiction?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $25.00-$49.50/hr |  | Dec 16 |
@@ -43,6 +42,7 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$15,000** | [Registered Nurse / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-long-term-care?utm_source=github&utm_medium=bonus-list) | Creighton, NE | $33.00-$49.50/hr |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse (RN) / Behavioral Health Adult C Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-behavioral-health-adult-c-unit?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse (RN) / Behavioral Health Child Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-behavioral-health-child-unit?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $33.00-$49.50/hr |  | Nov 24 |
+| **up to $15,000** | [Registered Nurse (RN) / Dialysis](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=bonus-list) | Yankton, SD and 3 more | $33-$60.50/hr |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse (RN) - New Grad - May 2027](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-new-grad-may-2027?utm_source=github&utm_medium=bonus-list) | Pierre, SD and 1 more | $33.00-$49.50/hr |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Behavioral Health Child Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-behavioral-health-child-unit?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $25.00-$49.50/hr |  | Nov 24 |
 | **up to $15,000** | [Registered Nurse (RN) / Same Day Surgery PACU](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-same-day-surgery-pacu?utm_source=github&utm_medium=bonus-list) | Pierre, SD | $33.00-$49.50/hr |  | Nov 24 |
@@ -71,7 +71,6 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$10,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Neurosurgery Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-neurosurgery-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Dec 3 |
 | **$10,000** | [Registered Nurse (RN) / Pediatric Pulmonology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-pulmonology-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $29.50-$44.25/hr |  | Dec 2 |
 | **up to $10,000** | [Registered Nurse (RN) / Endo](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-endo?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $33.50-$49.50/hr |  | Dec 1 |
-| **$10,000** | [Registered Nurse (RN) / Dialysis](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=bonus-list) | Milbank, SD and 4 more | $33-$60.50/hr |  | Nov 24 |
 | **up to $10,000** | [Registered Nurse (RN), Licensed Practical Nurse (LPN) / Clinic Float](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-licensed-practical-nurse-lpn-clinic-float?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $22.50-$44.25/hr |  | Nov 24 |
 | **up to $10,000** | [Registered Nurse (RN), Licensed Practical Nurse (LPN), Medical Assistant (MA) / Cardiology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-licensed-practical-nurse-lpn-medical-assistant-ma-cardiology-clinic?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $20.25-$44.25/hr |  | Nov 24 |
 | **up to $10,000** | [Registered Nurse (RN), Licensed Practical Nurse (LPN), Medical Assistant (MA) / Family Medicine](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-licensed-practical-nurse-lpn-medical-assistant-ma-family-medicine?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $20.25-$44.25/hr |  | Nov 24 |
@@ -87,6 +86,7 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$10,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / UroGyn Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-urogyn-clinic?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $22.50-$44.25/hr |  | Nov 23 |
 | **$10,000** | [RN](https://nursingjobs.now/jobs/avera-health/rn?utm_source=github&utm_medium=bonus-list) | Sibley, IA and 1 more |  |  | Nov 23 |
 | **$8,000** | [Registered Nurse (RN) Case Manager / Homecare Gregory](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-case-manager-homecare-gregory?utm_source=github&utm_medium=bonus-list) | Gregory, SD | $33.00-$49.50/hr |  | Dec 17 |
+| **up to $7,500** | [Registered Nurse (RN) / ICU](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-icu?utm_source=github&utm_medium=bonus-list) | Yankton, SD and 1 more | $33.00-$49.50/hr |  | Dec 31 |
 | **$7,500** | [Registered Nurse (RN) Case Manager / Avera Health Plans Medical Management](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-case-manager-avera-health-plans-medical-management?utm_source=github&utm_medium=bonus-list) | Sioux Falls, SD | $31.50-$47.25/hr |  | Dec 28 |
 | **up to $7,500** | [Registered Nurse (RN) / Pre-Post Operative](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pre-post-operative?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $33.00-$49.50/hr |  | Dec 14 |
 | **up to $7,500** | [Registered Nurse (RN) , Licensed Practical Nurse (LPN) / Dialysis](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-licensed-practical-nurse-lpn-dialysis?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $25.00-$49.50/hr |  | Nov 24 |
@@ -105,8 +105,6 @@ In Iowa, Minnesota, Montana, Nebraska, South Dakota, Wyoming. [Avera Health on N
 | **$6,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Spencer Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-spencer-clinic?utm_source=github&utm_medium=bonus-list) | Spencer, IA | $22.50-$44.25/hr |  | Nov 23 |
 | **$5,000** | [Registered Nurse (RN) Critical Care/Med Surg Combo](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-critical-care-med-surg-combo?utm_source=github&utm_medium=bonus-list) | Spirit Lake, IA |  |  | Dec 18 |
 | **$5,000** | [Nursing Assistant or Certified Nurse Assistant / Long Term Care](https://nursingjobs.now/jobs/avera-health/nursing-assistant-or-certified-nurse-assistant-long-term-care?utm_source=github&utm_medium=bonus-list) | Parkston, SD | $19.00-$26.25/hr |  | Dec 16 |
-| **up to $5,000** | [Registered Nurse (RN) / Oncology - Chemo](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-oncology-chemo?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $31.50-$47.25/hr |  | Dec 7 |
-| **$5,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / Family Med Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-family-med-clinic?utm_source=github&utm_medium=bonus-list) | O'Neill, NE | $20.25-$44.25/hr |  | Dec 7 |
 | **$5,000** | [Licensed Practical Nurse (LPN) / Pain Clinic](https://nursingjobs.now/jobs/avera-health/licensed-practical-nurse-lpn-pain-clinic?utm_source=github&utm_medium=bonus-list) | Aberdeen, SD | $25.00-$35.00/hr |  | Dec 4 |
 | **up to $5,000** | [Registered Nurse (RN) / Oncology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-oncology-clinic?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $29.50-$44.25/hr |  | Nov 24 |
 | **up to $5,000** | [Registered Nurse (RN) / Podiatry Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-podiatry-clinic?utm_source=github&utm_medium=bonus-list) | Yankton, SD | $29.50-$44.25/hr |  | Nov 24 |

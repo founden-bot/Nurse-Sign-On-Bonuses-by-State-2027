@@ -1,17 +1,17 @@
 ---
 title: "VCU Health: Nurse Sign-On Bonuses (2027)"
-description: "25 open nursing jobs at VCU Health with a sign-on bonus, up to $25,000. Updated every day."
+description: "24 open nursing jobs at VCU Health with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # VCU Health: Nurse Sign-On Bonuses (2027)
 
-**25 open nursing jobs at VCU Health state a sign-on bonus: $15,000 in the middle, $25,000 at most. Updated Dec 31, 2026.**
+**24 open nursing jobs at VCU Health state a sign-on bonus: $15,000 in the middle, $25,000 at most. Updated Jan 1, 2027.**
 
 In Virginia. [VCU Health on NursingJobs.Now](https://nursingjobs.now/employers/vcu-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@ In Virginia. [VCU Health on NursingJobs.Now](https://nursingjobs.now/employers/v
 | **$15,000** | [Registered Nurse (RN) - Care Coordinator - Weekend Float](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-care-coordinator-weekend-float?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $73,133-$120,744/yr |  | Dec 14 |
 | **$15,000** | [Registered Nurse (RN) Cardiac - Operating Room - Rotating](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-cardiac-operating-room-rotating?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $36.38-$54.58/hr |  | Dec 10 |
 | **$15,000** | [Registered Nurse (RN) - Pediatric Operating Room - Days/Evenings](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-pediatric-operating-room-days-evenings?utm_source=github&utm_medium=bonus-list) | Richmond, VA |  |  | Dec 10 |
-| **$15,000** | [Registered Nurse (RN) - Ambulatory Operating Room - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-ambulatory-operating-room-days?utm_source=github&utm_medium=bonus-list) | Richmond, VA |  |  | Dec 9 |
 | **$15,000** | [Registered Nurse (RN) - Care Coordinator - Medicine](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-care-coordinator-medicine?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $73,133-$120,744/yr |  | Dec 8 |
 | **$15,000** | [Clinical Coordinator (RN) - Ambulatory Operating Room - Days](https://nursingjobs.now/jobs/vcu-health/clinical-coordinator-rn-ambulatory-operating-room-days?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $37.62-$64.22/hr |  | Dec 3 |
 | **$15,000** | [Registered Nurse (RN) - Oncology Clinic - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-oncology-clinic-days?utm_source=github&utm_medium=bonus-list) | Richmond, VA | $31-$58.05/hr |  | Dec 1 |

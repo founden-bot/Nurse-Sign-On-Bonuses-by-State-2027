@@ -1,21 +1,22 @@
 ---
 title: "Memorial Healthcare System (South Florida): Nurse Sign-On Bonuses (2027)"
-description: "59 open nursing jobs at Memorial Healthcare System (South Florida) with a sign-on bonus, up to $25,000. Updated every day."
+description: "62 open nursing jobs at Memorial Healthcare System (South Florida) with a sign-on bonus, up to $25,000. Updated every day."
 ---
 
 # Memorial Healthcare System (South Florida): Nurse Sign-On Bonuses (2027)
 
-**59 open nursing jobs at Memorial Healthcare System (South Florida) state a sign-on bonus: $15,000 in the middle, $25,000 at most. Updated Dec 31, 2026.**
+**62 open nursing jobs at Memorial Healthcare System (South Florida) state a sign-on bonus: $15,000 in the middle, $25,000 at most. Updated Jan 1, 2027.**
 
 In Florida. [Memorial Healthcare System (South Florida) on NursingJobs.Now](https://nursingjobs.now/employers/memorial-healthcare-system?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$25,000** | [Certified Nurse Midwife - Inpatient & Outpatient - FT - Days - $25K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/certified-nurse-midwife-inpatient-outpatient-ft-days-25k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 30 |
+| **$20,000** | [RN - Specialty II - Labor & Delivery - FT - Days - $20K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-labor-delivery-ft-days-20k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 31 |
 | **$20,000** | [RN II Specialty - OR - FT - 2nd Shift (4 -10 hr shifts) - $20K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-ii-specialty-or-ft-2nd-shift-4-10-hr-shifts-20k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 29 |
 | **$20,000** | [RN - Specialty II - OR - Days - FT - $20K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-or-days-ft-20k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 29 |
 | **$20,000** | [RN Specialty II - OR - FT - Nights - $20K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-or-ft-nights-20k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 29 |
@@ -38,6 +39,7 @@ In Florida. [Memorial Healthcare System (South Florida) on NursingJobs.Now](http
 | **$20,000** | [RN - Specialty II - NICU - FT - Nights - $20K Sign On Bonus - JDCH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-nicu-ft-nights-20k-sign-on-bonus-jdch?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 19 |
 | **$20,000** | [RN - Specialty II - OR - FT - 1st Shift - $20K Sign on Bonus - JDCH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-or-ft-1st-shift-20k-sign-on-bonus-jdch?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 19 |
 | **$20,000** | [RN - Specialty II - Pediatric Hematology Oncology IP - FT - Nights - $20K Sign on Bonus - JDCH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-pediatric-hematology-oncology-ip-ft-nights-20k-sign-on-bonus-jdch?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 19 |
+| **$15,000** | [RN Specialty II -Moffitt Physician Group - FT - Days - $15K Sign on Bonus - MCI West](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-moffitt-physician-group-ft-days-15k-sign-on-bonus-mci-west?utm_source=github&utm_medium=bonus-list) | FL |  |  | Dec 31 |
 | **$15,000** | [RN Specialty II - ICU - FT - Days - $15K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-icu-ft-days-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 30 |
 | **$15,000** | [RN Specialty II - ICU - FT - Nights - $15K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-icu-ft-nights-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 30 |
 | **$15,000** | [RN Specialty II - ICU - FT - Nights - $15K Sign on Bonus - MHM](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-icu-ft-nights-15k-sign-on-bonus-mhm?utm_source=github&utm_medium=bonus-list) | Miramar, FL |  |  | Dec 29 |
@@ -56,6 +58,7 @@ In Florida. [Memorial Healthcare System (South Florida) on NursingJobs.Now](http
 | **$15,000** | [RN Specialty II - General Oncology - FT - Days - $15K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-general-oncology-ft-days-15k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 19 |
 | **$15,000** | [RN Specialty II - Oncology - FT - Nights - $15K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-oncology-ft-nights-15k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Nov 19 |
 | **$15,000** | [RN - Transport - JDCH Transport Team - FT - Nights - $15K Sign on Bonus](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-transport-jdch-transport-team-ft-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Nov 19 |
+| **$10,000** | [RN - Specialty II - 7 West (IMCU) - FT - Nights - $10K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-7-west-imcu-ft-nights-10k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 31 |
 | **$10,000** | [RN - Specialty II - 7 South (Neuro IMCU) - FT - Nights - $10K Sign on Bonus - MRH](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-7-south-neuro-imcu-ft-nights-10k-sign-on-bonus-mrh?utm_source=github&utm_medium=bonus-list) | Hollywood, FL |  |  | Dec 21 |
 | **$10,000** | [RN - Specialty II - Ped Emergency Room - Full Time - Nights - $10K Sign on Bonus - MHM](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-specialty-ii-ped-emergency-room-full-time-nights-10k-sign-on-bonus-mhm?utm_source=github&utm_medium=bonus-list) | Miramar, FL |  |  | Dec 15 |
 | **$10,000** | [RN Case Manager - FT - Days - $10K Sign on Bonus - MHW](https://nursingjobs.now/jobs/memorial-healthcare-system/rn-case-manager-ft-days-10k-sign-on-bonus-mhw?utm_source=github&utm_medium=bonus-list) | Pembroke Pines, FL |  |  | Dec 9 |

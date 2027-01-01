@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in West Virginia (2027)"
-description: "4 open nurse jobs in West Virginia with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
+description: "5 open nurse jobs in West Virginia with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in West Virginia (2027)
 
-**4 open RN and LPN jobs in West Virginia state a sign-on bonus, at 2 employers. The middle bonus is $15,000, and the largest is $20,000 (ScionHealth). Updated Dec 31, 2026.**
+**5 open RN and LPN jobs in West Virginia state a sign-on bonus, at 3 employers. The middle bonus is $10,000, and the largest is $20,000 (ScionHealth). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in West Virginia, with filters](https://nursingjobs.now/sign-on-bonus-jobs/west-virginia?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -20,6 +20,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [ScionHealth](../employers/scionhealth.md) | 3 | $20,000 | $20,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 1 | $10,000 | up to $10,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 1 | $10,000 | $10,000 |
 
 ## Nurse practitioners
@@ -37,6 +38,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$20,000** | [RN, Medical/Surgical, Full-Time, Nights-4th Floor](https://nursingjobs.now/jobs/scionhealth/rn-medical-surgical-full-time-nights-4th-floor?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Logan, WV |  |  | Dec 28 |
 | **$20,000** | [RN, Medical/Surgical, Full-Time, Days](https://nursingjobs.now/jobs/scionhealth/rn-medical-surgical-full-time-days?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Logan, WV and 1 more |  |  | Dec 11 |
+| **up to $10,000** | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Paris, KY and 37 more |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse (RN) - Behavioral Health](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Brookline, MA and 5 more |  |  | Dec 3 |
 | **$7,500** | [Licensed Practical Nurse Full-Time Nights](https://nursingjobs.now/jobs/scionhealth/licensed-practical-nurse-full-time-nights?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | St. Louis, MO and 1 more |  |  | Dec 10 |
 

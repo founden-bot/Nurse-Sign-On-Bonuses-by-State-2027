@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Maine (2027)"
-description: "15 open nurse jobs in Maine with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
+description: "16 open nurse jobs in Maine with a sign-on bonus, $5,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Maine (2027)
 
-**15 open RN and LPN jobs in Maine state a sign-on bonus, at 8 employers. The middle bonus is $5,000, and the largest is $25,000 (MaineGeneral Health). Updated Dec 31, 2026.**
+**16 open RN and LPN jobs in Maine state a sign-on bonus, at 9 employers. The middle bonus is $5,000, and the largest is $25,000 (MaineGeneral Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Maine, with filters](https://nursingjobs.now/sign-on-bonus-jobs/maine?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -24,6 +24,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [MaineGeneral Health](../employers/mainegeneral-health.md) | 2 | $25,000 | $25,000 |
 | [Northern Light Health](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $10,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 2 | $20,000 | $20,000 |
+| [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [BAYADA Home Health Care](../employers/bayada.md) | 1 | $3,500 | $3,500 |
 | [Covenant Health (New England)](https://nursingjobs.now/employers/covenant-health-new-england?utm_source=github&utm_medium=bonus-list) | 1 | $13,000 | $13,000 |
 | [Northbridge Communities](https://nursingjobs.now/employers/northbridge-communities?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -41,10 +42,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
 | **$10,000** | [Certified Nurse Assistant (CNA) - Glenridge Memory Care, 36 hours/week, days](https://nursingjobs.now/jobs/mainegeneral-health/certified-nurse-assistant-cna-glenridge-memory-care-36-hours-week-days?utm_source=github&utm_medium=bonus-list) | [MaineGeneral Health](../employers/mainegeneral-health.md) | Augusta, ME |  |  | Dec 8 |
-| **$10,000** | [CNA/Med Tech (CNA-M) - Glenridge, 32 hours/week, 2p-10p](https://nursingjobs.now/jobs/mainegeneral-health/cna-med-tech-cna-m-glenridge-32-hours-week-2p-10p?utm_source=github&utm_medium=bonus-list) | [MaineGeneral Health](../employers/mainegeneral-health.md) | Augusta, ME |  |  | Nov 17 |
 | **$7,500** | [Certified Nurse Assistant (CNA) - Gray Birch, 36 hours/week, days](https://nursingjobs.now/jobs/mainegeneral-health/certified-nurse-assistant-cna-gray-birch-36-hours-week-days?utm_source=github&utm_medium=bonus-list) | [MaineGeneral Health](../employers/mainegeneral-health.md) | Augusta, ME |  |  | Dec 17 |
 | **$7,500** | [Certified Nurse Assistant (CNA) - Alzheimer's Care Center; 32 hours/week, Days](https://nursingjobs.now/jobs/mainegeneral-health/certified-nurse-assistant-cna-alzheimer-s-care-center-32-hours-week-days?utm_source=github&utm_medium=bonus-list) | [MaineGeneral Health](../employers/mainegeneral-health.md) | Gardiner, ME |  |  | Dec 16 |
-| **$4,000** | [Certified Nursing Assistant](https://nursingjobs.now/jobs/northern-light-health/certified-nursing-assistant?utm_source=github&utm_medium=bonus-list) | [Northern Light Health](https://nursingjobs.now/employers/northern-light-health?utm_source=github&utm_medium=bonus-list) | Ellsworth, ME |  |  | Dec 18 |
 | **$2,000** | [PSS / CNA - Sign-On Bonus!](https://nursingjobs.now/jobs/northbridge-communities/pss-cna-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Northbridge Communities](https://nursingjobs.now/employers/northbridge-communities?utm_source=github&utm_medium=bonus-list) | Brunswick, ME |  |  | Dec 20 |
 | **$2,000** | [CRMA / CNA / PSS All Shifts, $2000 Sign-on Bonus](https://nursingjobs.now/jobs/northbridge-communities/crma-cna-pss-all-shifts-2000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Northbridge Communities](https://nursingjobs.now/employers/northbridge-communities?utm_source=github&utm_medium=bonus-list) | Cape Elizabeth, ME |  |  | Nov 30 |
 | **up to $1,500** | [Certified Nursing Assistant (CNA)](https://nursingjobs.now/jobs/woodlands-senior-living/certified-nursing-assistant-cna?utm_source=github&utm_medium=bonus-list) | [Woodlands Senior Living](https://nursingjobs.now/employers/woodlands-senior-living?utm_source=github&utm_medium=bonus-list) | Farmington, ME and 4 more | $18-$28/hr |  | Dec 9 |
@@ -66,6 +65,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$4,000** | [RN Dispensing Nurse](https://nursingjobs.now/jobs/acadia-healthcare/rn-dispensing-nurse?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Lebanon, NH and 1 more | $32.30-$44.41/hr |  | Dec 15 |
 | **$4,000** | [Dispensing Nurse - Sign on Bonus of $4,000](https://nursingjobs.now/jobs/acadia-healthcare/dispensing-nurse-sign-on-bonus-of-4-000?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Portland, ME | $25.37-$38.25/hr |  | Dec 15 |
 | **$3,500** | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health?utm_source=github&utm_medium=bonus-list) | [BAYADA Home Health Care](../employers/bayada.md) | York, PA and 22 more |  |  | Dec 22 |
+| **$3,000** | [Hospice Registered Nurse Case Manager RNCM](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-case-manager-rncm?utm_source=github&utm_medium=bonus-list) | [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | Des Moines, IA and 21 more |  |  | Dec 26 |
 | **$2,500** | [RN Emergency Dept - Sign On Bonus](https://nursingjobs.now/jobs/down-east-community-hospital/rn-emergency-dept-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Down East Community Hospital](https://nursingjobs.now/employers/down-east-community-hospital?utm_source=github&utm_medium=bonus-list) | Machias, ME |  |  | Nov 24 |
 | **$1,250** | [RN Emergency Dept - Part Time](https://nursingjobs.now/jobs/down-east-community-hospital/rn-emergency-dept-part-time?utm_source=github&utm_medium=bonus-list) | [Down East Community Hospital](https://nursingjobs.now/employers/down-east-community-hospital?utm_source=github&utm_medium=bonus-list) | Machias, ME |  |  | Dec 3 |
 

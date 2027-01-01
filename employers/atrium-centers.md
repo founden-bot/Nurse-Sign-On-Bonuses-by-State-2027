@@ -1,23 +1,23 @@
 ---
 title: "Atrium Centers: Nurse Sign-On Bonuses (2027)"
-description: "25 open nursing jobs at Atrium Centers with a sign-on bonus, up to $10,000. Updated every day."
+description: "26 open nursing jobs at Atrium Centers with a sign-on bonus, up to $10,000. Updated every day."
 ---
 
 # Atrium Centers: Nurse Sign-On Bonuses (2027)
 
-**25 open nursing jobs at Atrium Centers state a sign-on bonus: $7,500 in the middle, $10,000 at most. Updated Dec 31, 2026.**
+**26 open nursing jobs at Atrium Centers state a sign-on bonus: $6,250 in the middle, $10,000 at most. Updated Jan 1, 2027.**
 
 In Kentucky, Michigan, Ohio, Wisconsin. [Atrium Centers on NursingJobs.Now](https://nursingjobs.now/employers/atrium-centers?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$10,000** | [RN Night Shift 12 hrs / $10,000 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-night-shift-12-hrs-10-000-bonus?utm_source=github&utm_medium=bonus-list) | Austinburg Township, OH |  |  | Dec 4 |
-| **$8,500** | [RN LPN / Full Time $8500 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-full-time-8500-bonus?utm_source=github&utm_medium=bonus-list) | Marion, KY |  |  | Dec 18 |
-| **$8,500** | [Unit Manager (RN) / $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/unit-manager-rn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Marion, KY |  |  | Dec 17 |
+| **$8,500** | [RN LPN / Full Time $8500 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-full-time-8500-bonus?utm_source=github&utm_medium=bonus-list) | Marion, KY |  |  | Dec 31 |
+| **$8,500** | [Unit Manager (RN) / $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/unit-manager-rn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Marion, KY |  |  | Dec 31 |
 | **$8,500** | [RN/LPN $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Eddyville, KY |  |  | Dec 2 |
 | **$8,000** | [RN/LPN 3rd Shift Supervisor / $8,000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-3rd-shift-supervisor-8-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Dowagiac, MI | $39/hr |  | Dec 11 |
 | **up to $8,000** | [RN/LPN Up to $8,000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-up-to-8-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Dowagiac, MI | $39/hr |  | Dec 4 |
@@ -37,6 +37,7 @@ In Kentucky, Michigan, Ohio, Wisconsin. [Atrium Centers on NursingJobs.Now](http
 | **$5,000** | [RN / LPN $5,000 Bonus Full Time](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-5-000-bonus-full-time?utm_source=github&utm_medium=bonus-list) | Frederic, WI |  |  | Dec 2 |
 | **$5,000** | [RN and LPN Shift $5,000 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-and-lpn-shift-5-000-bonus?utm_source=github&utm_medium=bonus-list) | Muskegon, MI |  |  | Dec 1 |
 | **$5,000** | [STNA / $5000 Sign on Bonus FT 2nd & 3rd](https://nursingjobs.now/jobs/atrium-centers/stna-5000-sign-on-bonus-ft-2nd-3rd?utm_source=github&utm_medium=bonus-list) | Mansfield, OH |  |  | Dec 1 |
+| **$4,000** | [CNA / Full Time $4000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/cna-full-time-4000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | West Salem, WI | $21-$22/hr |  | Dec 31 |
 | **up to $4,000** | [LPN / Up to $4,000 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/lpn-up-to-4-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Allendale, MI | $35.40-$42.90/hr |  | Dec 23 |
 | **$3,000** | [RN/LPN $3,000 Sign on Bonus!](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-3-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Prescott, WI |  |  | Dec 29 |
 | **$2,500** | [CNA Day and Night Shifts $2500 Bonus](https://nursingjobs.now/jobs/atrium-centers/cna-day-and-night-shifts-2500-bonus?utm_source=github&utm_medium=bonus-list) | Marion, KY |  |  | Dec 18 |

@@ -1,17 +1,17 @@
 ---
 title: "Bronson Healthcare: Nurse Sign-On Bonuses (2027)"
-description: "23 open nursing jobs at Bronson Healthcare with a sign-on bonus, up to $20,000. Updated every day."
+description: "22 open nursing jobs at Bronson Healthcare with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # Bronson Healthcare: Nurse Sign-On Bonuses (2027)
 
-**23 open nursing jobs at Bronson Healthcare state a sign-on bonus: $20,000 in the middle, up to $20,000 at most. Updated Dec 31, 2026.**
+**22 open nursing jobs at Bronson Healthcare state a sign-on bonus: $20,000 in the middle, up to $20,000 at most. Updated Jan 1, 2027.**
 
 In Michigan. [Bronson Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/bronson-healthcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@ In Michigan. [Bronson Healthcare on NursingJobs.Now](https://nursingjobs.now/emp
 | **up to $5,000** | [Practice Registered Nurse- Full time 40 hrs/wk - Bronson OBGYN, Centre St., Kalamazoo](https://nursingjobs.now/jobs/bronson-healthcare/practice-registered-nurse-full-time-40-hrs-wk-bronson-obgyn-centre-st-kalamazoo?utm_source=github&utm_medium=bonus-list) | MI |  |  | Nov 25 |
 | **up to $5,000** | [Licensed Practical Nurse ( LPN ) - Bronson at Home - Full-time Days](https://nursingjobs.now/jobs/bronson-healthcare/licensed-practical-nurse-lpn-bronson-at-home-full-time-days?utm_source=github&utm_medium=bonus-list) | Battle Creek, MI |  |  | Nov 19 |
 | **$3,000** | [Certified Nursing Assistant (CNA) / Part-Time Evenings (2nd Shift) / Bronson Commons / Mattawan, MI / $3,000 Sign-On Bonus](https://nursingjobs.now/jobs/bronson-healthcare/certified-nursing-assistant-cna-part-time-evenings-2nd-shift-bronson-commons-mattawan-mi?utm_source=github&utm_medium=bonus-list) | Mattawan, MI |  |  | Dec 11 |
-| **up to $2,500** | [Clinic RN - Part time, 24 hrs/wk - Bronson Pediatrics - Stadium Dr., Kalamazoo](https://nursingjobs.now/jobs/bronson-healthcare/clinic-rn-part-time-24-hrs-wk-bronson-pediatrics-stadium-dr-kalamazoo?utm_source=github&utm_medium=bonus-list) | MI |  |  | Nov 25 |
 | **$2,000** | [Certified Nursing Assistant (CNA) I Part-Time Nights (3rd Shift) I Bronson Commons / Mattawan, MI I Sign-On Bonus Available](https://nursingjobs.now/jobs/bronson-healthcare/certified-nursing-assistant-cna-i-part-time-nights-3rd-shift-i-bronson-commons-mattawan?utm_source=github&utm_medium=bonus-list) | Mattawan, MI |  |  | Dec 11 |
 | **$2,000** | [Certified Nursing Assistant (CNA) / Part-Time Days (1st Shift) / Bronson Commons / Mattawan, MI / $2,000 Sign-On Bonus](https://nursingjobs.now/jobs/bronson-healthcare/certified-nursing-assistant-cna-part-time-days-1st-shift-bronson-commons-mattawan-mi-2?utm_source=github&utm_medium=bonus-list) | Mattawan, MI |  |  | Dec 11 |
 | **up to $1,500** | [Medical Assistant - Full time, 40 hrs/wk - Bronson Primary Care Partners Pediatrics - W. Main, Kalamazoo](https://nursingjobs.now/jobs/bronson-healthcare/medical-assistant-full-time-40-hrs-wk-bronson-primary-care-partners-pediatrics-w-main?utm_source=github&utm_medium=bonus-list) | MI |  |  | Dec 18 |

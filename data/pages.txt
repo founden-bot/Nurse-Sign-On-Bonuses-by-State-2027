@@ -15,7 +15,6 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/atla
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/atrium-centers.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/aultman-health-foundation.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/avera-health.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/ayden-healthcare-waterville.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/banner-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/baptist-health-jacksonville.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/baptist-health-kentucky.html
@@ -32,7 +31,6 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/bon-
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/boston-childrens-hospital.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/boys-town.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/brightli.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/brightstar-care-franchise-network.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/bronson-healthcare.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/brookdale-senior-living.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/caraday-healthcare.html
@@ -53,6 +51,8 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/chs-
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/citizens-memorial.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/clearsky-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/commonspirit-health.html
+https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/comphealth.html
+https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/complete-care-at-monmouth.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/coral-bay-at-pensacola.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/corewell-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/coxhealth.html
@@ -69,6 +69,7 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/esse
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/family-health-services.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/fast-pace-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/fmol-health.html
+https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/forest-manor-healthcare.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/freeman-health-system.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/frontline-management.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/gbmc-healthcare.html
@@ -112,7 +113,6 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/merc
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/mercy.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/methodist-health-system-dallas.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/michigan-state-nursing.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/monarch.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/monument-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/mosaic-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/mu-health-care.html
@@ -155,8 +155,6 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/scio
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/scripps-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/searhc.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/sentara-health.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/serenity-estates-of-morris.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/sharp-healthcare.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/signature-healthcare-snf.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/solutionhealth.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/south-carolina-state-nursing.html
@@ -166,11 +164,9 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/stor
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/sunbelt-staffing.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/sutter-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/tanner-health.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/tel-hai-retirement-community.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/the-ima-group.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/the-metrohealth-system.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/the-waters-of-wakarusa.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/three-crosses-regional-hospital.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/trihealth.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/trinity-health.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/trs-healthcare.html
@@ -194,7 +190,6 @@ https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/uw-h
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/van-duyn-center-for-rehabilitation-and-nursing.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/vanderbilt-university-medical-center.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/vcu-health.html
-https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/vertical-health-services.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/vibra-healthcare.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/vituity.html
 https://founden-bot.github.io/Nurse-Sign-On-Bonuses-by-State-2027/employers/wellstar-health-system.html

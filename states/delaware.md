@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Delaware (2027)"
-description: "36 open nurse jobs in Delaware with a sign-on bonus, $12,500 in the middle, by hospital and amount. Updated every day."
+description: "35 open nurse jobs in Delaware with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Delaware (2027)
 
-**36 open RN and LPN jobs in Delaware state a sign-on bonus, at 12 employers. The middle bonus is $12,500, and the largest is $20,000 (ChristianaCare). Updated Dec 31, 2026.**
+**35 open RN and LPN jobs in Delaware state a sign-on bonus, at 12 employers. The middle bonus is $15,000, and the largest is $20,000 (ChristianaCare). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Delaware, with filters](https://nursingjobs.now/sign-on-bonus-jobs/delaware?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [ChristianaCare](../employers/christianacare.md) | 16 | $20,000 | $20,000 |
+| [ChristianaCare](../employers/christianacare.md) | 15 | $20,000 | $20,000 |
 | [Complete Care at Silver Lake](https://nursingjobs.now/employers/complete-care-at-silver-lake?utm_source=github&utm_medium=bonus-list) | 4 | $7,500 | $7,500 |
 | [Bayhealth](https://nursingjobs.now/employers/bayhealth?utm_source=github&utm_medium=bonus-list) | 3 | $15,000 | $20,000 |
 | [Nationwide Healthcare Services](https://nursingjobs.now/employers/nationwide-healthcare-services?utm_source=github&utm_medium=bonus-list) | 2 | $10,000 | $15,000 |
@@ -67,7 +67,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Nurse Manager $10,000 Signing Bonus](https://nursingjobs.now/jobs/westside-family-healthcare/nurse-manager-10-000-signing-bonus?utm_source=github&utm_medium=bonus-list) | [Westside Family Healthcare](https://nursingjobs.now/employers/westside-family-healthcare?utm_source=github&utm_medium=bonus-list) | Wilmington, DE and 1 more |  |  | Dec 17 |
 | **$10,000** | [Registered Nurse RN Sign On Bonus](https://nursingjobs.now/jobs/acadia-healthcare/registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Springfield, MO and 2 more |  |  | Dec 14 |
 | **up to $10,000** | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/trinity-health/registered-nurse-emergency-department?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN and 2 more |  |  | Dec 4 |
-| **$10,000** | [Registered Nurse (RN) Operating Room SurgiCenter $10K Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-operating-room-surgicenter-10k-sign-on?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 2 |
 | **$7,500** | [Registered Nurse RN](https://nursingjobs.now/jobs/complete-care-at-hillside/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Complete Care at Hillside](https://nursingjobs.now/employers/complete-care-at-hillside?utm_source=github&utm_medium=bonus-list) | Wilmington, DE |  |  | Dec 26 |
 | **$7,500** | [RN On-Call After Hours Hospice - Milford, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-on-call-after-hours-hospice-milford-de?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Milford, DE | $79,600-$119,400/yr |  | Dec 23 |
 | **$7,500** | [RN On-Call Hospice - Weekend Shift - Milford, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-on-call-hospice-weekend-shift-milford-de?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Milford, DE | $79,600-$119,400/yr |  | Dec 23 |

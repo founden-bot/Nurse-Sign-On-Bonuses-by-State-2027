@@ -1,17 +1,17 @@
 ---
 title: "Mother-baby nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "25 open Mother-baby nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
+description: "24 open Mother-baby nurse jobs with a sign-on bonus, $15,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # Mother-baby nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**25 open jobs state a sign-on bonus, at 16 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
+**24 open jobs state a sign-on bonus, at 15 employers. The middle bonus is $15,000, half are between $10,000 and $20,000. Updated Jan 1, 2027.**
 
 [Mother-baby nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/mother-baby-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -27,7 +27,6 @@ description: "25 open Mother-baby nurse jobs with a sign-on bonus, $15,000 in th
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 1 | $6,000 | up to $6,000 |
 | [Endeavor Health](../employers/endeavor-health.md) | 1 | $25,000 | $25,000 |
 | [Hospital Sisters Health System](../employers/hospital-sisters-health-system.md) | 1 | $20,000 | up to $20,000 |
-| [Loma Linda University Health](../employers/loma-linda-university-health.md) | 1 | $9,000 | $9,000 |
 | [Providence](../employers/providence.md) | 1 | $8,000 | $8,000 |
 | [Sturdy Health](https://nursingjobs.now/employers/sturdy-health?utm_source=github&utm_medium=bonus-list) | 1 | $20,000 | up to $20,000 |
 | [Trinity Health](../employers/trinity-health.md) | 1 | $8,700 | up to $8,700 |
@@ -58,7 +57,6 @@ description: "25 open Mother-baby nurse jobs with a sign-on bonus, $15,000 in th
 | **up to $10,000** | [Staff Nurse - OBG, Nursery - 90% Days - Downtown Campus](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-obg-nursery-90-days-downtown-campus?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Postpartum, Newborn, Gynecology Unit (3JPP) 50-100% Night Shift](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-newborn-gynecology-unit-3jpp-50-100-night-shift?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $10,000** | [Staff Nurse - Postpartum Unit (3JPP) 50-100% Night Shift](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-postpartum-unit-3jpp-50-100-night-shift?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
-| **$9,000** | [Clinical Nurse B-Inpatient\~Postpartum](https://nursingjobs.now/jobs/loma-linda-university-health/clinical-nurse-b-inpatient-postpartum?utm_source=github&utm_medium=bonus-list) | [Loma Linda University Health](../employers/loma-linda-university-health.md) | Murrieta, CA | $52.52-$70.64/hr |  | Dec 2 |
 | **up to $8,700** | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/trinity-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN |  |  | Dec 7 |
 | **$8,000** | [RN - Mother Baby](https://nursingjobs.now/jobs/providence/rn-mother-baby?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR and 1 more | $45.94-$82.60/hr |  | Dec 30 |
 | **up to $7,500** | [Clinical Nurse Postpartum](https://nursingjobs.now/jobs/bjc-healthcare/clinical-nurse-postpartum?utm_source=github&utm_medium=bonus-list) | [BJC HealthCare](../employers/bjc-healthcare.md) | St. Louis, MO | $32-$48.28/hr |  | Dec 4 |

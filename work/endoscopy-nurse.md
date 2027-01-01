@@ -5,13 +5,13 @@ description: "30 open Endo nurse jobs with a sign-on bonus, $10,000 in the middl
 
 # Endo nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**30 open jobs state a sign-on bonus, at 22 employers. The middle bonus is $10,000, half are between $10,000 and $15,000. Updated Dec 31, 2026.**
+**30 open jobs state a sign-on bonus, at 22 employers. The middle bonus is $10,000, half are between $10,000 and $15,000. Updated Jan 1, 2027.**
 
 [Endo nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/endoscopy-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 

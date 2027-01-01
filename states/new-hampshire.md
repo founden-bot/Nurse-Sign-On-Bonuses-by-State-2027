@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in New Hampshire (2027)"
-description: "45 open nurse jobs in New Hampshire with a sign-on bonus, $8,000 in the middle, by hospital and amount. Updated every day."
+description: "46 open nurse jobs in New Hampshire with a sign-on bonus, $7,750 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in New Hampshire (2027)
 
-**45 open RN and LPN jobs in New Hampshire state a sign-on bonus, at 13 employers. The middle bonus is $8,000, and the largest is up to $20,000 (SolutionHealth). Updated Dec 31, 2026.**
+**46 open RN and LPN jobs in New Hampshire state a sign-on bonus, at 13 employers. The middle bonus is $7,750, and the largest is up to $20,000 (SolutionHealth). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in New Hampshire, with filters](https://nursingjobs.now/sign-on-bonus-jobs/new-hampshire?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -26,10 +26,10 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | 3 | $7,500 | $10,000 |
 | [Birch Healthcare Center](https://nursingjobs.now/employers/birch-healthcare-center?utm_source=github&utm_medium=bonus-list) | 2 | $4,500 | up to $6,000 |
 | [Cedar Healthcare Center -](../employers/cedar-healthcare-center.md) | 2 | $5,250 | up to $5,500 |
+| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 2 | $6,250 | $7,500 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 2 | $6,250 | $10,000 |
 | [Alpine Healthcare Center](https://nursingjobs.now/employers/alpine-healthcare-center?utm_source=github&utm_medium=bonus-list) | 1 | $8,000 | up to $8,000 |
 | [BAYADA Home Health Care](../employers/bayada.md) | 1 | $3,500 | $3,500 |
-| [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | 1 | $5,000 | $5,000 |
 | [Martin's Point Health Care](https://nursingjobs.now/employers/martins-point-health-care?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [The Mental Health Center of Greater Manchester](https://nursingjobs.now/employers/the-mental-health-center-of-greater-manchester?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 
@@ -94,6 +94,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse Ambulatory - Manchester Urology Nashua - Full Time](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-ambulatory-manchester-urology-nashua-full-time?utm_source=github&utm_medium=bonus-list) | [SolutionHealth](../employers/solutionhealth.md) | Nashua, NH |  |  | Dec 3 |
 | **up to $10,000** | [Registered Nurse - Emergency Department - Full Time - Nights (experience required)](https://nursingjobs.now/jobs/solutionhealth/registered-nurse-emergency-department-full-time-nights-experience-required?utm_source=github&utm_medium=bonus-list) | [SolutionHealth](../employers/solutionhealth.md) | Nashua, NH |  |  | Nov 28 |
 | **up to $8,000** | [Nurse (7PM - 7:30AM)](https://nursingjobs.now/jobs/alpine-healthcare-center/nurse-7pm-7-30am?utm_source=github&utm_medium=bonus-list) | [Alpine Healthcare Center](https://nursingjobs.now/employers/alpine-healthcare-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $31-$50/hr |  | Dec 18 |
+| **$7,500** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/greentree-healthcare-management/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [GreenTree Healthcare Management](../employers/greentree-healthcare-management.md) | Bristol, RI and 2 more |  |  | Dec 26 |
 | **$7,500** | [Registered Nurse, RN. PACU/EP Lab](https://nursingjobs.now/jobs/cheshire-medical-center/registered-nurse-rn-pacu-ep-lab?utm_source=github&utm_medium=bonus-list) | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $40.49-$56.69/hr |  | Dec 24 |
 | **$7,500** | [Registered Nurse, RN. Radiology](https://nursingjobs.now/jobs/cheshire-medical-center/registered-nurse-rn-radiology?utm_source=github&utm_medium=bonus-list) | [Cheshire Medical Center](https://nursingjobs.now/employers/cheshire-medical-center?utm_source=github&utm_medium=bonus-list) | Keene, NH | $39.92-$55.88/hr |  | Dec 24 |
 | **up to $6,000** | [Overnight Nurse (RN or LPN)](https://nursingjobs.now/jobs/birch-healthcare-center/overnight-nurse-rn-or-lpn?utm_source=github&utm_medium=bonus-list) | [Birch Healthcare Center](https://nursingjobs.now/employers/birch-healthcare-center?utm_source=github&utm_medium=bonus-list) | Rochester, NH | $31-$50/hr |  | Dec 17 |

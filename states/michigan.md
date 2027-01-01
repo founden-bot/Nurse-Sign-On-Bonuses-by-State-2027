@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Michigan (2027)"
-description: "168 open nurse jobs in Michigan with a sign-on bonus, $8,850 in the middle, by hospital and amount. Updated every day."
+description: "166 open nurse jobs in Michigan with a sign-on bonus, $9,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Michigan (2027)
 
-**168 open RN and LPN jobs in Michigan state a sign-on bonus, at 35 employers. The middle bonus is $8,850, and the largest is $36,000 (Munson Healthcare). Updated Dec 31, 2026.**
+**166 open RN and LPN jobs in Michigan state a sign-on bonus, at 34 employers. The middle bonus is $9,000, and the largest is $36,000 (Munson Healthcare). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Michigan, with filters](https://nursingjobs.now/sign-on-bonus-jobs/michigan?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,20 +19,20 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Munson Healthcare](../employers/munson-healthcare.md) | 21 | $18,000 | $36,000 |
-| [Corewell Health](../employers/corewell-health.md) | 19 | $10,000 | up to $15,000 |
-| [Bronson Healthcare](../employers/bronson-healthcare.md) | 18 | $20,000 | up to $20,000 |
-| [Henry Ford Health](../employers/henry-ford-health.md) | 16 | $7,500 | $10,000 |
+| [Corewell Health](../employers/corewell-health.md) | 20 | $10,000 | up to $15,000 |
+| [Munson Healthcare](../employers/munson-healthcare.md) | 20 | $18,000 | $36,000 |
+| [Bronson Healthcare](../employers/bronson-healthcare.md) | 17 | $20,000 | up to $20,000 |
+| [Henry Ford Health](../employers/henry-ford-health.md) | 15 | $7,500 | $10,000 |
 | [Atrium Centers](../employers/atrium-centers.md) | 11 | $7,500 | $8,000 |
 | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | 11 | $7,500 | $7,500 |
 | [State of Michigan (State Hospitals & Veterans Homes)](../employers/michigan-state-nursing.md) | 8 | $5,000 | $5,000 |
 | [Trinity Health](../employers/trinity-health.md) | 7 | $10,000 | up to $15,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 7 | $22,500 | up to $30,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 5 | $10,000 | up to $10,000 |
 | [Acadia Healthcare](../employers/acadia-healthcare.md) | 4 | $10,000 | $10,000 |
-| [Beacon Health System](../employers/beacon-health-system.md) | 4 | $25,000 | $25,000 |
 | [Elara Caring](../employers/elara-caring.md) | 4 | $5,000 | $5,000 |
 | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | 3 | $7,500 | $7,500 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 3 | $7,500 | $10,000 |
+| [Beacon Health System](../employers/beacon-health-system.md) | 3 | $25,000 | $25,000 |
 | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | 3 | $7,000 | $7,000 |
 | [Pine Rest Christian Mental Health Services](https://nursingjobs.now/employers/pine-rest-christian-mental-health-services?utm_source=github&utm_medium=bonus-list) | 3 | $20,000 | $20,000 |
 | [EyeCare Partners](https://nursingjobs.now/employers/eyecare-partners?utm_source=github&utm_medium=bonus-list) | 2 | $1,500 | $1,500 |
@@ -52,7 +52,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | [Symphony Care Network](https://nursingjobs.now/employers/symphony-care-network?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [TRS Healthcare](../employers/trs-healthcare.md) | 1 | $500 | $500 |
 | [The Orchards at Big Rapids](https://nursingjobs.now/employers/the-orchards-at-big-rapids?utm_source=github&utm_medium=bonus-list) | 1 | $7,500 | $7,500 |
-| [The Orchards at Three Rivers](https://nursingjobs.now/employers/the-orchards-at-three-rivers?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [The Orchards at Warren](https://nursingjobs.now/employers/the-orchards-at-warren?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 
 ## Nurse practitioners
@@ -61,9 +60,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 |---|---|---|---|---|---|---|
 | **$40,000** | [Certified Registered Nurse Anesthetist Detroit 36 hours](https://nursingjobs.now/jobs/henry-ford-health/certified-registered-nurse-anesthetist-detroit-36-hours?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Detroit, MI |  |  | Dec 19 |
 | **$40,000** | [Certified Registered Nurse Anesthetist St. John Hospital Detroit Full Time](https://nursingjobs.now/jobs/henry-ford-health/certified-registered-nurse-anesthetist-st-john-hospital-detroit-full-time?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Detroit, MI |  |  | Dec 17 |
+| **up to $24,000** | [4-Day Workweek CRNA / 2 Weeks On/2 Weeks Off / No Call in Michigan's Upper Peninsula - Iron River, MI](https://nursingjobs.now/jobs/comphealth/4-day-workweek-crna-2-weeks-on-2-weeks-off-no-call-in-michigan-s-upper-peninsula-iron?utm_source=github&utm_medium=bonus-list) | [CompHealth](../employers/comphealth.md) | Iron River, MI |  |  | Dec 1 |
 | **$20,000** | [NP/PA, HouseCalls - Calhoun, Jackson Counties MI](https://nursingjobs.now/jobs/unitedhealth-group/np-pa-housecalls-calhoun-jackson-counties-mi?utm_source=github&utm_medium=bonus-list) | [UnitedHealth Group](../employers/unitedhealth-group.md) | Marshall, MI |  |  | Dec 24 |
 | **$10,000** | [Nurse Practitioner or Physician Assistant (NP/PA) - Primary Care](https://nursingjobs.now/jobs/grace-health-battle-creek-mi/nurse-practitioner-or-physician-assistant-np-pa-primary-care?utm_source=github&utm_medium=bonus-list) | [Grace Health (Battle Creek, MI)](https://nursingjobs.now/employers/grace-health-battle-creek-mi?utm_source=github&utm_medium=bonus-list) | Battle Creek, MI |  |  | Dec 17 |
-| **$10,000** | [Physician Assistant / Nurse Practitioner Fellowship](https://nursingjobs.now/jobs/wellnow-urgent-care/physician-assistant-nurse-practitioner-fellowship?utm_source=github&utm_medium=bonus-list) | [WellNow Urgent Care](https://nursingjobs.now/employers/wellnow-urgent-care?utm_source=github&utm_medium=bonus-list) | Mishawaka, IN and 18 more |  |  | Dec 17 |
 | **$5,000** | [CRNA - Anesthesia - Greenville](https://nursingjobs.now/jobs/corewell-health/crna-anesthesia-greenville?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Greenville, MI |  |  | Dec 14 |
 | **$5,000** | [APP - Pediatric CRNA - Helen DeVos Children's Hospital](https://nursingjobs.now/jobs/corewell-health/app-pediatric-crna-helen-devos-children-s-hospital?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI |  |  | Dec 3 |
 
@@ -112,7 +111,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $750** | [Nurse Assistant Med Surg Oncology 5 West](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-med-surg-oncology-5-west?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Troy, MI |  |  | Dec 17 |
 | **$750** | [Nurse Assistant Progressive Care Unit](https://nursingjobs.now/jobs/corewell-health/nurse-assistant-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Farmington Hills, MI |  |  | Dec 16 |
 
-The 40 largest of 50.
+The 40 largest of 48.
 
 ## Every RN and LPN job with a bonus, the largest first
 
@@ -130,7 +129,6 @@ The 40 largest of 50.
 | **$25,000** | [Registered Nurse, Acute Care Dept, Part-Time Nights](https://nursingjobs.now/jobs/beacon-health-system/registered-nurse-acute-care-dept-part-time-nights?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | Dowagiac, MI and 1 more |  |  | Dec 29 |
 | **$25,000** | [Registered Nurse, DOW Emergency Dept, Full Time Nights](https://nursingjobs.now/jobs/beacon-health-system/registered-nurse-dow-emergency-dept-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | Dowagiac, MI |  |  | Dec 29 |
 | **$25,000** | [Registered Nurse, ALG Emergency Department, Full Time Nights](https://nursingjobs.now/jobs/beacon-health-system/registered-nurse-alg-emergency-department-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | Allegan, MI |  |  | Nov 19 |
-| **$25,000** | [RN Med Surg, DOW Surgery, Part Time Days](https://nursingjobs.now/jobs/beacon-health-system/rn-med-surg-dow-surgery-part-time-days?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | Dowagiac, MI |  |  | Nov 17 |
 | **up to $22,500** | [Licensed Practical Nurse (LPN) Full Time Night Shift](https://nursingjobs.now/jobs/universal-health-services/licensed-practical-nurse-lpn-full-time-night-shift?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Byron Center, MI |  |  | Nov 17 |
 | **up to $22,500** | [Licensed Practical Nurse (LPN) Full Time Day Shift](https://nursingjobs.now/jobs/universal-health-services/licensed-practical-nurse-lpn-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Byron Center, MI |  |  | Nov 17 |
 | **up to $20,000** | [Registered Nurse ( RN ) - Neonatal Intensive Care Unit ( NICU ) - Bronson Methodist Hospital - Full Time & Part Time - Multiple Shifts](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-rn-neonatal-intensive-care-unit-nicu-bronson-methodist-hospital-full?utm_source=github&utm_medium=bonus-list) | [Bronson Healthcare](../employers/bronson-healthcare.md) | MI |  |  | Dec 29 |
@@ -158,7 +156,6 @@ The 40 largest of 50.
 | **$18,000** | [Registered Nurse - Emergency Room - Night/Variable Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-emergency-room-night-variable-shift?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Manistee, Michigan |  | 24 months | Dec 18 |
 | **$18,000** | [Registered Nurse - ICU/CCU - Night Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-icu-ccu-night-shift?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Cadillac, Michigan |  | 24 months | Dec 2 |
 | **up to $18,000** | [Registered Nurse - Critical Care Nurse Residency Program](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-critical-care-nurse-residency-program?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Traverse City, Michigan |  |  | Nov 18 |
-| **up to $18,000** | [Registered Nurse - Adult Surgical - FT - Day Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-adult-surgical-ft-day-shift?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Traverse City, Michigan |  |  | Nov 16 |
 | **up to $15,000** | [Flight Nurse](https://nursingjobs.now/jobs/phi-air-medical/flight-nurse?utm_source=github&utm_medium=bonus-list) | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | Troy, MI and 10 more |  |  | Dec 30 |
 | **up to $15,000** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Muskegon, MI and 8 more |  |  | Dec 17 |
 | **up to $15,000** | [Wound Care Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/wound-care-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Livonia, MI |  |  | Dec 16 |
@@ -172,6 +169,8 @@ The 40 largest of 50.
 | **up to $12,000** | [Registered Nurse - Days](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/registered-nurse-days?utm_source=github&utm_medium=bonus-list) | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | Saginaw, MI |  |  | Dec 19 |
 | **up to $12,000** | [Registered Nurse - Nights](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/registered-nurse-nights?utm_source=github&utm_medium=bonus-list) | [Mary Free Bed Rehabilitation Hospital](../employers/mary-free-bed-rehabilitation-hospital.md) | Saginaw, MI |  |  | Dec 19 |
 | **up to $12,000** | [RN Post Surgical Part Time](https://nursingjobs.now/jobs/corewell-health/rn-post-surgical-part-time?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | St. Joseph, MI |  |  | Dec 3 |
+| **up to $10,000** | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Paris, KY and 37 more |  |  | Dec 31 |
+| **$10,000** | [Registered Nurse (RN) - Dialysis](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Florence, AL and 2 more |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse (RN)- Home Health and Hospice SIGN ON BONUS](https://nursingjobs.now/jobs/interim-healthcare-novi-mi/registered-nurse-rn-home-health-and-hospice-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Interim HealthCare - Novi, MI](https://nursingjobs.now/employers/interim-healthcare-novi-mi?utm_source=github&utm_medium=bonus-list) | Novi, MI | $80,000-$85,000/yr |  | Dec 30 |
 | **up to $10,000** | [RN Post Surgical](https://nursingjobs.now/jobs/corewell-health/rn-post-surgical?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Niles, MI and 1 more |  |  | Dec 30 |
 | **$10,000** | [RN Med Surg Sign On Bonus Eligible](https://nursingjobs.now/jobs/corewell-health/rn-med-surg-sign-on-bonus-eligible?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI |  |  | Dec 29 |
@@ -181,6 +180,7 @@ The 40 largest of 50.
 | **up to $10,000** | [Advanced Care at Home RN](https://nursingjobs.now/jobs/corewell-health/advanced-care-at-home-rn?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI |  |  | Dec 20 |
 | **$10,000** | [Director of Nursing - (RN) Labor and Delivery / OB](https://nursingjobs.now/jobs/lifepoint-health/director-of-nursing-rn-labor-and-delivery-ob?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Hancock, MI |  |  | Dec 18 |
 | **$10,000** | [Home Health RN $20,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-20-000-bonus?utm_source=github&utm_medium=bonus-list) | [Residential Home Health and Hospice](https://nursingjobs.now/employers/residential-home-health-and-hospice?utm_source=github&utm_medium=bonus-list) | Alpena, MI and 2 more |  |  | Dec 18 |
+| **up to $10,000** | [RN Behavioral Health](https://nursingjobs.now/jobs/corewell-health/rn-behavioral-health?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | St. Joseph, MI |  |  | Dec 17 |
 | **up to $10,000** | [RN Medical Surgical](https://nursingjobs.now/jobs/corewell-health/rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Niles, MI |  |  | Dec 17 |
 | **$10,000** | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/trinity-health/hospice-registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Grand Haven, MI |  |  | Dec 17 |
 | **$10,000** | [Registered Nurse (RN) - Home Health Care](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-rn-home-health-care?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Detroit, MI |  |  | Dec 14 |
@@ -242,7 +242,6 @@ The 40 largest of 50.
 | **up to $7,500** | [RN or LPN Long Term Care](https://nursingjobs.now/jobs/corewell-health/rn-or-lpn-long-term-care?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI and 1 more |  |  | Nov 24 |
 | **up to $7,500** | [RN or LPN Sub Acute Rehab Kentridge](https://nursingjobs.now/jobs/corewell-health/rn-or-lpn-sub-acute-rehab-kentridge?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Grand Rapids, MI |  |  | Nov 24 |
 | **up to $7,500** | [Registered Nurse, Medical/Surgical - Nursing Unit 3CD](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-medical-surgical-nursing-unit-3cd?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Novi, MI |  |  | Nov 20 |
-| **up to $7,500** | [Registered Nurse, Stepdown CSCU](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-stepdown-cscu?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Novi, MI |  |  | Nov 17 |
 | **$7,000** | [Hospice After Hours Registered Nurse - 7 On / 7 Off - $7,000 Sign on Bonus](https://nursingjobs.now/jobs/optimal-care/hospice-after-hours-registered-nurse-7-on-7-off-7-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Kalamazoo, MI | $85,000-$90,000/yr |  | Dec 28 |
 | **$7,000** | [Hospice After Hours Registered Nurse - Lansing - $7,000 Sign On](https://nursingjobs.now/jobs/optimal-care/hospice-after-hours-registered-nurse-lansing-7-000-sign-on?utm_source=github&utm_medium=bonus-list) | [Optimal Care](https://nursingjobs.now/employers/optimal-care?utm_source=github&utm_medium=bonus-list) | Lansing, MI |  |  | Dec 2 |
 | **$5,500** | [Licensed Practical Nurse with sign on bonus at Optalis of Leonard](https://nursingjobs.now/jobs/optalis-health-and-rehabilitation/licensed-practical-nurse-with-sign-on-bonus-at-optalis-of-leonard?utm_source=github&utm_medium=bonus-list) | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | Grand Rapids, MI |  |  | Dec 17 |
@@ -278,8 +277,6 @@ The 40 largest of 50.
 | **$3,750** | [Licensed Practical Nurse (LPN) Weekends](https://nursingjobs.now/jobs/universal-health-services/licensed-practical-nurse-lpn-weekends?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Grand Rapids, MI |  |  | Dec 10 |
 | **$2,750** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/optalis-health-and-rehabilitation/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | Muskegon, MI and 1 more |  |  | Dec 17 |
 | **$2,500** | [Registered Nurse Manager 12 Child and Adolescent Services](https://nursingjobs.now/jobs/michigan-state-nursing/registered-nurse-manager-12-child-and-adolescent-services?utm_source=github&utm_medium=bonus-list) | [State of Michigan (State Hospitals & Veterans Homes)](../employers/michigan-state-nursing.md) | Northville, MI | $41.69-$54.61/hr |  | Dec 14 |
-| **up to $2,500** | [Clinic RN - Part time, 24 hrs/wk - Bronson Pediatrics - Stadium Dr., Kalamazoo](https://nursingjobs.now/jobs/bronson-healthcare/clinic-rn-part-time-24-hrs-wk-bronson-pediatrics-stadium-dr-kalamazoo?utm_source=github&utm_medium=bonus-list) | [Bronson Healthcare](../employers/bronson-healthcare.md) | MI |  |  | Nov 25 |
-| **$2,500** | [LPN RN Staff Nurse](https://nursingjobs.now/jobs/the-orchards-at-three-rivers/lpn-rn-staff-nurse?utm_source=github&utm_medium=bonus-list) | [The Orchards at Three Rivers](https://nursingjobs.now/employers/the-orchards-at-three-rivers?utm_source=github&utm_medium=bonus-list) | Three Rivers, MI |  |  | Nov 17 |
 | **$2,000** | [Licensed Practical Nurse](https://nursingjobs.now/jobs/biolife-plasma-services/licensed-practical-nurse?utm_source=github&utm_medium=bonus-list) | [BioLife Plasma Services](https://nursingjobs.now/employers/biolife-plasma-services?utm_source=github&utm_medium=bonus-list) | Fayetteville, NC and 8 more |  |  | Dec 11 |
 | **$2,000** | [Practical Nurse Licensed](https://nursingjobs.now/jobs/michigan-state-nursing/practical-nurse-licensed?utm_source=github&utm_medium=bonus-list) | [State of Michigan (State Hospitals & Veterans Homes)](../employers/michigan-state-nursing.md) | Jackson, MI | $31.82-$40.33/hr |  | Dec 8 |
 | **$2,000** | [Licensed Practical Nurse E9](https://nursingjobs.now/jobs/michigan-state-nursing/licensed-practical-nurse-e9?utm_source=github&utm_medium=bonus-list) | [State of Michigan (State Hospitals & Veterans Homes)](../employers/michigan-state-nursing.md) | Grand Rapids, MI and 2 more | $31.82-$40.33/hr |  | Nov 30 |

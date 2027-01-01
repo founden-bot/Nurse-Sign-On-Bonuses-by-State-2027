@@ -5,18 +5,18 @@ description: "24 open nursing jobs at TriHealth with a sign-on bonus, up to $5,0
 
 # TriHealth: Nurse Sign-On Bonuses (2027)
 
-**24 open nursing jobs at TriHealth state a sign-on bonus: $5,000 in the middle, $5,000 at most. Updated Dec 31, 2026.**
+**24 open nursing jobs at TriHealth state a sign-on bonus: $5,000 in the middle, $5,000 at most. Updated Jan 1, 2027.**
 
 In Ohio. [TriHealth on NursingJobs.Now](https://nursingjobs.now/employers/trihealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **$5,000** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH and 1 more |  |  | Dec 31 |
 | **$5,000** | [Registered Nurse - Precision Abdominal Med Surg](https://nursingjobs.now/jobs/trihealth/registered-nurse-precision-abdominal-med-surg?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH |  |  | Dec 29 |
-| **$5,000** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | Montgomery, OH and 1 more |  |  | Dec 28 |
 | **$5,000** | [Registered Nurse - Med Surg Urology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-urology?utm_source=github&utm_medium=bonus-list) | Cincinnati, OH and 1 more |  |  | Dec 24 |
 | **$5,000** | [Registered Nurse - Urogynecology](https://nursingjobs.now/jobs/trihealth/registered-nurse-urogynecology?utm_source=github&utm_medium=bonus-list) | Liberty Township, OH |  |  | Dec 22 |
 | **$5,000** | [Registered Nurse - Telemetry 4100](https://nursingjobs.now/jobs/trihealth/registered-nurse-telemetry-4100?utm_source=github&utm_medium=bonus-list) | Montgomery, OH |  |  | Dec 21 |

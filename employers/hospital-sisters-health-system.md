@@ -5,13 +5,13 @@ description: "21 open nursing jobs at Hospital Sisters Health System with a sign
 
 # Hospital Sisters Health System: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at Hospital Sisters Health System state a sign-on bonus: $15,000 in the middle, up to $40,000 at most. Updated Dec 31, 2026.**
+**21 open nursing jobs at Hospital Sisters Health System state a sign-on bonus: $15,000 in the middle, up to $40,000 at most. Updated Jan 1, 2027.**
 
 In Illinois, Wisconsin. [Hospital Sisters Health System on NursingJobs.Now](https://nursingjobs.now/employers/hospital-sisters-health-system?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ In Illinois, Wisconsin. [Hospital Sisters Health System on NursingJobs.Now](http
 | **$15,000** | [Registered Nurse (RN), Surgery Circulator](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-surgery-circulator?utm_source=github&utm_medium=bonus-list) | O'Fallon, IL | $32.00-$48.00/hr |  | Dec 7 |
 | **$10,000** | [RN Residency and Nurse Extern II - Summer 2027 Grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=bonus-list) | Decatur, IL and 8 more | $19-$51/hr |  | Dec 14 |
 | **$10,000** | [RN Residency and Nurse Extern II - Winter 2026 grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=bonus-list) | Shelbyville, IL and 8 more | $30.50-$55.50/hr |  | Dec 14 |
-| **$1,000** | [Patient Care Assistant (CNA)](https://nursingjobs.now/jobs/hospital-sisters-health-system/patient-care-assistant-cna?utm_source=github&utm_medium=bonus-list) | Green Bay, WI | $18-$26.83/hr |  | Dec 16 |
+| **$1,000** | [Patient Care Assistant (CNA)](https://nursingjobs.now/jobs/hospital-sisters-health-system/patient-care-assistant-cna?utm_source=github&utm_medium=bonus-list) | Green Bay, WI | $18.50-$26.83/hr |  | Dec 16 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

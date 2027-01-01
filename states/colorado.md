@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Colorado (2027)"
-description: "121 open nurse jobs in Colorado with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
+description: "112 open nurse jobs in Colorado with a sign-on bonus, $15,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Colorado (2027)
 
-**121 open RN and LPN jobs in Colorado state a sign-on bonus, at 24 employers. The middle bonus is $15,000, and the largest is $25,000 (Intermountain Health). Updated Dec 31, 2026.**
+**112 open RN and LPN jobs in Colorado state a sign-on bonus, at 24 employers. The middle bonus is $15,000, and the largest is $25,000 (Intermountain Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Colorado, with filters](https://nursingjobs.now/sign-on-bonus-jobs/colorado?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -20,8 +20,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 27 | $20,000 | $20,000 |
-| [AdventHealth](../employers/adventhealth.md) | 23 | $15,000 | up to $20,000 |
-| [Banner Health](../employers/banner-health.md) | 18 | $15,000 | $20,000 |
+| [Banner Health](../employers/banner-health.md) | 17 | $15,000 | $20,000 |
+| [AdventHealth](../employers/adventhealth.md) | 15 | $10,000 | up to $20,000 |
 | [Intermountain Health](../employers/intermountain-health.md) | 12 | $20,000 | $25,000 |
 | [Aspen Valley Health](https://nursingjobs.now/employers/aspen-valley-health?utm_source=github&utm_medium=bonus-list) | 4 | $10,000 | up to $10,000 |
 | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 4 | $5,500 | $6,000 |
@@ -61,13 +61,13 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
+| **up to $10,000** | [Certified Nurse Assistant CNA Cardiac Telemetry Full Time Days](https://nursingjobs.now/jobs/adventhealth/certified-nurse-assistant-cna-cardiac-telemetry-full-time-days?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $19.38-$31.01/hr |  | Dec 31 |
 | **up to $10,000** | [CNA FT Days - PCU Medical Neurological](https://nursingjobs.now/jobs/adventhealth/cna-ft-days-pcu-medical-neurological?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $19.38-$31.01/hr |  | Dec 28 |
 | **up to $10,000** | [CNA Certified Nursing Assistant Medical Surgical Full Time Days](https://nursingjobs.now/jobs/adventhealth/cna-certified-nursing-assistant-medical-surgical-full-time-days?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Parker, CO | $19.38-$31.01/hr |  | Dec 27 |
 | **up to $10,000** | [Full-Time Night PCT](https://nursingjobs.now/jobs/adventhealth/full-time-night-pct?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $19.38-$31.01/hr |  | Dec 17 |
 | **up to $10,000** | [Certified Patient Care Tech MS Ortho Day Shift](https://nursingjobs.now/jobs/adventhealth/certified-patient-care-tech-ms-ortho-day-shift?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $19.38-$31.01/hr |  | Dec 17 |
 | **up to $5,000** | [Part-Time Night PCT](https://nursingjobs.now/jobs/adventhealth/part-time-night-pct?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $19.38-$31.01/hr |  | Dec 23 |
 | **up to $5,000** | [Part-Time Day CNA](https://nursingjobs.now/jobs/adventhealth/part-time-day-cna?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $19.38-$31.01/hr |  | Dec 17 |
-| **up to $2,500** | [Patient Care Technician - Pending Certification](https://nursingjobs.now/jobs/innovative-renal-care/patient-care-technician-pending-certification?utm_source=github&utm_medium=bonus-list) | [Innovative Renal Care](https://nursingjobs.now/employers/innovative-renal-care?utm_source=github&utm_medium=bonus-list) | Lafayette, CO | $20-$28/hr |  | Dec 11 |
 | **$1,000** | [QMAP - FT Days](https://nursingjobs.now/jobs/sanford-health/qmap-ft-days?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Estes Park, CO | $17.25-$26.75/hr |  | Dec 30 |
 | **$800** | [Certified Medication Aide (CMA)](https://nursingjobs.now/jobs/life-care-centers-of-america/certified-medication-aide-cma?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Longmont, CO and 7 more |  |  | Dec 29 |
 
@@ -79,7 +79,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$25,000** | [Registered Nurse Labor and Delivery $25,000 sign on bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-25-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Intermountain Health](../employers/intermountain-health.md) | Brighton, CO | $37.45-$57.29/hr |  | Nov 25 |
 | **up to $20,000** | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-med-surg?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $34.60-$59.83/hr |  | Dec 28 |
 | **$20,000** | [Registered Nurse - Same Day Care/PACU](https://nursingjobs.now/jobs/southwest-health-system/registered-nurse-same-day-care-pacu?utm_source=github&utm_medium=bonus-list) | [Southwest Health System](https://nursingjobs.now/employers/southwest-health-system?utm_source=github&utm_medium=bonus-list) | Cortez, CO | $31.38-$53.56/hr |  | Dec 28 |
-| **$20,000** | [Registered Nurse Oncology FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-oncology-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO and 1 more | $34.60-$59.83/hr |  | Dec 23 |
 | **$20,000** | [Registered Nurse RN Progressive Care Unit PCU Nights](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-progressive-care-unit-pcu-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO | $33.77-$56.28/hr |  | Dec 18 |
 | **$20,000** | [Registered Nurse (RN) - CVICU](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-cvicu?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $34.60-$59.83/hr |  | Dec 17 |
 | **$20,000** | [Registered Nurse RN Critical Care Float Pool Nights](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-critical-care-float-pool-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO and 1 more | $36.14-$60.23/hr |  | Dec 16 |
@@ -94,7 +93,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [RN Weekend Option Operating Room](https://nursingjobs.now/jobs/commonspirit-health/rn-weekend-option-operating-room?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Colorado Springs, CO | $36.51-$59/hr |  | Dec 15 |
 | **$20,000** | [Registered Nurse Emergency Department $20,000 Sign On Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-emergency-department-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Intermountain Health](../employers/intermountain-health.md) | Brighton, CO and 2 more | $37.45-$57.29/hr |  | Dec 15 |
 | **$20,000** | [Registered Nurse NICU](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-nicu?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Colorado Springs, CO and 1 more | $32.01-$59/hr |  | Dec 11 |
-| **$20,000** | [Charge Nurse Ortho FT Nights](https://nursingjobs.now/jobs/adventhealth/charge-nurse-ortho-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $35.39-$65.82/hr |  | Dec 10 |
 | **$20,000** | [Associate Director Registered Nurse RN Emergency Department Nights](https://nursingjobs.now/jobs/banner-health/associate-director-registered-nurse-rn-emergency-department-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO | $49.69-$82.81/hr |  | Dec 10 |
 | **$20,000** | [Registered Nurse RN Emergency Dept Nights](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-emergency-dept-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sterling, CO | $36.14-$60.23/hr |  | Dec 10 |
 | **$20,000** | [Registered Nurse RN MedSurg Nights](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-medsurg-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Sterling, CO | $32.65-$54.41/hr |  | Dec 10 |
@@ -113,9 +111,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [RN Clinical Coordinator Acute Care Neuro Trauma](https://nursingjobs.now/jobs/commonspirit-health/rn-clinical-coordinator-acute-care-neuro-trauma?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $41.74-$66.25/hr |  | Dec 3 |
 | **$20,000** | [RN Operating Room Weekend Option](https://nursingjobs.now/jobs/commonspirit-health/rn-operating-room-weekend-option?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Westminster, CO and 1 more | $36.51-$59/hr |  | Dec 3 |
 | **$20,000** | [RN Weekend Option Acute Care Neuro Trauma](https://nursingjobs.now/jobs/commonspirit-health/rn-weekend-option-acute-care-neuro-trauma?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Dec 3 |
-| **$20,000** | [Registered Nurse Acute Care FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-acute-care-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $34.60-$59.83/hr |  | Dec 2 |
-| **$20,000** | [Registered Nurse Cardiac Telemetry FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-cardiac-telemetry-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $34.60-$59.83/hr |  | Dec 2 |
-| **$20,000** | [Registered Nurse Neuro Trauma ICU FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-neuro-trauma-icu-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $34.60-$59.83/hr |  | Dec 2 |
 | **$20,000** | [Registered Nurse Neuro Trauma ICU Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-neuro-trauma-icu-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Littleton, CO | $34.60-$59.83/hr |  | Dec 2 |
 | **$20,000** | [Registered Nurse Surgical Medical ICU](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-surgical-medical-icu?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Dec 2 |
 | **$20,000** | [RN Acute Care Cardiac](https://nursingjobs.now/jobs/commonspirit-health/rn-acute-care-cardiac?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Dec 2 |
@@ -124,11 +119,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$20,000** | [RN Acute Care Trauma Oncology](https://nursingjobs.now/jobs/commonspirit-health/rn-acute-care-trauma-oncology?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Dec 2 |
 | **$20,000** | [RN NICU](https://nursingjobs.now/jobs/commonspirit-health/rn-nicu?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Longmont, CO and 2 more | $36-$70.55/hr |  | Dec 2 |
 | **$20,000** | [Registered Nurse, Med/Surg](https://nursingjobs.now/jobs/southwest-health-system/registered-nurse-med-surg?utm_source=github&utm_medium=bonus-list) | [Southwest Health System](https://nursingjobs.now/employers/southwest-health-system?utm_source=github&utm_medium=bonus-list) | Cortez, CO | $31.38-$53.56/hr |  | Nov 30 |
-| **$20,000** | [Registered Nurse Ortho Spine FT Days](https://nursingjobs.now/jobs/adventhealth/registered-nurse-ortho-spine-ft-days?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Denver, CO | $34.60-$59.83/hr |  | Nov 25 |
-| **$20,000** | [Registered Nurse Ortho Spine FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-ortho-spine-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Denver, CO | $34.60-$59.83/hr |  | Nov 25 |
 | **$20,000** | [Registered Nurse Labor and Delivery $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Intermountain Health](../employers/intermountain-health.md) | Denver, CO | $37.45-$57.29/hr |  | Nov 25 |
 | **$20,000** | [Registered Nurse NICU $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Intermountain Health](../employers/intermountain-health.md) | Lafayette, CO and 1 more | $37.45-$57.29/hr |  | Nov 25 |
-| **$20,000** | [Registered Nurse Med Surg Tele FT Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-med-surg-tele-ft-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Denver, CO | $34.60-$59.83/hr |  | Nov 24 |
 | **$20,000** | [Registered Nurse Neuro Trauma ICU](https://nursingjobs.now/jobs/commonspirit-health/registered-nurse-neuro-trauma-icu?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lakewood, CO | $36.51-$59/hr |  | Nov 18 |
 | **$20,000** | [RN Clinical Coordinator Spine Surgery](https://nursingjobs.now/jobs/commonspirit-health/rn-clinical-coordinator-spine-surgery?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Colorado Springs, CO | $41.74-$66.25/hr |  | Nov 18 |
 | **$20,000** | [RN Weekend Option Med Surg Oncology](https://nursingjobs.now/jobs/commonspirit-health/rn-weekend-option-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Westminster, CO | $36.51-$59/hr |  | Nov 18 |
@@ -158,7 +150,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse Operating Room, Surgery Center](https://nursingjobs.now/jobs/vail-health/registered-nurse-operating-room-surgery-center?utm_source=github&utm_medium=bonus-list) | [Vail Health](https://nursingjobs.now/employers/vail-health?utm_source=github&utm_medium=bonus-list) | Edwards, Colorado and 1 more | $43.43-$69.28/hr |  | Dec 14 |
 | **$10,000** | [Registered Nurse RN Operating Room Inpatient](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-operating-room-inpatient?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Loveland, CO | $37.40-$62.34/hr |  | Dec 11 |
 | **$10,000** | [Registered Nurse RN MedSurg Surgical Ortho Neuro Nights](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-medsurg-surgical-ortho-neuro-nights?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO | $32.65-$54.41/hr |  | Dec 8 |
-| **$10,000** | [Registered Nurse RN Wound Care Inpatient Part Time](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-wound-care-inpatient-part-time?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Greeley, CO | $33.77-$56.28/hr |  | Dec 7 |
 | **$10,000** | [Registered Nurse - $10K Sign On](https://nursingjobs.now/jobs/acadia-healthcare/registered-nurse-10k-sign-on?utm_source=github&utm_medium=bonus-list) | [Acadia Healthcare](../employers/acadia-healthcare.md) | Westminster, CO | $40.00-$57.00/hr |  | Dec 3 |
 | **up to $10,000** | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Days)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-days?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Highlands Ranch, CO | $38.87-$58.31/hr |  | Dec 1 |
 | **up to $10,000** | [Registered Nurse (New Grads Welcome!) - Behavioral Health (Nights)](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-new-grads-welcome-behavioral-health-nights?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Highlands Ranch, CO | $38.87-$58.31/hr |  | Dec 1 |

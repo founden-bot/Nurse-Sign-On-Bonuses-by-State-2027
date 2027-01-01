@@ -1,17 +1,17 @@
 ---
 title: "Baxter Health: Nurse Sign-On Bonuses (2027)"
-description: "12 open nursing jobs at Baxter Health with a sign-on bonus, up to $15,000. Updated every day."
+description: "11 open nursing jobs at Baxter Health with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # Baxter Health: Nurse Sign-On Bonuses (2027)
 
-**12 open nursing jobs at Baxter Health state a sign-on bonus: $10,000 in the middle, up to $15,000 at most. Updated Dec 31, 2026.**
+**11 open nursing jobs at Baxter Health state a sign-on bonus: $10,000 in the middle, up to $15,000 at most. Updated Jan 1, 2027.**
 
 In Arkansas. [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employers/baxter-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -24,7 +24,6 @@ In Arkansas. [Baxter Health on NursingJobs.Now](https://nursingjobs.now/employer
 | **up to $10,000** | [Registered Nurse (RN) Charge - 4 South Cardiac/Medical/Surgical Step Down](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-charge-4-south-cardiac-medical-surgical-step-down?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Nov 25 |
 | **up to $10,000** | [Registered Nurse (RN) Staff - Admit/Recovery Unit](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-admit-recovery-unit?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Nov 25 |
 | **up to $10,000** | [Registered Nurse (RN) Staff - Float](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-staff-float?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Nov 18 |
-| **$5,000** | [Registered Nurse (RN), Clinic - Baxter Health College Street Family Clinic](https://nursingjobs.now/jobs/baxter-health/registered-nurse-rn-clinic-baxter-health-college-street-family-clinic?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Dec 16 |
 | **$1,000** | [Licensed Practical Nurse (LPN) Clinic - Baxter Health Meds-Peds Clinic](https://nursingjobs.now/jobs/baxter-health/licensed-practical-nurse-lpn-clinic-baxter-health-meds-peds-clinic?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Dec 16 |
 | **$1,000** | [LPN Clinic - BR Cardiovascular Clinic](https://nursingjobs.now/jobs/baxter-health/lpn-clinic-br-cardiovascular-clinic?utm_source=github&utm_medium=bonus-list) | Mountain Home, AR |  |  | Dec 1 |
 

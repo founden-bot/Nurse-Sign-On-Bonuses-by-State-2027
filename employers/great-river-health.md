@@ -5,17 +5,17 @@ description: "15 open nursing jobs at Great River Health with a sign-on bonus, u
 
 # Great River Health: Nurse Sign-On Bonuses (2027)
 
-**15 open nursing jobs at Great River Health state a sign-on bonus: $10,000 in the middle, $15,000 at most. Updated Dec 31, 2026.**
+**15 open nursing jobs at Great River Health state a sign-on bonus: $10,000 in the middle, $15,000 at most. Updated Jan 1, 2027.**
 
 In Iowa. [Great River Health on NursingJobs.Now](https://nursingjobs.now/employers/great-river-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
-| **$15,000** | [Registered Nurse / 36 hours per week / Telemetry](https://nursingjobs.now/jobs/great-river-health/registered-nurse-36-hours-per-week-telemetry?utm_source=github&utm_medium=bonus-list) | West Burlington, Iowa |  |  | Dec 14 |
+| **$15,000** | [Registered Nurse / 36 hours per week / Telemetry](https://nursingjobs.now/jobs/great-river-health/registered-nurse-36-hours-per-week-telemetry?utm_source=github&utm_medium=bonus-list) | West Burlington, Iowa | $35.79-$36.50/hr |  | Dec 14 |
 | **$15,000** | [Registered Nurse / 36 hours per week / Medical Surgical Unit](https://nursingjobs.now/jobs/great-river-health/registered-nurse-36-hours-per-week-medical-surgical-unit?utm_source=github&utm_medium=bonus-list) | West Burlington, Iowa | $36.50/hr |  | Nov 20 |
 | **$10,000** | [Manager-Nursing (RN) / 40 Hours per Week / Klein Center](https://nursingjobs.now/jobs/great-river-health/manager-nursing-rn-40-hours-per-week-klein-center?utm_source=github&utm_medium=bonus-list) | West Burlington, Iowa | $108,987/yr |  | Dec 24 |
 | **$10,000** | [Registered Nurse (RN) / 36 hours per week / Medical Care Unit](https://nursingjobs.now/jobs/great-river-health/registered-nurse-rn-36-hours-per-week-medical-care-unit?utm_source=github&utm_medium=bonus-list) | West Burlington, Iowa | $35.79-$36.50/hr |  | Dec 19 |

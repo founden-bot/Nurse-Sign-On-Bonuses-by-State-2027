@@ -5,22 +5,22 @@ description: "14 open nursing jobs at Pediatric Home Service with a sign-on bonu
 
 # Pediatric Home Service: Nurse Sign-On Bonuses (2027)
 
-**14 open nursing jobs at Pediatric Home Service state a sign-on bonus: $3,250 in the middle, $10,000 at most. Updated Dec 31, 2026.**
+**14 open nursing jobs at Pediatric Home Service state a sign-on bonus: $3,250 in the middle, $10,000 at most. Updated Jan 1, 2027.**
 
 In Florida, Kansas, Louisiana, Minnesota, Nebraska, Pennsylvania, Texas. [Pediatric Home Service on NursingJobs.Now](https://nursingjobs.now/employers/pediatric-home-service?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
 | **$10,000** | [Director of Nursing ($10k Sign-On Bonus)](https://nursingjobs.now/jobs/pediatric-home-service/director-of-nursing-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Haines City, FL |  |  | Dec 17 |
+| **$5,000** | [Day & Overnight Hospital-to-Home Pediatric Float Nurse / RNs Only](https://nursingjobs.now/jobs/pediatric-home-service/day-overnight-hospital-to-home-pediatric-float-nurse-rns-only?utm_source=github&utm_medium=bonus-list) | Circle Pines, MN and 3 more |  |  | Jan 1 |
 | **$5,000** | [Director of Nursing ($5k Sign On Bonus)](https://nursingjobs.now/jobs/pediatric-home-service/director-of-nursing-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Haines City, FL |  |  | Dec 17 |
 | **$5,000** | [Pediatric Nurse - ($5k Sign-On Bonus)](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-nurse-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Coatesville, PA |  |  | Dec 17 |
 | **$5,000** | [Pediatric Registered Nurse - $5,000 Sign On Bonus!](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-registered-nurse-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Dec 17 |
 | **$5,000** | [Pediatric Registered Nurse ($5k Sign On Bonus)](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-registered-nurse-5k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Sarasota, FL |  |  | Dec 17 |
-| **$5,000** | [\*Seeking Day & Overnight Pediatric Float RNs Only / Sign-On Bonus](https://nursingjobs.now/jobs/pediatric-home-service/seeking-day-overnight-pediatric-float-rns-only-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | Circle Pines, MN and 3 more |  |  | Dec 17 |
 | **$4,000** | [Pediatric Home Health RN/LPN / Help Bring Baby Home / Tonganoxie, KS](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rn-lpn-help-bring-baby-home-tonganoxie-ks?utm_source=github&utm_medium=bonus-list) | Basehor, KS and 3 more |  |  | Dec 17 |
 | **$2,500** | [Pediatric Home Health RNs/LPNs near Elkhorn](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rns-lpns-near-elkhorn?utm_source=github&utm_medium=bonus-list) | Elkhorn, NE |  |  | Dec 31 |
 | **$2,500** | [Day & Multiple Overnight Shifts / Pediatric Home Health RN/LPNs near Lincoln](https://nursingjobs.now/jobs/pediatric-home-service/day-multiple-overnight-shifts-pediatric-home-health-rn-lpns-near-lincoln?utm_source=github&utm_medium=bonus-list) | Lincoln, NE |  |  | Dec 23 |

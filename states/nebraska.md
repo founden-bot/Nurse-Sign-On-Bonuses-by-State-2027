@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Nebraska (2027)"
-description: "87 open nurse jobs in Nebraska with a sign-on bonus, $6,000 in the middle, by hospital and amount. Updated every day."
+description: "85 open nurse jobs in Nebraska with a sign-on bonus, $6,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Nebraska (2027)
 
-**87 open RN and LPN jobs in Nebraska state a sign-on bonus, at 18 employers. The middle bonus is $6,000, and the largest is $30,000 (Sanford Health). Updated Dec 31, 2026.**
+**85 open RN and LPN jobs in Nebraska state a sign-on bonus, at 19 employers. The middle bonus is $6,000, and the largest is $30,000 (Sanford Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Nebraska, with filters](https://nursingjobs.now/sign-on-bonus-jobs/nebraska?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -20,16 +20,17 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Boys Town](../employers/boys-town.md) | 19 | $10,000 | $15,000 |
-| [CommonSpirit Health](../employers/commonspirit-health.md) | 17 | $10,000 | $20,000 |
-| [Sanford Health](../employers/sanford-health.md) | 13 | $10,000 | $30,000 |
+| [CommonSpirit Health](../employers/commonspirit-health.md) | 16 | $11,750 | $20,000 |
+| [Sanford Health](../employers/sanford-health.md) | 12 | $10,000 | $30,000 |
 | [Nebraska Medicine](../employers/nebraska-medicine.md) | 8 | $5,000 | $5,000 |
 | [Pediatric Home Service](../employers/pediatric-home-service.md) | 6 | $2,500 | $2,500 |
 | [Nebraska Methodist Health System](../employers/nebraska-methodist-health-system.md) | 5 | $5,000 | up to $25,000 |
-| [Avera Health](../employers/avera-health.md) | 4 | $10,000 | $15,000 |
 | [Memorial Community Hospital & Health System](https://nursingjobs.now/employers/memorial-community-hospital-and-health-system?utm_source=github&utm_medium=bonus-list) | 4 | $10,000 | $10,000 |
+| [Avera Health](../employers/avera-health.md) | 3 | $15,000 | $15,000 |
 | [Vetter Senior Living](https://nursingjobs.now/employers/vetter-senior-living?utm_source=github&utm_medium=bonus-list) | 2 | $3,500 | $5,000 |
 | [Adept Nursing & Rehab of Central City](https://nursingjobs.now/employers/adept-nursing-and-rehab-of-central-city?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Adept Nursing & Rehab of Grand Island](https://nursingjobs.now/employers/adept-nursing-and-rehab-of-grand-island?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
+| [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | 1 | $3,000 | $3,000 |
 | [American Baptist Homes of the Midwest](https://nursingjobs.now/employers/american-baptist-homes-of-the-midwest?utm_source=github&utm_medium=bonus-list) | 1 | $4,000 | $4,000 |
 | [Angels Care Home Health](https://nursingjobs.now/employers/angels-care-home-health?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [Children's Nebraska](https://nursingjobs.now/employers/childrens-nebraska?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
@@ -42,7 +43,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Bonus | Job | Employer | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|---|
-| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 59 more |  |  | Dec 24 |
+| **$7,500** | [Advanced Practice Provider](https://nursingjobs.now/jobs/american-family-care/advanced-practice-provider?utm_source=github&utm_medium=bonus-list) | [American Family Care](https://nursingjobs.now/employers/american-family-care?utm_source=github&utm_medium=bonus-list) | Chattanooga, TN and 56 more |  |  | Dec 24 |
 
 ## Nursing assistants
 
@@ -71,8 +72,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $25,000** | [Director of Nursing](https://nursingjobs.now/jobs/emerald-nursing-and-rehab-cozad/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Emerald Nursing & Rehab Cozad](https://nursingjobs.now/employers/emerald-nursing-and-rehab-cozad?utm_source=github&utm_medium=bonus-list) | Cozad, NE |  |  | Dec 17 |
 | **up to $25,000** | [Registered Nurse - Medical Surgical - Full Time - Nights](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-medical-surgical-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Nebraska Methodist Health System](../employers/nebraska-methodist-health-system.md) | Council Bluffs, IA and 1 more |  |  | Dec 8 |
 | **$20,000** | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | De Smet, SD and 7 more | $32-$48/hr |  | Dec 18 |
-| **$20,000** | [LPN / Licensed Practical Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Auburn, NE and 1 more | $24.00-$36.00/hr |  | Dec 14 |
-| **$20,000** | [RN / Registered Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Auburn, NE and 2 more |  |  | Dec 14 |
 | **up to $20,000** | [Registered Nurse - CV OR - Full Time - Days](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-cv-or-full-time-days?utm_source=github&utm_medium=bonus-list) | [Nebraska Methodist Health System](../employers/nebraska-methodist-health-system.md) | Omaha, NE |  |  | Dec 11 |
 | **$20,000** | [RN Care Coordinator](https://nursingjobs.now/jobs/commonspirit-health/rn-care-coordinator?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Colorado Springs, CO and 4 more | $32.70-$58.32/hr |  | Dec 9 |
 | **$20,000** | [Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND and 2 more | $26.14-$41.60/hr |  | Dec 3 |
@@ -106,8 +105,9 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [RN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-prn?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Atkinson, NE and 1 more | $32-$48/hr |  | Nov 30 |
 | **$10,000** | [Registered Nurse- Inpatient Medical Unit (Nights)](https://nursingjobs.now/jobs/boys-town/registered-nurse-inpatient-medical-unit-nights?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Nov 25 |
 | **$10,000** | [Nurse Rehab](https://nursingjobs.now/jobs/commonspirit-health/nurse-rehab?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $36-$52.20/hr |  | Nov 20 |
-| **$10,000** | [LPN - Licensed Practical Nurse - PT Evenings](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-evenings?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bloomfield, NE and 1 more | $24.00-$36.00/hr |  | Nov 17 |
 | **$8,100** | [Registered Nurse Inpatient II, Part-Time - Nebraska Spine Hospital](https://nursingjobs.now/jobs/sca-health/registered-nurse-inpatient-ii-part-time-nebraska-spine-hospital?utm_source=github&utm_medium=bonus-list) | [SCA Health](https://nursingjobs.now/employers/sca-health?utm_source=github&utm_medium=bonus-list) | Omaha, NE | $36.00/hr |  | Dec 14 |
+| **$8,000** | [LPN - Licensed Practical Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Hutchinson, KS and 2 more | $24.00-$36.00/hr |  | Dec 31 |
+| **$8,000** | [RN - Registered Nurse - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Hutchinson, KS and 3 more |  |  | Dec 31 |
 | **$7,500** | [LPN Long Term Care (LTC)](https://nursingjobs.now/jobs/sanford-health/lpn-long-term-care-ltc?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Osceola, NE and 1 more | $24.00-$36.00/hr |  | Dec 17 |
 | **$7,000** | [RN - Registered Nurse - PT - Evenings](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-evenings?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Albert Lea, MN and 1 more | $32-$48/hr |  | Dec 16 |
 | **up to $6,000** | [Campus Float RN](https://nursingjobs.now/jobs/commonspirit-health/campus-float-rn?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Grand Island, NE | $36-$52.20/hr |  | Dec 15 |
@@ -124,7 +124,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$5,000** | [Registered Nurse (RN), Specialty Clinic Float GI, Rheumatology, Ortho- (Part-Time)](https://nursingjobs.now/jobs/boys-town/registered-nurse-rn-specialty-clinic-float-gi-rheumatology-ortho-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 14 |
 | **$5,000** | [Registered Nurse - Pediatrics (Part-Time)](https://nursingjobs.now/jobs/boys-town/registered-nurse-pediatrics-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 9 |
 | **$5,000** | [Clinic Nurse - Multi-Organ Transplant](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-multi-organ-transplant?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 8 |
-| **$5,000** | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) or Medical Assistant / Family Med Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-or-medical-assistant-family-med-clinic?utm_source=github&utm_medium=bonus-list) | [Avera Health](../employers/avera-health.md) | O'Neill, NE | $20.25-$44.25/hr |  | Dec 7 |
 | **$5,000** | [LPN/RN Full Time 10p-6a Monday - Friday $5,000 Sign on Bonus](https://nursingjobs.now/jobs/vetter-senior-living/lpn-rn-full-time-10p-6a-monday-friday-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Vetter Senior Living](https://nursingjobs.now/employers/vetter-senior-living?utm_source=github&utm_medium=bonus-list) | Norfolk, NE | $28--$43/hr |  | Dec 4 |
 | **$5,000** | [LPN / Licensed Practical Nurse - PT - Days](https://nursingjobs.now/jobs/sanford-health/lpn-licensed-practical-nurse-pt-days?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Tyndall, SD and 2 more | $24.00-$36.00/hr |  | Dec 4 |
 | **$5,000** | [Clinic Nurse - Pain Clinic at Village Pointe](https://nursingjobs.now/jobs/nebraska-medicine/clinic-nurse-pain-clinic-at-village-pointe?utm_source=github&utm_medium=bonus-list) | [Nebraska Medicine](../employers/nebraska-medicine.md) | Omaha, NE |  |  | Dec 2 |
@@ -133,11 +132,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **up to $4,800** | [Clinic LPN](https://nursingjobs.now/jobs/commonspirit-health/clinic-lpn?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Schuyler, NE and 2 more | $19.87-$29.46/hr |  | Nov 24 |
 | **$4,800** | [Family Clinic RN Lead](https://nursingjobs.now/jobs/commonspirit-health/family-clinic-rn-lead?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $29.36-$43.68/hr |  | Nov 19 |
 | **$4,800** | [Psychiatric Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/psychiatric-clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $27.97-$41.60/hr |  | Nov 19 |
-| **$4,800** | [Lead Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/lead-clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Omaha, NE | $29.36-$43.68/hr |  | Nov 17 |
 | **$4,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/american-baptist-homes-of-the-midwest/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [American Baptist Homes of the Midwest](https://nursingjobs.now/employers/american-baptist-homes-of-the-midwest?utm_source=github&utm_medium=bonus-list) | Omaha, NE and 1 more | $25-$32/hr |  | Dec 16 |
 | **$3,500** | [LPN - Child & Adolescent Psychiatry Clinic (Part-Time)](https://nursingjobs.now/jobs/boys-town/lpn-child-adolescent-psychiatry-clinic-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 17 |
 | **$3,500** | [LPN- Neurology Clinic (Part-Time)](https://nursingjobs.now/jobs/boys-town/lpn-neurology-clinic-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 17 |
 | **$3,500** | [LPN-Pediatrics (Part-Time)](https://nursingjobs.now/jobs/boys-town/lpn-pediatrics-part-time?utm_source=github&utm_medium=bonus-list) | [Boys Town](../employers/boys-town.md) | Omaha, NE |  |  | Dec 17 |
+| **$3,000** | [Hospice Registered Nurse Case Manager RNCM](https://nursingjobs.now/jobs/affinity-hospice-management/hospice-registered-nurse-case-manager-rncm?utm_source=github&utm_medium=bonus-list) | [Affinity Hospice Management](https://nursingjobs.now/employers/affinity-hospice-management?utm_source=github&utm_medium=bonus-list) | Des Moines, IA and 21 more |  |  | Dec 26 |
 | **$2,500** | [Pediatric Home Health RNs/LPNs near Elkhorn](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rns-lpns-near-elkhorn?utm_source=github&utm_medium=bonus-list) | [Pediatric Home Service](../employers/pediatric-home-service.md) | Elkhorn, NE |  |  | Dec 31 |
 | **$2,500** | [Day & Multiple Overnight Shifts / Pediatric Home Health RN/LPNs near Lincoln](https://nursingjobs.now/jobs/pediatric-home-service/day-multiple-overnight-shifts-pediatric-home-health-rn-lpns-near-lincoln?utm_source=github&utm_medium=bonus-list) | [Pediatric Home Service](../employers/pediatric-home-service.md) | Lincoln, NE |  |  | Dec 23 |
 | **$2,500** | [Pediatric Home Health RN/LPNs / Day & Overnight Shifts near Omaha & Surrounding Areas](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rn-lpns-day-overnight-shifts-near-omaha-surrounding-areas?utm_source=github&utm_medium=bonus-list) | [Pediatric Home Service](../employers/pediatric-home-service.md) | Boys Town, NE and 1 more |  |  | Dec 23 |

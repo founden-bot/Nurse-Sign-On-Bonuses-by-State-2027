@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in Kentucky (2027)"
-description: "54 open nurse jobs in Kentucky with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
+description: "56 open nurse jobs in Kentucky with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in Kentucky (2027)
 
-**54 open RN and LPN jobs in Kentucky state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Dec 31, 2026.**
+**56 open RN and LPN jobs in Kentucky state a sign-on bonus, at 13 employers. The middle bonus is $10,000, and the largest is up to $25,000 (CommonSpirit Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in Kentucky, with filters](https://nursingjobs.now/sign-on-bonus-jobs/kentucky?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -20,8 +20,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
 | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 21 | $6,000 | $20,000 |
-| [CommonSpirit Health](../employers/commonspirit-health.md) | 9 | $25,000 | up to $25,000 |
-| [LifePoint Health](../employers/lifepoint-health.md) | 8 | $10,000 | $20,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 13 | $10,000 | $20,000 |
+| [CommonSpirit Health](../employers/commonspirit-health.md) | 6 | $25,000 | up to $25,000 |
 | [Atrium Centers](../employers/atrium-centers.md) | 3 | $8,500 | $8,500 |
 | [Chautauqua Health and Rehabilitation](https://nursingjobs.now/employers/chautauqua-health-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | 2 | $7,500 | $7,500 |
 | [Mills Nursing and Rehabilitation](https://nursingjobs.now/employers/mills-nursing-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | 2 | $5,000 | $5,000 |
@@ -65,9 +65,6 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$25,000** | [Surgery RN Lead](https://nursingjobs.now/jobs/commonspirit-health/surgery-rn-lead?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $31.50-$45.68/hr |  | Dec 11 |
 | **$25,000** | [RN Med Surg Telemetry](https://nursingjobs.now/jobs/commonspirit-health/rn-med-surg-telemetry?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $30-$43.50/hr |  | Dec 1 |
 | **$25,000** | [RN Orthopedics](https://nursingjobs.now/jobs/commonspirit-health/rn-orthopedics?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY and 1 more | $30-$70.55/hr |  | Nov 30 |
-| **$25,000** | [National Resident RN Cath Lab Step Down](https://nursingjobs.now/jobs/commonspirit-health/national-resident-rn-cath-lab-step-down?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $30/hr |  | Nov 17 |
-| **$25,000** | [National Resident RN Gastro Med Surg](https://nursingjobs.now/jobs/commonspirit-health/national-resident-rn-gastro-med-surg?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $30/hr |  | Nov 17 |
-| **$25,000** | [National Resident RN Ortho](https://nursingjobs.now/jobs/commonspirit-health/national-resident-rn-ortho?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Lexington, KY | $30/hr |  | Nov 17 |
 | **$20,000** | [Registered Nurse Telemetry](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-telemetry?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Elizabethtown, KY |  |  | Dec 14 |
 | **$20,000** | [Registered Nurse, Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-surgery?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Rutherfordton, NC and 1 more |  |  | Dec 10 |
 | **up to $15,000** | [Flight Nurse](https://nursingjobs.now/jobs/phi-air-medical/flight-nurse?utm_source=github&utm_medium=bonus-list) | [PHI Air Medical](https://nursingjobs.now/employers/phi-air-medical?utm_source=github&utm_medium=bonus-list) | Troy, MI and 10 more |  |  | Dec 30 |
@@ -81,7 +78,11 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$15,000** | [Registered Nurse, Motherbaby](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-motherbaby?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Nov 27 |
 | **$15,000** | [Registered Nurse (CVOR)](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-cvor?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Nov 23 |
 | **$15,000** | [Registered Nurse Psych](https://nursingjobs.now/jobs/universal-health-services/registered-nurse-psych?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Lexington, KY |  |  | Nov 20 |
+| **up to $10,000** | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Paris, KY and 37 more |  |  | Dec 31 |
+| **up to $10,000** | [Registered Nurse (RN) - PreOp](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-preop?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Georgetown, KY and 1 more |  |  | Dec 31 |
+| **up to $10,000** | [Registered Nurse (RN) - Special Response Team](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-special-response-team?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Georgetown, KY |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Gallatin, TN and 12 more |  |  | Dec 30 |
+| **$10,000** | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Tacoma, WA and 43 more |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse (RN) - Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-wound-care?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Winchester, KY and 3 more |  |  | Dec 24 |
 | **up to $10,000** | [Registered Nurse (RN) - Bariatric ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-bariatric-icu?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Georgetown, KY |  |  | Dec 21 |
 | **$10,000** | [Registered Nurse (RN) - Surgery Circulator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-circulator?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Winchester, KY |  |  | Dec 17 |
@@ -91,8 +92,8 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$10,000** | [Registered Nurse RN $10k Sign on + New Wages](https://nursingjobs.now/jobs/the-waters-of-rockport/registered-nurse-rn-10k-sign-on-new-wages?utm_source=github&utm_medium=bonus-list) | [The Waters of Rockport](https://nursingjobs.now/employers/the-waters-of-rockport?utm_source=github&utm_medium=bonus-list) | Owensboro, KY |  |  | Dec 6 |
 | **up to $10,000** | [Registered Nurse Women's Health Full Time Days Sign-on Bonus Eligible](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-women-s-health-full-time-days-sign-on-bonus-eligible?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Louisville, KY |  |  | Dec 1 |
 | **$10,000** | [Assistant Director of Nursing (RN ADON)](https://nursingjobs.now/jobs/signature-healthcare-snf/assistant-director-of-nursing-rn-adon?utm_source=github&utm_medium=bonus-list) | [Signature HealthCARE](../employers/signature-healthcare-snf.md) | Rockwood, TN and 8 more |  |  | Nov 30 |
-| **$8,500** | [RN LPN / Full Time $8500 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-full-time-8500-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Marion, KY |  |  | Dec 18 |
-| **$8,500** | [Unit Manager (RN) / $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/unit-manager-rn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Marion, KY |  |  | Dec 17 |
+| **$8,500** | [RN LPN / Full Time $8500 Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-full-time-8500-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Marion, KY |  |  | Dec 31 |
+| **$8,500** | [Unit Manager (RN) / $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/unit-manager-rn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Marion, KY |  |  | Dec 31 |
 | **$8,500** | [RN/LPN $8,500 Sign on Bonus](https://nursingjobs.now/jobs/atrium-centers/rn-lpn-8-500-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Atrium Centers](../employers/atrium-centers.md) | Eddyville, KY |  |  | Dec 2 |
 | **$7,500** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/chautauqua-health-and-rehabilitation/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Chautauqua Health and Rehabilitation](https://nursingjobs.now/employers/chautauqua-health-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Owensboro, KY |  |  | Dec 17 |
 | **$7,500** | [Registered Nurse (RN)](https://nursingjobs.now/jobs/chautauqua-health-and-rehabilitation/registered-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Chautauqua Health and Rehabilitation](https://nursingjobs.now/employers/chautauqua-health-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Owensboro, KY |  |  | Dec 17 |
@@ -100,6 +101,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 | **$6,000** | [Registered Nurse Progressive Care](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-progressive-care?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Elizabethtown, KY |  |  | Dec 30 |
 | **$6,000** | [Registered Nurse Med Surg Tele](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-med-surg-tele?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Elizabethtown, KY |  |  | Dec 22 |
 | **$6,000** | [Registered Nurse Ortho](https://nursingjobs.now/jobs/baptist-health-kentucky/registered-nurse-ortho?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Elizabethtown, KY |  |  | Dec 14 |
+| **$5,000** | [Registered Nurse, Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | West Chester Township, OH and 7 more |  |  | Dec 31 |
 | **up to $5,000** | [RN Pre/Post Surgery](https://nursingjobs.now/jobs/adventhealth/rn-pre-post-surgery?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Manchester, KY | $30.32-$50.04/hr |  | Dec 24 |
 | **$5,000** | [LPN Float Emergency Dept](https://nursingjobs.now/jobs/baptist-health-kentucky/lpn-float-emergency-dept?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Elizabethtown, KY |  |  | Dec 18 |
 | **$5,000** | [Licensed Practical Nurse (LPN)](https://nursingjobs.now/jobs/mills-nursing-and-rehabilitation/licensed-practical-nurse-lpn?utm_source=github&utm_medium=bonus-list) | [Mills Nursing and Rehabilitation](https://nursingjobs.now/employers/mills-nursing-and-rehabilitation?utm_source=github&utm_medium=bonus-list) | Mayfield, KY | $28-$31/hr |  | Dec 15 |

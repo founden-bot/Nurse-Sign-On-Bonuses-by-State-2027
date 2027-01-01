@@ -1,17 +1,17 @@
 ---
 title: "FMOL Health: Nurse Sign-On Bonuses (2027)"
-description: "20 open nursing jobs at FMOL Health with a sign-on bonus, up to $20,000. Updated every day."
+description: "19 open nursing jobs at FMOL Health with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # FMOL Health: Nurse Sign-On Bonuses (2027)
 
-**20 open nursing jobs at FMOL Health state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**19 open nursing jobs at FMOL Health state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In Louisiana. [FMOL Health on NursingJobs.Now](https://nursingjobs.now/employers/fmol-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -32,7 +32,6 @@ In Louisiana. [FMOL Health on NursingJobs.Now](https://nursingjobs.now/employers
 | **$10,000** | [Registered Nurse - Mental Health FT Days](https://nursingjobs.now/jobs/fmol-health/registered-nurse-mental-health-ft-days?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Nov 30 |
 | **$10,000** | [Registered Nurse -Rehabilitation FT Nights](https://nursingjobs.now/jobs/fmol-health/registered-nurse-rehabilitation-ft-nights?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Nov 23 |
 | **$10,000** | [Registered Nurse - HV4 FT Days](https://nursingjobs.now/jobs/fmol-health/registered-nurse-hv4-ft-days?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Nov 23 |
-| **$10,000** | [Registered Nurse FT - Tower OR](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-tower-or?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Nov 16 |
 | **$6,000** | [Licensed Practical Nurse- Nephrology FT Nights](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-nephrology-ft-nights?utm_source=github&utm_medium=bonus-list) | Baton Rouge, LA |  |  | Nov 23 |
 | **$2,000** | [Licensed Practical Nurse, Adult Cardiothoracic Surgery Clinic](https://nursingjobs.now/jobs/fmol-health/licensed-practical-nurse-adult-cardiothoracic-surgery-clinic?utm_source=github&utm_medium=bonus-list) | Lafayette, LA |  | 12 months | Dec 11 |
 

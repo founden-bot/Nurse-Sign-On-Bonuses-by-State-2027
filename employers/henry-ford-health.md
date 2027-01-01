@@ -1,17 +1,17 @@
 ---
 title: "Henry Ford Health: Nurse Sign-On Bonuses (2027)"
-description: "21 open nursing jobs at Henry Ford Health with a sign-on bonus, up to $40,000. Updated every day."
+description: "20 open nursing jobs at Henry Ford Health with a sign-on bonus, up to $40,000. Updated every day."
 ---
 
 # Henry Ford Health: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at Henry Ford Health state a sign-on bonus: $7,500 in the middle, $40,000 at most. Updated Dec 31, 2026.**
+**20 open nursing jobs at Henry Ford Health state a sign-on bonus: $7,500 in the middle, $40,000 at most. Updated Jan 1, 2027.**
 
 In Michigan. [Henry Ford Health on NursingJobs.Now](https://nursingjobs.now/employers/henry-ford-health?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -31,7 +31,6 @@ In Michigan. [Henry Ford Health on NursingJobs.Now](https://nursingjobs.now/empl
 | **up to $7,500** | [Nurse Resident-7W Cardiology Unit](https://nursingjobs.now/jobs/henry-ford-health/nurse-resident-7w-cardiology-unit?utm_source=github&utm_medium=bonus-list) | Warren, MI |  |  | Dec 2 |
 | **up to $7,500** | [Registered Nurse, Progressive Care Unit](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-progressive-care-unit?utm_source=github&utm_medium=bonus-list) | Novi, MI and 1 more |  |  | Nov 24 |
 | **up to $7,500** | [Registered Nurse, Medical/Surgical - Nursing Unit 3CD](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-medical-surgical-nursing-unit-3cd?utm_source=github&utm_medium=bonus-list) | Novi, MI |  |  | Nov 20 |
-| **up to $7,500** | [Registered Nurse, Stepdown CSCU](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-stepdown-cscu?utm_source=github&utm_medium=bonus-list) | Novi, MI |  |  | Nov 17 |
 | **up to $4,500** | [Registered Nurse, Medical/Surgical, Unit 6CD](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-medical-surgical-unit-6cd?utm_source=github&utm_medium=bonus-list) | Novi, MI |  |  | Dec 30 |
 | **$2,000** | [Dialysis Clinical Technician - Second Avenue](https://nursingjobs.now/jobs/henry-ford-health/dialysis-clinical-technician-second-avenue?utm_source=github&utm_medium=bonus-list) | Detroit, Michigan |  |  | Dec 21 |
 | **$2,000** | [Dialysis Clinical Tech Float Pool](https://nursingjobs.now/jobs/henry-ford-health/dialysis-clinical-tech-float-pool?utm_source=github&utm_medium=bonus-list) | Bingham Farms, MI |  |  | Dec 9 |

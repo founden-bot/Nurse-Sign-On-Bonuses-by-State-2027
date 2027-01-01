@@ -1,17 +1,17 @@
 ---
 title: "CoxHealth: Nurse Sign-On Bonuses (2027)"
-description: "49 open nursing jobs at CoxHealth with a sign-on bonus, up to $15,000. Updated every day."
+description: "47 open nursing jobs at CoxHealth with a sign-on bonus, up to $15,000. Updated every day."
 ---
 
 # CoxHealth: Nurse Sign-On Bonuses (2027)
 
-**49 open nursing jobs at CoxHealth state a sign-on bonus: $5,000 in the middle, up to $15,000 at most. Updated Dec 31, 2026.**
+**47 open nursing jobs at CoxHealth state a sign-on bonus: $5,000 in the middle, up to $15,000 at most. Updated Jan 1, 2027.**
 
 In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/coxhealth?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -32,7 +32,6 @@ In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/co
 | **up to $10,000** | [Registered Nurse - Cardiac 400 E South - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-cardiac-400-e-south-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **up to $10,000** | [Flex Registered Nurse - CARE Team Branson - Full Time Night Shift](https://nursingjobs.now/jobs/coxhealth/flex-registered-nurse-care-team-branson-full-time-night-shift?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
 | **$10,000** | [Registered Nurse CARE - Flex Float Full Time Days](https://nursingjobs.now/jobs/coxhealth/registered-nurse-care-flex-float-full-time-days?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 11 |
-| **$10,000** | [Registered Nurse - PACU - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-pacu-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Nov 17 |
 | **up to $7,500** | [Registered Nurse - 7E Medical-Surgical - Weekend Option - "Part Time Hours" - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-7e-medical-surgical-weekend-option-part-time-hours-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **up to $7,500** | [Registered Nurse - Neuro 800 West Tower South - Weekend Option - "Part Time Hours" - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-neuro-800-west-tower-south-weekend-option-part-time-hours-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **up to $6,000** | [Registered Nurse - Adult Psych - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-adult-psych-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 21 |
@@ -43,7 +42,6 @@ In Missouri. [CoxHealth on NursingJobs.Now](https://nursingjobs.now/employers/co
 | **$5,000** | [Registered Nurse - Ortho-Neuro 800 W South - Part Time - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-ortho-neuro-800-w-south-part-time-night-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **$5,000** | [Registered Nurse - Ortho-Neuro 800 W South - Weekend Option - "Part Time Hours" - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-ortho-neuro-800-w-south-weekend-option-part-time-hours-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
 | **$5,000** | [Registered Nurse - Ortho-Neuro 800 W South - Weekend Option - "Part Time Hours" - Night Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-ortho-neuro-800-w-south-weekend-option-part-time-hours-night-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 19 |
-| **up to $4,000** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Day Shift - Medical Unit 100 - Branson](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-day-shift-medical-unit-100-branson?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 30 |
 | **up to $4,000** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Cardiac 400 W](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-cardiac-400-w?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 30 |
 | **up to $4,000** | [Certified Nurse Assistant, Nurse Assistant, or Trainee - Night Shift - Medical Unit 100 - Branson](https://nursingjobs.now/jobs/coxhealth/certified-nurse-assistant-nurse-assistant-or-trainee-night-shift-medical-unit-100-branson?utm_source=github&utm_medium=bonus-list) | Branson, MO |  |  | Dec 30 |
 | **up to $4,000** | [Registered Nurse - 3rd Floor Tower Cardiac - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/registered-nurse-3rd-floor-tower-cardiac-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | Springfield, MO |  |  | Dec 23 |

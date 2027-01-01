@@ -5,13 +5,13 @@ description: "27 open nursing jobs at Geisinger with a sign-on bonus, up to $25,
 
 # Geisinger: Nurse Sign-On Bonuses (2027)
 
-**27 open nursing jobs at Geisinger state a sign-on bonus: $5,000 in the middle, up to $25,000 at most. Updated Dec 31, 2026.**
+**27 open nursing jobs at Geisinger state a sign-on bonus: $5,000 in the middle, up to $25,000 at most. Updated Jan 1, 2027.**
 
 In Pennsylvania. [Geisinger on NursingJobs.Now](https://nursingjobs.now/employers/geisinger?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,8 +26,8 @@ In Pennsylvania. [Geisinger on NursingJobs.Now](https://nursingjobs.now/employer
 | **up to $10,000** | [RN - Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-endoscopy?utm_source=github&utm_medium=bonus-list) | Danville, PA and 1 more |  |  | Dec 10 |
 | **$10,000** | [Nurse Practitioner or Physician Assistant ConvenientCare Lock Haven, PA](https://nursingjobs.now/jobs/geisinger/nurse-practitioner-or-physician-assistant-convenientcare-lock-haven-pa?utm_source=github&utm_medium=bonus-list) | Lock Haven, PA |  | 24 months | Dec 8 |
 | **$10,000** | [Nurse Practitioner or Physician Assistant Family Medicine - Spanish Fluency Required](https://nursingjobs.now/jobs/geisinger/nurse-practitioner-or-physician-assistant-family-medicine-spanish-fluency-required?utm_source=github&utm_medium=bonus-list) | Wilkes-Barre, PA |  |  | Dec 2 |
+| **$5,000** | [LPN - Licensed Practical Nurse - Behavioral Health](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-behavioral-health?utm_source=github&utm_medium=bonus-list) | Scranton, PA |  |  | Dec 31 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Primary Care](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-primary-care?utm_source=github&utm_medium=bonus-list) | Mountain Top, PA and 4 more |  |  | Dec 21 |
-| **$5,000** | [LPN - Licensed Practical Nurse - Behavioral Health - Float](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-behavioral-health-float?utm_source=github&utm_medium=bonus-list) | Wilkes-Barre, PA |  |  | Dec 16 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Convenient Care](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-convenient-care?utm_source=github&utm_medium=bonus-list) | Danville, PA and 4 more |  |  | Dec 16 |
 | **$5,000** | [LPN - Licensed Practical Nurse - General Internal Medicine](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-general-internal-medicine?utm_source=github&utm_medium=bonus-list) | Danville, PA |  |  | Dec 16 |
 | **$5,000** | [LPN - Licensed Practical Nurse - Gastroenterology](https://nursingjobs.now/jobs/geisinger/lpn-licensed-practical-nurse-gastroenterology?utm_source=github&utm_medium=bonus-list) | Danville, PA |  |  | Dec 10 |

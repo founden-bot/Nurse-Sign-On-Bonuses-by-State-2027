@@ -1,17 +1,17 @@
 ---
 title: "Nurse Sign-On Bonuses in North Dakota (2027)"
-description: "62 open nurse jobs in North Dakota with a sign-on bonus, $12,000 in the middle, by hospital and amount. Updated every day."
+description: "61 open nurse jobs in North Dakota with a sign-on bonus, $10,000 in the middle, by hospital and amount. Updated every day."
 ---
 
 # Nurse Sign-On Bonuses in North Dakota (2027)
 
-**62 open RN and LPN jobs in North Dakota state a sign-on bonus, at 6 employers. The middle bonus is $12,000, and the largest is $30,000 (Sanford Health). Updated Dec 31, 2026.**
+**61 open RN and LPN jobs in North Dakota state a sign-on bonus, at 6 employers. The middle bonus is $10,000, and the largest is $30,000 (Sanford Health). Updated Jan 1, 2027.**
 
 [Every sign-on bonus job in North Dakota, with filters](https://nursingjobs.now/sign-on-bonus-jobs/north-dakota?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -19,7 +19,7 @@ Registered nurses and LPNs, the employers with the most jobs first.
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Sanford Health](../employers/sanford-health.md) | 47 | $15,000 | $30,000 |
+| [Sanford Health](../employers/sanford-health.md) | 46 | $15,000 | $30,000 |
 | [Essentia Health](../employers/essentia-health.md) | 7 | $7,500 | up to $10,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 4 | $18,750 | $25,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 2 | $12,000 | $12,000 |
@@ -94,7 +94,6 @@ The 40 largest of 43.
 | **$20,000** | [Peds- PICU RN Inpatient](https://nursingjobs.now/jobs/sanford-health/peds-picu-rn-inpatient?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $33.00-$48.00/hr |  | Dec 9 |
 | **$20,000** | [RN Inpatient - Endoscopy/GI Lab](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-endoscopy-gi-lab?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $33.00-$48.00/hr |  | Dec 9 |
 | **$20,000** | [RN/LPN - Full Time Days - Miller Pointe](https://nursingjobs.now/jobs/sanford-health/rn-lpn-full-time-days-miller-pointe?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Mandan, ND |  |  | Dec 9 |
-| **$20,000** | [RN Inpatient - Float Pool - Nights](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-float-pool-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND and 1 more | $33-$48/hr |  | Dec 4 |
 | **$20,000** | [Clinic Nurse](https://nursingjobs.now/jobs/commonspirit-health/clinic-nurse?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Bismarck, ND and 2 more | $26.14-$41.60/hr |  | Dec 3 |
 | **$20,000** | [RN Inpatient - Oncology - Nights](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-oncology-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $34.00-$48.00/hr |  | Dec 2 |
 | **$20,000** | [RN LTC - FT Nights](https://nursingjobs.now/jobs/sanford-health/rn-ltc-ft-nights?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Oakes, ND | $32.50-$48.00/hr |  | Nov 24 |
@@ -112,10 +111,11 @@ The 40 largest of 43.
 | **$15,000** | [RN - Vascular Clinic](https://nursingjobs.now/jobs/sanford-health/rn-vascular-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Dec 2 |
 | **$15,000** | [RN - Foot and Ankle Clinic](https://nursingjobs.now/jobs/sanford-health/rn-foot-and-ankle-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 19 |
 | **$15,000** | [RN Procedures - Neurology Clinic](https://nursingjobs.now/jobs/sanford-health/rn-procedures-neurology-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 19 |
-| **$15,000** | [RN - Behavioral Health Resident Clinic](https://nursingjobs.now/jobs/sanford-health/rn-behavioral-health-resident-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $29.50-$44.50/hr |  | Nov 17 |
 | **$12,000** | [Full-Time Adult Unit PM Registered Nurse (RN)- $12,000 Sign On Bonus & Student Loan Reimbursement](https://nursingjobs.now/jobs/universal-health-services/full-time-adult-unit-pm-registered-nurse-rn-12-000-sign-on-bonus-student-loan?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Fargo, ND |  |  | Dec 9 |
 | **$12,000** | [Full-Time Adult Unit AM Registered Nurse (RN)- $12,000 Sign On Bonus & Student Loan Reimbursement](https://nursingjobs.now/jobs/universal-health-services/full-time-adult-unit-am-registered-nurse-rn-12-000-sign-on-bonus-student-loan?utm_source=github&utm_medium=bonus-list) | [Universal Health Services](../employers/universal-health-services.md) | Fargo, ND |  |  | Dec 9 |
 | **$12,000** | [Registered Nurse, RN - 7E Med/Surgical](https://nursingjobs.now/jobs/altru-health-system/registered-nurse-rn-7e-med-surgical?utm_source=github&utm_medium=bonus-list) | [Altru Health System](https://nursingjobs.now/employers/altru-health-system?utm_source=github&utm_medium=bonus-list) | Grand Forks, ND | $33.80-$50.69/hr |  | Nov 18 |
+| **$10,000** | [LPN - Southpointe OB/GYN Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-southpointe-ob-gyn-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Dec 31 |
+| **$10,000** | [Registered Nurse - Rehab Unit](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rehab-unit?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $34.00-$48.00/hr |  | Dec 31 |
 | **$10,000** | [LPN Float - Clinic Resource Team](https://nursingjobs.now/jobs/sanford-health/lpn-float-clinic-resource-team?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Dec 29 |
 | **$10,000** | [LPN - Dermatology Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-dermatology-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Dec 28 |
 | **$10,000** | [LPN - Grand Forks Family Medicine Clinic (PRN)](https://nursingjobs.now/jobs/sanford-health/lpn-grand-forks-family-medicine-clinic-prn?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Grand Forks, ND and 1 more | $21.00-$29.50/hr |  | Dec 23 |
@@ -133,7 +133,6 @@ The 40 largest of 43.
 | **$10,000** | [LPN - Children's Southwest Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-children-s-southwest-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Nov 20 |
 | **$10,000** | [LPN - Pediatrics Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-pediatrics-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | West Fargo, ND | $21.00-$29.50/hr |  | Nov 20 |
 | **$10,000** | [RN - Walk In Clinic](https://nursingjobs.now/jobs/sanford-health/rn-walk-in-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Bismarck, ND | $29.50-$44.50/hr |  | Nov 18 |
-| **$10,000** | [LPN - Family Medicine Clinic](https://nursingjobs.now/jobs/sanford-health/lpn-family-medicine-clinic?utm_source=github&utm_medium=bonus-list) | [Sanford Health](../employers/sanford-health.md) | Fargo, ND | $21.00-$29.50/hr |  | Nov 17 |
 | **up to $7,500** | [Registered Nurse (RN) - Float - Swat - Full Time - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-float-swat-full-time-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 29 |
 | **up to $7,500** | [Registered Nurse (RN) - Emergency Department - Full Time - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-emergency-department-full-time-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 21 |
 | **up to $7,500** | [Registered Nurse (RN) - Emergency Department - M - F Evenings - Fargo, ND](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-emergency-department-m-f-evenings-fargo-nd?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Fargo, ND |  |  | Dec 10 |

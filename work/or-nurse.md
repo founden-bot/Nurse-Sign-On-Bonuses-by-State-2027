@@ -1,17 +1,17 @@
 ---
 title: "OR nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
+description: "225 open OR nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
 ---
 
 # OR nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**229 open jobs state a sign-on bonus, at 75 employers. The middle bonus is $12,500, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
+**225 open jobs state a sign-on bonus, at 72 employers. The middle bonus is $12,500, half are between $10,000 and $20,000. Updated Jan 1, 2027.**
 
 [OR nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/or-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
@@ -23,22 +23,23 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | [Banner Health](../employers/banner-health.md) | 8 | $10,000 | $20,000 |
 | [MUSC Health](../employers/musc-health.md) | 8 | $20,000 | up to $20,000 |
 | [Memorial Healthcare System (South Florida)](../employers/memorial-healthcare-system.md) | 8 | $20,000 | $20,000 |
-| [VCU Health](../employers/vcu-health.md) | 7 | $15,000 | $15,000 |
 | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 6 | $15,000 | $15,000 |
 | [Providence](../employers/providence.md) | 6 | $10,000 | up to $20,000 |
 | [Sanford Health](../employers/sanford-health.md) | 6 | $25,000 | $40,000 |
 | [Trinity Health](../employers/trinity-health.md) | 6 | $10,000 | up to $20,000 |
 | [UPMC](../employers/upmc.md) | 6 | $15,000 | up to $15,000 |
+| [VCU Health](../employers/vcu-health.md) | 6 | $15,000 | $15,000 |
 | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | 5 | $7,500 | $7,500 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 5 | $20,000 | up to $25,000 |
 | [HonorHealth](../employers/honorhealth.md) | 5 | $20,000 | $20,000 |
-| [TRS Healthcare](../employers/trs-healthcare.md) | 5 | $500 | $741 |
 | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | 5 | $10,000 | $10,000 |
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 4 | $20,000 | up to $20,000 |
+| [University Hospitals](../employers/university-hospitals.md) | 4 | $4,000 | $8,000 |
 | [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | 3 | $10,000 | up to $10,000 |
 | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | 3 | $15,000 | $15,000 |
 | [Baylor Scott & White Health](../employers/baylor-scott-and-white-health.md) | 3 | $15,000 | $15,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 3 | $10,000 | $10,000 |
+| [TRS Healthcare](../employers/trs-healthcare.md) | 3 | $500 | $741 |
 | [UF Health](../employers/uf-health.md) | 3 | $30,000 | $30,000 |
 | [UMass Memorial Health](../employers/umass-memorial-health.md) | 3 | $5,000 | $5,000 |
 | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | 3 | $20,000 | $20,000 |
@@ -54,7 +55,6 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | [United Health Services (New York)](../employers/united-health-services-new-york.md) | 2 | $15,000 | up to $15,000 |
 | [UnitedHealth Group](../employers/unitedhealth-group.md) | 2 | $10,000 | $10,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 2 | $7,500 | $10,000 |
-| [University Hospitals](../employers/university-hospitals.md) | 2 | $6,500 | $8,000 |
 | [Williamson Health](../employers/williamson-health.md) | 2 | $5,000 | $5,000 |
 | [Akron Children's](../employers/akron-childrens.md) | 1 | $10,000 | $10,000 |
 
@@ -148,7 +148,6 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | **$15,000** | [Registered Nurse, Outpatient Surgery Center- 32 hrs, Days](https://nursingjobs.now/jobs/beth-israel-lahey-health/registered-nurse-outpatient-surgery-center-32-hrs-days?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Exeter, NH | $35.00-$63.15/hr |  | Dec 9 |
 | **$15,000** | [Operating Room Nurse-RN](https://nursingjobs.now/jobs/baptist-health-kentucky/operating-room-nurse-rn?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Dec 9 |
 | **$15,000** | [RN, Operating Room-$$](https://nursingjobs.now/jobs/cgh-medical-center/rn-operating-room?utm_source=github&utm_medium=bonus-list) | [CGH Medical Center](../employers/cgh-medical-center.md) | IL | $33.66-$50.49/hr |  | Dec 9 |
-| **$15,000** | [Registered Nurse (RN) - Ambulatory Operating Room - Days](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-ambulatory-operating-room-days?utm_source=github&utm_medium=bonus-list) | [VCU Health](../employers/vcu-health.md) | Richmond, VA |  |  | Dec 9 |
 | **$15,000** | [RN OR Circulator - $15k Sign-On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/rn-or-circulator-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Crestview, FL |  |  | Dec 8 |
 | **$15,000** | [RN-Operating Room Nurse](https://nursingjobs.now/jobs/baptist-health-kentucky/rn-operating-room-nurse?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Kentucky)](../employers/baptist-health-kentucky.md) | Lexington, KY |  |  | Dec 8 |
 | **up to $15,000** | [Inpatient RN, Operating Room](https://nursingjobs.now/jobs/uw-health/inpatient-rn-operating-room?utm_source=github&utm_medium=bonus-list) | [UW Health](../employers/uw-health.md) | Rockford, IL | $36.26-$67.56/hr |  | Dec 8 |
@@ -193,10 +192,9 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | **$12,500** | [Registered Nurse Orthopedics OR Circulator](https://nursingjobs.now/jobs/adventhealth/registered-nurse-orthopedics-or-circulator?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Orlando, FL | $31.85-$52.76/hr |  | Nov 27 |
 | **up to $12,500** | [Registered Nurse RN Operating Room Circulator Nights](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room-circulator-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Orlando, FL | $31.85-$52.76/hr |  | Nov 18 |
 | **$10,000** | [RN - Surgery Services CVOR](https://nursingjobs.now/jobs/providence/rn-surgery-services-cvor?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Everett, WA | $51.55-$105.50/hr |  | Dec 30 |
-| **$10,000** | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR and 6 more | $45.04-$94.06/hr |  | Dec 30 |
+| **$10,000** | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR and 5 more | $45.04-$94.06/hr |  | Dec 30 |
 | **$10,000** | [Registered Nurse OR](https://nursingjobs.now/jobs/adventhealth/registered-nurse-or?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Tampa, FL and 1 more | $31.85-$58.04/hr |  | Dec 30 |
 | **$10,000** | [RN - CVOR](https://nursingjobs.now/jobs/providence/rn-cvor?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR | $57.30-$82.60/hr |  | Dec 29 |
-| **up to $10,000** | [Registered Nurse Operating Room](https://nursingjobs.now/jobs/ascension/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Elk Grove Village, IL and 11 more |  |  | Dec 29 |
 | **up to $10,000** | [Circulator RN / Orthopedic and Specialty Hospital - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/circulator-rn-orthopedic-and-specialty-hospital-rapid-city-sd?utm_source=github&utm_medium=bonus-list) | [Monument Health](../employers/monument-health.md) | Rapid City, SD | $32.00-$40.00/hr |  | Dec 29 |
 | **$10,000** | [RN - Cardiovascular OR Full Time Days $10,000 SOB](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-full-time-days-10-000-sob?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | St. Louis, MO |  |  | Dec 29 |
 | **$10,000** | [RN - CVOR FT](https://nursingjobs.now/jobs/jackson-hospital-and-clinic/rn-cvor-ft?utm_source=github&utm_medium=bonus-list) | [Jackson Hospital and Clinic](../employers/jackson-hospital-and-clinic.md) | Montgomery, AL |  |  | Dec 26 |
@@ -245,7 +243,6 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | **$10,000** | [RN-First Assistant - OR - Full Time (11am-9:30pm)](https://nursingjobs.now/jobs/mercy/rn-first-assistant-or-full-time-11am-9-30pm?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Washington, MO |  |  | Dec 3 |
 | **$10,000** | [Registered Nurse (RN) - Operating Room/Circulating @ Vinings Health Park](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-operating-room-circulating-vinings-health-park?utm_source=github&utm_medium=bonus-list) | [Wellstar Health System](../employers/wellstar-health-system.md) | Smyrna, GA |  |  | Dec 3 |
 | **up to $10,000** | [Registered Nurse, Operating Room, Full-Time, Days, Baptist Nassau](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-operating-room-full-time-days-baptist-nassau?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | Fernandina Beach, FL |  |  | Dec 2 |
-| **$10,000** | [Registered Nurse (RN) Operating Room SurgiCenter $10K Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-operating-room-surgicenter-10k-sign-on?utm_source=github&utm_medium=bonus-list) | [ChristianaCare](../employers/christianacare.md) | Newark, DE | $42.11-$67.37/hr |  | Dec 2 |
 | **$10,000** | [RN Circulator Ten Mile Surgery Center- Full Time- $10,000 Sign on bonus](https://nursingjobs.now/jobs/trinity-health/rn-circulator-ten-mile-surgery-center-full-time-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Meridian, ID | $42.62-$63.39/hr |  | Dec 2 |
 | **$10,000** | [Registered Nurse RN CVOR Cardiovascular Operating Room](https://nursingjobs.now/jobs/banner-health/registered-nurse-rn-cvor-cardiovascular-operating-room?utm_source=github&utm_medium=bonus-list) | [Banner Health](../employers/banner-health.md) | Tucson, AZ and 1 more |  |  | Dec 1 |
 | **$10,000** | [Surgery (Operating Room) Registered Nurse (RN) - 6:30am - 5pm](https://nursingjobs.now/jobs/oklahoma-surgical-hospital/surgery-operating-room-registered-nurse-rn-6-30am-5pm?utm_source=github&utm_medium=bonus-list) | [Oklahoma Surgical Hospital](https://nursingjobs.now/employers/oklahoma-surgical-hospital?utm_source=github&utm_medium=bonus-list) | Tulsa, OK |  |  | Nov 30 |
@@ -257,7 +254,6 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | **$10,000** | [RN - CVOR, Evening Shift $10,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cvor-evening-shift-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | St. Louis, MO |  |  | Nov 20 |
 | **up to $10,000** | [RN Surgical Circulator - Outpatient Surgery Center](https://nursingjobs.now/jobs/adventhealth/rn-surgical-circulator-outpatient-surgery-center?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hendersonville, NC | $32.45-$55.69/hr |  | Nov 19 |
 | **up to $10,000** | [Registered Nurse, Pediatric Main Operating Room, Days, Wolfson Children's Hospital](https://nursingjobs.now/jobs/baptist-health-jacksonville/registered-nurse-pediatric-main-operating-room-days-wolfson-children-s-hospital?utm_source=github&utm_medium=bonus-list) | [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | Jacksonville, FL |  |  | Nov 19 |
-| **$10,000** | [Registered Nurse FT - Tower OR](https://nursingjobs.now/jobs/fmol-health/registered-nurse-ft-tower-or?utm_source=github&utm_medium=bonus-list) | [FMOL Health](../employers/fmol-health.md) | Baton Rouge, LA |  |  | Nov 16 |
 | **up to $8,700** | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/trinity-health/registered-nurse-operating-room?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN and 2 more |  |  | Dec 20 |
 | **$8,000** | [Cardiac RN First Assist (RN)- Cardiac OR](https://nursingjobs.now/jobs/university-hospitals/cardiac-rn-first-assist-rn-cardiac-or?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 10 |
 | **$7,500** | [Operating Room Nurse (RN)-Surgery Center](https://nursingjobs.now/jobs/atlas-healthcare-partners/operating-room-nurse-rn-surgery-center?utm_source=github&utm_medium=bonus-list) | [Atlas Healthcare Partners](../employers/atlas-healthcare-partners.md) | Grand Rapids, MI and 2 more |  |  | Dec 28 |
@@ -284,13 +280,13 @@ description: "229 open OR nurse jobs with a sign-on bonus, $12,500 in the middle
 | **$4,000** | [RN Surgery (OR) - (10 hour shifts) - Chula Vista](https://nursingjobs.now/jobs/scripps-health/rn-surgery-or-10-hour-shifts-chula-vista?utm_source=github&utm_medium=bonus-list) | [Scripps Health](../employers/scripps-health.md) | Chula Vista, CA | $65-$92/hr |  | Dec 18 |
 | **$4,000** | [RN-Surgical Services](https://nursingjobs.now/jobs/buchanan-county-health-center/rn-surgical-services?utm_source=github&utm_medium=bonus-list) | [Buchanan County Health Center](https://nursingjobs.now/employers/buchanan-county-health-center?utm_source=github&utm_medium=bonus-list) | Independence, IA | $30.10-$42.14/hr |  | Dec 8 |
 | **$3,500** | [Registered Nurse First Assistant, Operating Room](https://nursingjobs.now/jobs/sutter-health/registered-nurse-first-assistant-operating-room?utm_source=github&utm_medium=bonus-list) | [Sutter Health](../employers/sutter-health.md) | Jackson, CA | $86.19-$118.16/hr |  | Nov 25 |
+| **$3,000** | [New Grad RN (Cleveland - MOSC Operating Room)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-cleveland-mosc-operating-room?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Cleveland, OH |  |  | Dec 31 |
+| **$3,000** | [New Grad RN (Geauga OR)](https://nursingjobs.now/jobs/university-hospitals/new-grad-rn-geauga-or?utm_source=github&utm_medium=bonus-list) | [University Hospitals](../employers/university-hospitals.md) | Chardon, OH |  |  | Dec 31 |
 | **$3,000** | [Registered Nurse, Operating Room 32 Hours, Evenings](https://nursingjobs.now/jobs/umass-memorial-health/registered-nurse-operating-room-32-hours-evenings?utm_source=github&utm_medium=bonus-list) | [UMass Memorial Health](../employers/umass-memorial-health.md) | Worcester, MA | $39.89-$87.15/hr |  | Dec 28 |
 | **$3,000** | [Ambulatory Surgery Center RN - Orthopedic Surgery](https://nursingjobs.now/jobs/providence/ambulatory-surgery-center-rn-orthopedic-surgery?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Richland, WA | $41.56-$64.52/hr |  | Dec 23 |
 | **$741** | [Travel Registered Nurse - OR - CVOR - Columbus, OH](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-cvor-columbus-oh?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Columbus, OH | $3,098/wk |  | Dec 18 |
-| **$534** | [Travel Registered Nurse - OR - Operating Room - Los Alamos, NM](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-los-alamos-nm?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Los Alamos, NM | $2,980/wk |  | Dec 8 |
 | **$500** | [Travel Registered Nurse - OR - Operating Room - Great Barrington, MA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-great-barrington-ma?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Great Barrington, MA | $2,464/wk |  | Dec 22 |
 | **$500** | [Travel Registered Nurse - OR - Operating Room - Tampa, FL](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-tampa-fl?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Tampa, FL | $2,273/wk |  | Nov 22 |
-| **$500** | [Travel Registered Nurse - OR - Operating Room - Tallahassee, FL](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-tallahassee-fl?utm_source=github&utm_medium=bonus-list) | [TRS Healthcare](../employers/trs-healthcare.md) | Tallahassee, FL | $2,312/wk |  | Nov 16 |
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

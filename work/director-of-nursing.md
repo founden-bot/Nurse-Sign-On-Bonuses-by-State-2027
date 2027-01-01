@@ -1,23 +1,23 @@
 ---
 title: "DON Sign-On Bonus Jobs by Hospital (2027)"
-description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
+description: "52 open DON jobs with a sign-on bonus, $10,000 in the middle, by employer and amount. Updated every day."
 ---
 
 # DON Sign-On Bonus Jobs by Hospital (2027)
 
-**53 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Dec 31, 2026.**
+**52 open jobs state a sign-on bonus, at 44 employers. The middle bonus is $10,000, half are between $5,000 and $10,000. Updated Jan 1, 2027.**
 
 [DON jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/director-of-nursing?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
-| [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | 4 | $15,000 | $20,000 |
+| [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | 3 | $15,000 | $20,000 |
 | [Greens at Weaverville](https://nursingjobs.now/employers/greens-at-weaverville?utm_source=github&utm_medium=bonus-list) | 2 | $13,500 | $15,000 |
 | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | 2 | $7,500 | $10,000 |
 | [Optalis Health & Rehabilitation](../employers/optalis-health-and-rehabilitation.md) | 2 | $7,500 | $7,500 |
@@ -38,6 +38,7 @@ description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | [Cascadia Senior Living](https://nursingjobs.now/employers/cascadia-senior-living?utm_source=github&utm_medium=bonus-list) | 1 | $2,500 | $2,500 |
 | [Centers Health Care](../employers/centers-health-care.md) | 1 | $10,000 | $10,000 |
 | [Chestnut Ridge Nursing & Rehabilitation Center](https://nursingjobs.now/employers/chestnut-ridge-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
+| [Creative Solutions in Healthcare](https://nursingjobs.now/employers/creative-solutions-in-healthcare?utm_source=github&utm_medium=bonus-list) | 1 | $5,000 | $5,000 |
 | [Cura Health](../employers/cura-health.md) | 1 | $1,000 | $1,000 |
 | [Emerald Nursing & Rehab Cozad](https://nursingjobs.now/employers/emerald-nursing-and-rehab-cozad?utm_source=github&utm_medium=bonus-list) | 1 | $25,000 | up to $25,000 |
 | [Empire Care Centers.](../employers/empire-care-centers.md) | 1 | $3,000 | $3,000 |
@@ -51,7 +52,6 @@ description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | [Ocean Healthcare](../employers/ocean-healthcare.md) | 1 | $5,000 | $5,000 |
 | [RegalCare at Sudbury](https://nursingjobs.now/employers/regalcare-at-sudbury?utm_source=github&utm_medium=bonus-list) | 1 | $5,500 | $5,500 |
 | [Riverside Health](../employers/riverside-health.md) | 1 | $10,000 | up to $10,000 |
-| [Saber Health Group](https://nursingjobs.now/employers/saber-health-group?utm_source=github&utm_medium=bonus-list) | 1 | $10,000 | $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 1 | $25,000 | $25,000 |
 | [Signature HealthCARE](../employers/signature-healthcare-snf.md) | 1 | $10,000 | $10,000 |
 | [StoryPoint](../employers/storypoint.md) | 1 | $5,000 | $5,000 |
@@ -70,12 +70,11 @@ description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | **$15,000** | [Director of Nursing](https://nursingjobs.now/jobs/greens-at-weaverville/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Greens at Weaverville](https://nursingjobs.now/employers/greens-at-weaverville?utm_source=github&utm_medium=bonus-list) | Madison County, NC and 2 more |  |  | Dec 30 |
 | **$15,000** | [Director of Nursing (DON) - Liberty Commons of Johnston County](https://nursingjobs.now/jobs/liberty-healthcare-management/director-of-nursing-don-liberty-commons-of-johnston-county?utm_source=github&utm_medium=bonus-list) | [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | Benson, NC |  |  | Nov 30 |
 | **$15,000** | [Asst Director of Nursing - Roxboro Healthcare & Rehabilitation Center](https://nursingjobs.now/jobs/liberty-healthcare-management/asst-director-of-nursing-roxboro-healthcare-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | Roxboro, NC |  |  | Nov 19 |
-| **$15,000** | [Director of Nursing (DON) - Golden Years Nursing Home](https://nursingjobs.now/jobs/liberty-healthcare-management/director-of-nursing-don-golden-years-nursing-home?utm_source=github&utm_medium=bonus-list) | [Liberty Healthcare Management](../employers/liberty-healthcare-management.md) | Falcon, NC |  |  | Nov 17 |
 | **$12,000** | [Assistant Director of Nursing (ADON) - RN](https://nursingjobs.now/jobs/greens-at-weaverville/assistant-director-of-nursing-adon-rn?utm_source=github&utm_medium=bonus-list) | [Greens at Weaverville](https://nursingjobs.now/employers/greens-at-weaverville?utm_source=github&utm_medium=bonus-list) | Madison County, NC and 2 more |  |  | Dec 30 |
 | **$12,000** | [Director of Nursing (DON) Sign on Bonus $12.5K](https://nursingjobs.now/jobs/arcadia-care/director-of-nursing-don-sign-on-bonus-12-5k?utm_source=github&utm_medium=bonus-list) | [Arcadia Care](https://nursingjobs.now/employers/arcadia-care?utm_source=github&utm_medium=bonus-list) | Beardstown, IL | $85,000-$100,000/yr |  | Dec 21 |
 | **$12,000** | [Assistant Director of Nursing (ADON)](https://nursingjobs.now/jobs/greens-at-hendersonville/assistant-director-of-nursing-adon?utm_source=github&utm_medium=bonus-list) | [Greens at Hendersonville](https://nursingjobs.now/employers/greens-at-hendersonville?utm_source=github&utm_medium=bonus-list) | Hendersonville, NC and 2 more |  |  | Nov 23 |
-| **$10,000** | [Assistant Director of Nursing (ADON RN)](https://nursingjobs.now/jobs/saber-health-group/assistant-director-of-nursing-adon-rn?utm_source=github&utm_medium=bonus-list) | [Saber Health Group](https://nursingjobs.now/employers/saber-health-group?utm_source=github&utm_medium=bonus-list) | Wadsworth, OH and 15 more |  |  | Dec 30 |
-| **$10,000** | [Assistant Director of Nursing (ADON)](https://nursingjobs.now/jobs/the-waters-of-greencastle/assistant-director-of-nursing-adon?utm_source=github&utm_medium=bonus-list) | [The Waters of Greencastle](https://nursingjobs.now/employers/the-waters-of-greencastle?utm_source=github&utm_medium=bonus-list) | Plainfield, IN and 1 more |  |  | Dec 22 |
+| **$10,000** | [Assistant Director of Nursing (ADON) / MDS Coordinator](https://nursingjobs.now/jobs/aperion-care-monroe/assistant-director-of-nursing-adon-mds-coordinator?utm_source=github&utm_medium=bonus-list) | [Aperion Care Monroe](https://nursingjobs.now/employers/aperion-care-monroe?utm_source=github&utm_medium=bonus-list) | Bloomington, IN |  |  | Dec 31 |
+| **$10,000** | [Assistant Director of Nursing (ADON)](https://nursingjobs.now/jobs/the-waters-of-greencastle/assistant-director-of-nursing-adon?utm_source=github&utm_medium=bonus-list) | [The Waters of Greencastle](https://nursingjobs.now/employers/the-waters-of-greencastle?utm_source=github&utm_medium=bonus-list) | Plainfield, IN |  |  | Dec 22 |
 | **$10,000** | [Assistant Director of Nursing ADON RN](https://nursingjobs.now/jobs/greens-at-gastonia/assistant-director-of-nursing-adon-rn?utm_source=github&utm_medium=bonus-list) | [Greens at Gastonia](https://nursingjobs.now/employers/greens-at-gastonia?utm_source=github&utm_medium=bonus-list) | Gastonia, NC |  |  | Dec 21 |
 | **$10,000** | [Assistant Director of Nursing (ADON) - Canandaigua, NY](https://nursingjobs.now/jobs/centers-health-care/assistant-director-of-nursing-adon-canandaigua-ny?utm_source=github&utm_medium=bonus-list) | [Centers Health Care](../employers/centers-health-care.md) | Canandaigua, NY |  |  | Dec 18 |
 | **$10,000** | [Director of Nursing - (RN) Labor and Delivery / OB](https://nursingjobs.now/jobs/lifepoint-health/director-of-nursing-rn-labor-and-delivery-ob?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Hancock, MI |  |  | Dec 18 |
@@ -84,7 +83,6 @@ description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | **$10,000** | [Director of Nursing ($10k Sign-On Bonus)](https://nursingjobs.now/jobs/pediatric-home-service/director-of-nursing-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Pediatric Home Service](../employers/pediatric-home-service.md) | Haines City, FL |  |  | Dec 17 |
 | **$10,000** | [Director of Nursing (RN) $10K Bonus](https://nursingjobs.now/jobs/the-goodman-group/director-of-nursing-rn-10k-bonus?utm_source=github&utm_medium=bonus-list) | [The Goodman Group](https://nursingjobs.now/employers/the-goodman-group?utm_source=github&utm_medium=bonus-list) | Clackamas, OR |  |  | Dec 17 |
 | **$10,000** | [Director of Nursing (DON)](https://nursingjobs.now/jobs/chestnut-ridge-nursing-and-rehabilitation-center/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Chestnut Ridge Nursing & Rehabilitation Center](https://nursingjobs.now/employers/chestnut-ridge-nursing-and-rehabilitation-center?utm_source=github&utm_medium=bonus-list) | Cumming, GA |  |  | Dec 17 |
-| **$10,000** | [Director of Nursing (DON)](https://nursingjobs.now/jobs/aperion-care-monroe/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Aperion Care Monroe](https://nursingjobs.now/employers/aperion-care-monroe?utm_source=github&utm_medium=bonus-list) | Bloomington, IN | $110,000-$120,000/yr |  | Dec 16 |
 | **$10,000** | [CSU Director of Nursing - $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/stars-behavioral-health-group/csu-director-of-nursing-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Stars Behavioral Health Group](https://nursingjobs.now/employers/stars-behavioral-health-group?utm_source=github&utm_medium=bonus-list) | Irvine, CA | $140,000/yr |  | Dec 14 |
 | **$10,000** | [Assistant Director of Nursing (ADON) (Registered Nurse/RN) $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/assistant-director-of-nursing-adon-registered-nurse-rn-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Sullivan, MO |  |  | Dec 3 |
 | **$10,000** | [Assistant Director of Nursing Sign On Bonus](https://nursingjobs.now/jobs/the-waters-of-covington/assistant-director-of-nursing-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [The Waters of Covington](https://nursingjobs.now/employers/the-waters-of-covington?utm_source=github&utm_medium=bonus-list) | Covington, IN |  |  | Dec 1 |
@@ -100,6 +98,7 @@ description: "53 open DON jobs with a sign-on bonus, $10,000 in the middle, by e
 | **$5,500** | [ADON Assistant Director of Nursing](https://nursingjobs.now/jobs/regalcare-at-sudbury/adon-assistant-director-of-nursing?utm_source=github&utm_medium=bonus-list) | [RegalCare at Sudbury](https://nursingjobs.now/employers/regalcare-at-sudbury?utm_source=github&utm_medium=bonus-list) | Sudbury, MA | $115,000-$125,000/yr |  | Dec 27 |
 | **$5,000** | [Director of Nursing](https://nursingjobs.now/jobs/storypoint/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [StoryPoint](../employers/storypoint.md) | Lansing, MI and 1 more |  |  | Dec 30 |
 | **$5,000** | [Director of Nursing (DON)](https://nursingjobs.now/jobs/avir-at-hico/director-of-nursing-don?utm_source=github&utm_medium=bonus-list) | [Avir at Hico](https://nursingjobs.now/employers/avir-at-hico?utm_source=github&utm_medium=bonus-list) | Hico, TX |  |  | Dec 28 |
+| **$5,000** | [RN Director of Nursing - Long-Term Care $5,000 Sign-on Bonus](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/rn-director-of-nursing-long-term-care-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Creative Solutions in Healthcare](https://nursingjobs.now/employers/creative-solutions-in-healthcare?utm_source=github&utm_medium=bonus-list) | Dumas, TX |  |  | Dec 23 |
 | **$5,000** | [Assistant Director of Nursing (ADON) (Registered Nurse/RN) $5,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/assistant-director-of-nursing-adon-registered-nurse-rn-5-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Life Care Centers of America](../employers/life-care-centers-of-america.md) | Overland Park, KS |  |  | Dec 23 |
 | **$5,000** | [Assistant Director of Nursing](https://nursingjobs.now/jobs/ocean-healthcare/assistant-director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Ocean Healthcare](../employers/ocean-healthcare.md) | Lakewood Township, NJ | $95,000-$105,000/yr |  | Dec 21 |
 | **$5,000** | [Director of Nursing](https://nursingjobs.now/jobs/axiom-healthcare-of-mount-vernon/director-of-nursing?utm_source=github&utm_medium=bonus-list) | [Axiom Healthcare of Mount Vernon](https://nursingjobs.now/employers/axiom-healthcare-of-mount-vernon?utm_source=github&utm_medium=bonus-list) | Mount Vernon, IL | $42-$44/hr |  | Dec 18 |

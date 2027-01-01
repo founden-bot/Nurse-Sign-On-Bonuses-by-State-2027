@@ -1,20 +1,21 @@
 ---
 title: "MU Health Care: Nurse Sign-On Bonuses (2027)"
-description: "13 open nursing jobs at MU Health Care with a sign-on bonus, up to $20,000. Updated every day."
+description: "14 open nursing jobs at MU Health Care with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # MU Health Care: Nurse Sign-On Bonuses (2027)
 
-**13 open nursing jobs at MU Health Care state a sign-on bonus: $20,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**14 open nursing jobs at MU Health Care state a sign-on bonus: $20,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In Missouri. [MU Health Care on NursingJobs.Now](https://nursingjobs.now/employers/mu-health-care?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
+| **$20,000** | [Cath Lab Nurse](https://nursingjobs.now/jobs/mu-health-care/cath-lab-nurse?utm_source=github&utm_medium=bonus-list) | Columbia, MO | $36.19-$52.67/hr |  | Dec 31 |
 | **$20,000** | [RN - Integrated Medicine Days](https://nursingjobs.now/jobs/mu-health-care/rn-integrated-medicine-days?utm_source=github&utm_medium=bonus-list) | Columbia, MO | $34.46-$51.02/hr |  | Dec 29 |
 | **$20,000** | [Registered Nurse Cardiac Cath Lab](https://nursingjobs.now/jobs/mu-health-care/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=bonus-list) | Columbia, MO | $36.19-$52.67/hr |  | Dec 23 |
 | **$20,000** | [Circulating Nurse](https://nursingjobs.now/jobs/mu-health-care/circulating-nurse?utm_source=github&utm_medium=bonus-list) | Columbia, MO and 1 more | $32.82-$51.02/hr |  | Dec 18 |

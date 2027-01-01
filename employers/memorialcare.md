@@ -1,17 +1,17 @@
 ---
 title: "MemorialCare: Nurse Sign-On Bonuses (2027)"
-description: "27 open nursing jobs at MemorialCare with a sign-on bonus, up to $20,000. Updated every day."
+description: "26 open nursing jobs at MemorialCare with a sign-on bonus, up to $20,000. Updated every day."
 ---
 
 # MemorialCare: Nurse Sign-On Bonuses (2027)
 
-**27 open nursing jobs at MemorialCare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Dec 31, 2026.**
+**26 open nursing jobs at MemorialCare state a sign-on bonus: $10,000 in the middle, $20,000 at most. Updated Jan 1, 2027.**
 
 In California. [MemorialCare on NursingJobs.Now](https://nursingjobs.now/employers/memorialcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -33,7 +33,6 @@ In California. [MemorialCare on NursingJobs.Now](https://nursingjobs.now/employe
 | **$10,000** | [Registered Nurse (RN), Acute Medical Unit](https://nursingjobs.now/jobs/memorialcare/registered-nurse-rn-acute-medical-unit?utm_source=github&utm_medium=bonus-list) | Laguna Hills, CA | $51-$83/hr |  | Dec 9 |
 | **$10,000** | [Registered Nurse (RN), ICU Float](https://nursingjobs.now/jobs/memorialcare/registered-nurse-rn-icu-float?utm_source=github&utm_medium=bonus-list) | Long Beach, CA | $50-$80/hr |  | Dec 2 |
 | **$5,000** | [Registered Nurse (RN), Ortho/Neuro](https://nursingjobs.now/jobs/memorialcare/registered-nurse-rn-ortho-neuro?utm_source=github&utm_medium=bonus-list) | Laguna Hills, CA | $51-$80/hr |  | Dec 1 |
-| **$5,000** | [Licensed Vocational Nurse (LVN) - Emergency Services](https://nursingjobs.now/jobs/memorialcare/licensed-vocational-nurse-lvn-emergency-services?utm_source=github&utm_medium=bonus-list) | Laguna Hills, CA | $33.16/hr to $48.08/hr |  | Nov 17 |
 | **$1,500** | [Patient Care Assistant, Adult Oncology](https://nursingjobs.now/jobs/memorialcare/patient-care-assistant-adult-oncology?utm_source=github&utm_medium=bonus-list) | Long Beach, CA | $23.73-$26.97/hr |  | Dec 15 |
 | **$1,500** | [Patient Care Assistant, Surgical](https://nursingjobs.now/jobs/memorialcare/patient-care-assistant-surgical?utm_source=github&utm_medium=bonus-list) | Fountain Valley, CA | $23.33-$30.98/hr |  | Dec 15 |
 | **$1,500** | [Patient Care Assistant, Float Unit](https://nursingjobs.now/jobs/memorialcare/patient-care-assistant-float-unit?utm_source=github&utm_medium=bonus-list) | Long Beach, CA | $23.73-$26.97/hr |  | Dec 11 |

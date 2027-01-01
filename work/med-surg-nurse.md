@@ -1,38 +1,38 @@
 ---
 title: "Med-surg nurse Sign-On Bonus Jobs by Hospital (2027)"
-description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the middle, by employer and amount. Updated every day."
+description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,500 in the middle, by employer and amount. Updated every day."
 ---
 
 # Med-surg nurse Sign-On Bonus Jobs by Hospital (2027)
 
-**304 open jobs state a sign-on bonus, at 85 employers. The middle bonus is $12,250, half are between $10,000 and $20,000. Updated Dec 31, 2026.**
+**304 open jobs state a sign-on bonus, at 84 employers. The middle bonus is $12,500, half are between $10,000 and $20,000. Updated Jan 1, 2027.**
 
 [Med-surg nurse jobs with a sign-on bonus, with filters](https://nursingjobs.now/sign-on-bonus-jobs/med-surg-nurse?utm_source=github&utm_medium=bonus-list) on NursingJobs.Now.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 ## By employer
 
 | Employer | Jobs with a bonus | Middle bonus | Largest |
 |---|---|---|---|
+| [AdventHealth](../employers/adventhealth.md) | 18 | $10,000 | $25,000 |
+| [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 18 | $25,000 | up to $25,000 |
 | [Mercy](../employers/mercy.md) | 18 | $20,000 | $20,000 |
-| [AdventHealth](../employers/adventhealth.md) | 17 | $10,000 | $25,000 |
-| [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | 16 | $25,000 | up to $25,000 |
 | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | 12 | $22,500 | up to $35,000 |
 | [United Health Services (New York)](../employers/united-health-services-new-york.md) | 12 | $25,000 | $25,000 |
 | [Trinity Health](../employers/trinity-health.md) | 11 | $10,000 | up to $20,000 |
 | [OSF HealthCare](../employers/osf-healthcare.md) | 10 | $15,000 | $20,000 |
-| [Bon Secours](../employers/bon-secours.md) | 9 | $7,500 | up to $20,000 |
 | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | 9 | $10,000 | $10,000 |
+| [Bon Secours](../employers/bon-secours.md) | 8 | $7,500 | up to $20,000 |
 | [Penn State Health](../employers/penn-state-health.md) | 7 | $10,000 | $10,000 |
-| [University Hospitals](../employers/university-hospitals.md) | 7 | $8,000 | $8,000 |
 | [CommonSpirit Health](../employers/commonspirit-health.md) | 6 | $16,750 | up to $25,000 |
 | [CoxHealth](../employers/coxhealth.md) | 6 | $10,000 | up to $15,000 |
 | [MUSC Health](../employers/musc-health.md) | 6 | $30,000 | $30,000 |
 | [Sentara Health](../employers/sentara-health.md) | 6 | $17,500 | up to $20,000 |
 | [TriHealth](../employers/trihealth.md) | 6 | $5,000 | $5,000 |
+| [University Hospitals](../employers/university-hospitals.md) | 6 | $8,000 | $8,000 |
 | [Avera Health](../employers/avera-health.md) | 5 | $20,000 | up to $20,000 |
 | [Sunbelt Staffing](../employers/sunbelt-staffing.md) | 5 | $5,000 | $5,000 |
 | [BJC HealthCare](../employers/bjc-healthcare.md) | 4 | $7,500 | up to $7,500 |
@@ -41,22 +41,22 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | [INTEGRIS Health](../employers/integris-health.md) | 4 | $20,000 | up to $20,000 |
 | [LCMC Health](../employers/lcmc-health.md) | 4 | $15,000 | up to $15,000 |
 | [Riverside Health](../employers/riverside-health.md) | 4 | $7,000 | up to $15,000 |
+| [ScionHealth](../employers/scionhealth.md) | 4 | $20,000 | $20,000 |
 | [TRS Healthcare](../employers/trs-healthcare.md) | 4 | $500 | $500 |
 | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | 4 | $12,500 | up to $12,500 |
 | [Wellstar Health System](../employers/wellstar-health-system.md) | 4 | $12,500 | $20,000 |
 | [Western Missouri Medical Center](../employers/western-missouri-medical-center.md) | 4 | $20,000 | $20,000 |
 | [Banner Health](../employers/banner-health.md) | 3 | $15,000 | $20,000 |
-| [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | 3 | $2,500 | $5,000 |
 | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | 3 | $10,000 | $10,000 |
 | [Corewell Health](../employers/corewell-health.md) | 3 | $10,000 | up to $12,000 |
 | [Great River Health](../employers/great-river-health.md) | 3 | $10,000 | $15,000 |
+| [LifePoint Health](../employers/lifepoint-health.md) | 3 | $10,000 | $20,000 |
 | [Oswego Health](../employers/oswego-health.md) | 3 | $15,000 | $15,000 |
 | [Piedmont Healthcare](../employers/piedmont-healthcare.md) | 3 | $10,000 | up to $10,000 |
-| [Providence](../employers/providence.md) | 3 | $10,000 | up to $10,000 |
 | [Sanford Health](../employers/sanford-health.md) | 3 | $25,000 | up to $40,000 |
-| [ScionHealth](../employers/scionhealth.md) | 3 | $20,000 | $20,000 |
 | [Universal Health Services](../employers/universal-health-services.md) | 3 | $5,000 | $5,000 |
 | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | 3 | $15,000 | $15,000 |
+| [Baptist Health (Jacksonville)](../employers/baptist-health-jacksonville.md) | 2 | $3,750 | $5,000 |
 
 ## The jobs, the largest bonus first
 
@@ -102,12 +102,12 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **up to $25,000** | [Registered Nurse, Med Surg, $25,000 Bonus, Bethesda West, FT, 7P-7:30A, Specialty Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-med-surg-25-000-bonus-bethesda-west-ft-7p-7-30a-specialty-non-procedural?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boynton Beach, FL | $34.37-$47.77/hr |  | Dec 8 |
 | **up to $25,000** | [Registered Nurse, Med Surg Float Pool, $25,000 Bonus, Bethesda East, FT, 07P-7:30A, Float-Spec/Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-med-surg-float-pool-25-000-bonus-bethesda-east-ft-07p-7-30a-float-spec?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boynton Beach, FL | $34.37-$47.77/hr |  | Dec 8 |
 | **up to $25,000** | [Registered Nurse - Medical Surgical - Full Time - Nights](https://nursingjobs.now/jobs/nebraska-methodist-health-system/registered-nurse-medical-surgical-full-time-nights?utm_source=github&utm_medium=bonus-list) | [Nebraska Methodist Health System](../employers/nebraska-methodist-health-system.md) | Council Bluffs, IA and 1 more |  |  | Dec 8 |
-| **up to $25,000** | [Registered Nurse, 2/3 Main-Medsurg/Ortho , $25000 Bonus, FT, 07P-7:30A](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-2-3-main-medsurg-ortho-25000-bonus-ft-07p-7-30a?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Dec 4 |
+| **up to $25,000** | [Registered Nurse, 2/3 Main-Medsurg/Ortho , $25000 Bonus, FT, 07P-7:30A, Specialty/Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-2-3-main-medsurg-ortho-25000-bonus-ft-07p-7-30a-specialty-non-procedural?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Dec 4 |
+| **up to $25,000** | [Registered Nurse, 2/3 Main-Medsurg/Ortho , $25000 Bonus, FT, 07P-7:30A](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-2-3-main-medsurg-ortho-25000-bonus-ft-07p-7-30a?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Dec 1 |
 | **up to $25,000** | [Registered Nurse, 4/5 Main-Medsurge , $25000 Bonus, FT, 07P-7:30A, Specialty/Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-4-5-main-medsurge-25000-bonus-ft-07p-7-30a-specialty-non-procedural?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Miami, FL |  |  | Nov 27 |
 | **$25,000** | [RN Med Surg Ortho Nights](https://nursingjobs.now/jobs/adventhealth/rn-med-surg-ortho-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Rome, GA | $35/hr |  | Nov 19 |
 | **$25,000** | [Registered Nurse Med/Surg - Clinical Resource Nurse -$25K Sign On and $10K Relo! - Sitka, AK](https://nursingjobs.now/jobs/searhc/registered-nurse-med-surg-clinical-resource-nurse-25k-sign-on-and-10k-relo-sitka-ak?utm_source=github&utm_medium=bonus-list) | [SEARHC](../employers/searhc.md) | Sitka, AK |  |  | Nov 18 |
 | **up to $25,000** | [Registered Nurse, Medical Surgical, $25,000 Bonus, FT, 6:30P-7:00A, Specialty/Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-medical-surgical-25-000-bonus-ft-6-30p-7-00a-specialty-non-procedural?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boca Raton, FL | $34.37-$47.77/hr |  | Nov 17 |
-| **$25,000** | [RN Med Surg, DOW Surgery, Part Time Days](https://nursingjobs.now/jobs/beacon-health-system/rn-med-surg-dow-surgery-part-time-days?utm_source=github&utm_medium=bonus-list) | [Beacon Health System](../employers/beacon-health-system.md) | Dowagiac, MI |  |  | Nov 17 |
 | **up to $20,000** | [MedSurg RN - Nights - Up to $20,000 Sign On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/medsurg-rn-nights-up-to-20-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Las Cruces, NM |  |  | Dec 30 |
 | **up to $20,000** | [Registered Nurse / Med Surg](https://nursingjobs.now/jobs/integris-health/registered-nurse-med-surg?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | OK and 1 more |  |  | Dec 30 |
 | **up to $20,000** | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-med-surg?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Castle Rock, CO | $34.60-$59.83/hr |  | Dec 28 |
@@ -161,6 +161,7 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **$20,000** | [RN Weekend Option Med Surg Oncology](https://nursingjobs.now/jobs/commonspirit-health/rn-weekend-option-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [CommonSpirit Health](../employers/commonspirit-health.md) | Westminster, CO | $36.51-$59/hr |  | Nov 18 |
 | **up to $20,000** | [Registered Nurse - Med-Surg Oncology](https://nursingjobs.now/jobs/sentara-health/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [Sentara Health](../employers/sentara-health.md) | Harrisonburg, VA | $41.93-$61.01/hr |  | Nov 18 |
 | **up to $17,500** | [RN - Med Surg](https://nursingjobs.now/jobs/presbyterian-healthcare-services/rn-med-surg?utm_source=github&utm_medium=bonus-list) | [Presbyterian Healthcare Services](https://nursingjobs.now/employers/presbyterian-healthcare-services?utm_source=github&utm_medium=bonus-list) | Clovis, NM and 1 more |  |  | Dec 21 |
+| **up to $15,000** | [Registered Nurse, Med Surg, $15,000 Bonus, Bethesda West, FT, 7A-7:30P, Specialty Non-Procedural](https://nursingjobs.now/jobs/baptist-health-south-florida/registered-nurse-med-surg-15-000-bonus-bethesda-west-ft-7a-7-30p-specialty-non-procedural?utm_source=github&utm_medium=bonus-list) | [Baptist Health South Florida](../employers/baptist-health-south-florida.md) | Boynton Beach, FL |  |  | Dec 30 |
 | **$15,000** | [Registered Nurse Cardiac MedSurg Nights - $15k Sign-On Bonus!](https://nursingjobs.now/jobs/chs-community-health-systems/registered-nurse-cardiac-medsurg-nights-15k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Crestview, FL |  |  | Dec 30 |
 | **up to $15,000** | [Registered Nurse / Oncology Med Surg](https://nursingjobs.now/jobs/integris-health/registered-nurse-oncology-med-surg?utm_source=github&utm_medium=bonus-list) | [INTEGRIS Health](../employers/integris-health.md) | Oklahoma City, OK |  |  | Dec 30 |
 | **$15,000** | [Registered Nurse, Full-Time/Days; Med Surg](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-full-time-days-med-surg?utm_source=github&utm_medium=bonus-list) | [University of Maryland Medical System](../employers/university-of-maryland-medical-system.md) | Easton, MD | $42.36-$56.99/hr |  | Dec 28 |
@@ -214,9 +215,14 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **up to $12,500** | [Staff Nurse - Medical/Surgical Oncology Unit (4JPP), 60% - Weekend Option Day Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-medical-surgical-oncology-unit-4jpp-60-weekend-option-day-shifts?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **up to $12,500** | [Staff Nurse - Medical/Surgical Oncology Unit (4JPP), 60% - Weekend Option Night Shifts](https://nursingjobs.now/jobs/university-of-iowa-health-care/staff-nurse-medical-surgical-oncology-unit-4jpp-60-weekend-option-night-shifts?utm_source=github&utm_medium=bonus-list) | [University of Iowa Health Care](../employers/university-of-iowa-health-care.md) | Iowa City, IA |  |  | Dec 22 |
 | **$12,500** | [Registered Nurse Med Surg](https://nursingjobs.now/jobs/osf-healthcare/registered-nurse-med-surg?utm_source=github&utm_medium=bonus-list) | [OSF HealthCare](../employers/osf-healthcare.md) | Alton, IL and 2 more | $40.80-$53.70/hr |  | Dec 15 |
+| **up to $12,000** | [RN - Medical Surgical (Med Surg) - Days / Up to $12K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-medical-surgical-med-surg-days-up-to-12k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Ada, OK |  |  | Dec 31 |
 | **up to $12,000** | [RN Med Surg Neuro](https://nursingjobs.now/jobs/corewell-health/rn-med-surg-neuro?utm_source=github&utm_medium=bonus-list) | [Corewell Health](../employers/corewell-health.md) | Dearborn, MI |  |  | Dec 28 |
 | **$12,000** | [Registered Nurse Medical Surgical NE](https://nursingjobs.now/jobs/ascension/registered-nurse-medical-surgical-ne?utm_source=github&utm_medium=bonus-list) | [Ascension](../employers/ascension.md) | Nashville, TN | $35.97-$50.77/hr |  | Dec 9 |
 | **$12,000** | [Registered Nurse, RN - 7E Med/Surgical](https://nursingjobs.now/jobs/altru-health-system/registered-nurse-rn-7e-med-surgical?utm_source=github&utm_medium=bonus-list) | [Altru Health System](https://nursingjobs.now/employers/altru-health-system?utm_source=github&utm_medium=bonus-list) | Grand Forks, ND | $33.80-$50.69/hr |  | Nov 18 |
+| **up to $10,000** | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [LifePoint Health](../employers/lifepoint-health.md) | Paris, KY and 37 more |  |  | Dec 31 |
+| **up to $10,000** | [Cardiac Med Surg RN Nights](https://nursingjobs.now/jobs/adventhealth/cardiac-med-surg-rn-nights?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | DeLand, FL | $31.85-$52.76/hr | 24 months | Dec 31 |
+| **$10,000** | [Registered Nurse Med Surg](https://nursingjobs.now/jobs/adventhealth/registered-nurse-med-surg?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Ocala, FL and 2 more | $31.85-$52.76/hr |  | Dec 31 |
+| **$10,000** | [Registered Nurse Medical/Surgical Full-Time Days](https://nursingjobs.now/jobs/scionhealth/registered-nurse-medical-surgical-full-time-days?utm_source=github&utm_medium=bonus-list) | [ScionHealth](../employers/scionhealth.md) | Hartsville, SC |  |  | Dec 31 |
 | **$10,000** | [Registered Nurse (RN) Med Surg / Weekend Incentive Night Shift](https://nursingjobs.now/jobs/iredell-memorial-hospital/registered-nurse-rn-med-surg-weekend-incentive-night-shift?utm_source=github&utm_medium=bonus-list) | [Iredell Memorial Hospital](../employers/iredell-memorial-hospital.md) | Statesville, NC |  |  | Dec 30 |
 | **$10,000** | [Registered Nurse - TMC Rincon Med Surg - Tucson, AZ](https://nursingjobs.now/jobs/tucson-medical-center/registered-nurse-tmc-rincon-med-surg-tucson-az?utm_source=github&utm_medium=bonus-list) | [Tucson Medical Center](../employers/tucson-medical-center.md) | Tucson, AZ |  |  | Dec 30 |
 | **$10,000** | [Med-Surg RN - Ft. Walton Bch, FL](https://nursingjobs.now/jobs/all-med-search/med-surg-rn-ft-walton-bch-fl?utm_source=github&utm_medium=bonus-list) | [All Med Search](../employers/all-med-search.md) | Fort Walton Beach, FL | $27.72-$39.60/hr |  | Dec 29 |
@@ -231,7 +237,6 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **up to $10,000** | [Registered Nurse - Med Surg - Plymouth Campus](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-plymouth-campus?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Plymouth, IN |  |  | Dec 20 |
 | **up to $10,000** | [Ortho Neuro Medical-Surgical Registered Nurse - Ortho-Neuro 800 W South - Full Time - Day Shift](https://nursingjobs.now/jobs/coxhealth/ortho-neuro-medical-surgical-registered-nurse-ortho-neuro-800-w-south-full-time-day-shift?utm_source=github&utm_medium=bonus-list) | [CoxHealth](../employers/coxhealth.md) | Springfield, MO |  |  | Dec 19 |
 | **up to $10,000** | [Ortho Neuro Medical-Surgical Registered Nurse - Ortho-Neuro 800 W South - Full Time - Night Shift](https://nursingjobs.now/jobs/coxhealth/ortho-neuro-medical-surgical-registered-nurse-ortho-neuro-800-w-south-full-time-night?utm_source=github&utm_medium=bonus-list) | [CoxHealth](../employers/coxhealth.md) | Springfield, MO |  |  | Dec 19 |
-| **$10,000** | [Registered Nurse Medical Surgical](https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-surgical?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Hinsdale, IL and 4 more | $33.61-$62.53/hr |  | Dec 18 |
 | **$10,000** | [New Grad RN - Med Surg Gastrointestinal Unit - Full Time](https://nursingjobs.now/jobs/lcmc-health/new-grad-rn-med-surg-gastrointestinal-unit-full-time?utm_source=github&utm_medium=bonus-list) | [LCMC Health](../employers/lcmc-health.md) | Metairie, LA |  |  | Dec 18 |
 | **$10,000** | [RN Registered Nurse Inpatient - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/rn-registered-nurse-inpatient-med-surg?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Enola, PA |  |  | Dec 18 |
 | **$10,000** | [RN Neuro Med Surg Nights $10K Sign on Bonus](https://nursingjobs.now/jobs/chs-community-health-systems/rn-neuro-med-surg-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [CHS (Community Health Systems)](../employers/chs-community-health-systems.md) | Birmingham, AL |  |  | Dec 17 |
@@ -274,7 +279,6 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **$10,000** | [Registered Nurse (RN) / 12 hours per week / Medical Surgical Unit](https://nursingjobs.now/jobs/great-river-health/registered-nurse-rn-12-hours-per-week-medical-surgical-unit?utm_source=github&utm_medium=bonus-list) | [Great River Health](../employers/great-river-health.md) | Fort Madison, Iowa | $36.50/hr |  | Dec 1 |
 | **$10,000** | [RN - Medical Surgical Cardio - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-medical-surgical-cardio-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Dec 1 |
 | **up to $10,000** | [RN / Medical/Surgical - Spearfish, SD](https://nursingjobs.now/jobs/monument-health/rn-medical-surgical-spearfish-sd?utm_source=github&utm_medium=bonus-list) | [Monument Health](../employers/monument-health.md) | Spearfish, SD | $35.00-$43.75/hr |  | Nov 30 |
-| **up to $10,000** | [Acute Care RN - Medical Surgical](https://nursingjobs.now/jobs/providence/acute-care-rn-medical-surgical?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Lubbock, TX | $36.08-$56.02/hr |  | Nov 30 |
 | **up to $10,000** | [Registered Nurse (RN) MedSurg 3 - $10k Sign-On Bonus](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-medsurg-3-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Zephyrhills, FL | $31.85-$52.76/hr |  | Nov 30 |
 | **$10,000** | [Registered Nurse (RN)- MedSurg 3 - Nights - $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-medsurg-3-nights-10-000-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [AdventHealth](../employers/adventhealth.md) | Zephyrhills, FL | $31.85-$52.76/hr |  | Nov 30 |
 | **$10,000** | [GN Graduate Nurse Neuro/Trauma - Med Surg 7 East](https://nursingjobs.now/jobs/penn-state-health/gn-graduate-nurse-neuro-trauma-med-surg-7-east?utm_source=github&utm_medium=bonus-list) | [Penn State Health](../employers/penn-state-health.md) | Camp Hill, PA |  |  | Nov 30 |
@@ -293,7 +297,6 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **$10,000** | [RN - Med Surg - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-med-surg-days-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 18 |
 | **$10,000** | [RN - Med Surg - Nights - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-med-surg-nights-10k-sign-on-bonus?utm_source=github&utm_medium=bonus-list) | [Methodist Health System (Dallas)](../employers/methodist-health-system-dallas.md) | Dallas, Texas |  |  | Nov 18 |
 | **up to $10,000** | [Registered Nurse (RN) - Med Surg - Sandstone, MN](https://nursingjobs.now/jobs/essentia-health/registered-nurse-rn-med-surg-sandstone-mn?utm_source=github&utm_medium=bonus-list) | [Essentia Health](../employers/essentia-health.md) | Sandstone, MN |  |  | Nov 17 |
-| **up to $10,000** | [Registered Nurse (RN) - Med Surg - Mary Immaculate Hospital (Part Time)](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-med-surg-mary-immaculate-hospital-part-time?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Newport News, VA | $34.33-$54.93/hr |  | Nov 17 |
 | **$9,000** | [Clinical Nurse B-Inpatient - Unit 9100 General Med Surge](https://nursingjobs.now/jobs/loma-linda-university-health/clinical-nurse-b-inpatient-unit-9100-general-med-surge?utm_source=github&utm_medium=bonus-list) | [Loma Linda University Health](../employers/loma-linda-university-health.md) | Loma Linda, CA | $52.52-$70.64/hr |  | Dec 24 |
 | **$9,000** | [Registered Nurse - Medical Surgical Unit - Days](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-medical-surgical-unit-days?utm_source=github&utm_medium=bonus-list) | [Munson Healthcare](../employers/munson-healthcare.md) | Charlevoix, Michigan |  | 24 months | Dec 11 |
 | **up to $8,700** | [Registered Nurse - Med Surg Orthopedics](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-orthopedics?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN |  |  | Dec 30 |
@@ -323,20 +326,16 @@ description: "304 open Med-surg nurse jobs with a sign-on bonus, $12,250 in the 
 | **$7,500** | [Registered Nurse (RN)- CMC Med Surg Nights](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/registered-nurse-rn-cmc-med-surg-nights?utm_source=github&utm_medium=bonus-list) | [Spartanburg Regional Healthcare System](../employers/spartanburg-regional-healthcare-system.md) | Gaffney, SC |  |  | Nov 24 |
 | **up to $7,500** | [Registered Nurse, Medical/Surgical - Nursing Unit 3CD](https://nursingjobs.now/jobs/henry-ford-health/registered-nurse-medical-surgical-nursing-unit-3cd?utm_source=github&utm_medium=bonus-list) | [Henry Ford Health](../employers/henry-ford-health.md) | Novi, MI |  |  | Nov 20 |
 | **up to $7,500** | [Registered Nurse (RN) - Med Surg - St. Francis Downtown](https://nursingjobs.now/jobs/bon-secours/registered-nurse-rn-med-surg-st-francis-downtown?utm_source=github&utm_medium=bonus-list) | [Bon Secours](../employers/bon-secours.md) | Greenville, SC |  |  | Nov 19 |
-| **$7,500** | [RN - Med Surg - Part Time - Nights](https://nursingjobs.now/jobs/mercy/rn-med-surg-part-time-nights?utm_source=github&utm_medium=bonus-list) | [Mercy](../employers/mercy.md) | Troy, MO |  |  | Nov 17 |
 | **up to $7,000** | [Registered Nurse Med Surg Medical 4 (3-East) Part Time-Nights](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-4-3-east-part-time-nights?utm_source=github&utm_medium=bonus-list) | [Riverside Health](../employers/riverside-health.md) | Newport News, Virginia | $38.60-$53.08/hr |  | Dec 18 |
 | **up to $7,000** | [Registered Nurse Med Surg Medical 1 (4 West) Part-Time-Days](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-1-4-west-part-time-days?utm_source=github&utm_medium=bonus-list) | [Riverside Health](../employers/riverside-health.md) | Newport News, Virginia | $36.50-$50.23/hr |  | Dec 16 |
 | **up to $7,000** | [Registered Nurse Med Surg Medical 3 Unit (3 West) Part Time-Days](https://nursingjobs.now/jobs/riverside-health/registered-nurse-med-surg-medical-3-unit-3-west-part-time-days?utm_source=github&utm_medium=bonus-list) | [Riverside Health](../employers/riverside-health.md) | Newport News, Virginia | $36.50-$50.23/hr |  | Dec 9 |
 | **up to $6,500** | [Registered Nurse - Med Surg Ortho](https://nursingjobs.now/jobs/trinity-health/registered-nurse-med-surg-ortho?utm_source=github&utm_medium=bonus-list) | [Trinity Health](../employers/trinity-health.md) | Mishawaka, IN |  |  | Dec 20 |
 | **$6,000** | [RN - Medical Surgical 0.9 Night](https://nursingjobs.now/jobs/providence/rn-medical-surgical-0-9-night?utm_source=github&utm_medium=bonus-list) | [Providence](../employers/providence.md) | Portland, OR | $57.30-$82.60/hr |  | Dec 16 |
 | **$6,000** | [Experienced Registered Nurse, 7 West, Medical Surgical Hematology Oncology, 24 hours, Weekend Days, 7A-730P](https://nursingjobs.now/jobs/beth-israel-lahey-health/experienced-registered-nurse-7-west-medical-surgical-hematology-oncology-24-hours-weekend?utm_source=github&utm_medium=bonus-list) | [Beth Israel Lahey Health](../employers/beth-israel-lahey-health.md) | Burlington, MA | $37.00-$95.37/hr |  | Nov 19 |
+| **$5,000** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Cincinnati, OH and 1 more |  |  | Dec 31 |
 | **$5,000** | [Registered Nurse - Precision Abdominal Med Surg](https://nursingjobs.now/jobs/trihealth/registered-nurse-precision-abdominal-med-surg?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Cincinnati, OH |  |  | Dec 29 |
-| **$5,000** | [Registered Nurse - Med Surg Oncology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-oncology?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Montgomery, OH and 1 more |  |  | Dec 28 |
-| **$5,000** | [Registered Nurse - Med Surg Urology](https://nursingjobs.now/jobs/trihealth/registered-nurse-med-surg-urology?utm_source=github&utm_medium=bonus-list) | [TriHealth](../employers/trihealth.md) | Cincinnati, OH and 1 more |  |  | Dec 24 |
-| **$5,000** | [RN, Med Surg Acute Surgical, Nights, 10k Bonus](https://nursingjobs.now/jobs/ut-southwestern-medical-center/rn-med-surg-acute-surgical-nights-10k-bonus?utm_source=github&utm_medium=bonus-list) | [UT Southwestern Medical Center](../employers/ut-southwestern-medical-center.md) | Dallas, TX |  |  | Dec 23 |
-| **up to $5,000** | [RN Med/Surg / Nights / New Grads Welcome](https://nursingjobs.now/jobs/honorhealth/rn-med-surg-nights-new-grads-welcome?utm_source=github&utm_medium=bonus-list) | [HonorHealth](../employers/honorhealth.md) | Scottsdale, AZ |  |  | Dec 23 |
 
-The 273 largest of 304. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/med-surg-nurse?utm_source=github&utm_medium=bonus-list).
+The 272 largest of 304. [All of them, with filters](https://nursingjobs.now/sign-on-bonus-jobs/med-surg-nurse?utm_source=github&utm_medium=bonus-list).
 
 [What hospitals ask back when a nurse leaves early, by hospital](https://github.com/founden-bot/us-nursing-sign-on-bonuses-2027) · [What each state's law allows](https://github.com/founden-bot/us-nurse-contract-laws) · [Compare two offers after tax](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=bonus-list)
 

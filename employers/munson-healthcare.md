@@ -1,17 +1,17 @@
 ---
 title: "Munson Healthcare: Nurse Sign-On Bonuses (2027)"
-description: "21 open nursing jobs at Munson Healthcare with a sign-on bonus, up to $36,000. Updated every day."
+description: "20 open nursing jobs at Munson Healthcare with a sign-on bonus, up to $36,000. Updated every day."
 ---
 
 # Munson Healthcare: Nurse Sign-On Bonuses (2027)
 
-**21 open nursing jobs at Munson Healthcare state a sign-on bonus: $18,000 in the middle, $36,000 at most. Updated Dec 31, 2026.**
+**20 open nursing jobs at Munson Healthcare state a sign-on bonus: $18,000 in the middle, $36,000 at most. Updated Jan 1, 2027.**
 
 In Michigan. [Munson Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/munson-healthcare?utm_source=github&utm_medium=bonus-list), with its pay and every open job.
 
 **Before you count on a bonus:** ask how long you must stay for it, when it is paid (often in parts, over one or two years) and what you owe if you leave early. Of $10,000 you see about $7,000: employers usually hold back 22% for federal income tax and 7.65% for Social Security and Medicare, and most states take more.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open and stated its bonus when we last read it, on Jan 1, 2027.
 
 | Bonus | Job | Where | Pay in the posting | Stay for it | Posted on |
 |---|---|---|---|---|---|
@@ -26,7 +26,6 @@ In Michigan. [Munson Healthcare on NursingJobs.Now](https://nursingjobs.now/empl
 | **$18,000** | [Registered Nurse - Emergency Room - Night/Variable Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-emergency-room-night-variable-shift?utm_source=github&utm_medium=bonus-list) | Manistee, Michigan |  | 24 months | Dec 18 |
 | **$18,000** | [Registered Nurse - ICU/CCU - Night Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-icu-ccu-night-shift?utm_source=github&utm_medium=bonus-list) | Cadillac, Michigan |  | 24 months | Dec 2 |
 | **up to $18,000** | [Registered Nurse - Critical Care Nurse Residency Program](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-critical-care-nurse-residency-program?utm_source=github&utm_medium=bonus-list) | Traverse City, Michigan |  |  | Nov 18 |
-| **up to $18,000** | [Registered Nurse - Adult Surgical - FT - Day Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-adult-surgical-ft-day-shift?utm_source=github&utm_medium=bonus-list) | Traverse City, Michigan |  |  | Nov 16 |
 | **$13,500** | [Registered Nurse - OB/Maternity - Night Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-ob-maternity-night-shift?utm_source=github&utm_medium=bonus-list) | Cadillac, Michigan |  | 24 months | Dec 16 |
 | **$13,500** | [Registered Nurse - Frankfort Emergency Department - Night Shift](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-frankfort-emergency-department-night-shift?utm_source=github&utm_medium=bonus-list) | Frankfort, Michigan |  | 24 months | Dec 7 |
 | **$10,000** | [Registered Nurse - Pool RN IIB- Critical Care - FT/Night](https://nursingjobs.now/jobs/munson-healthcare/registered-nurse-pool-rn-iib-critical-care-ft-night?utm_source=github&utm_medium=bonus-list) | Traverse City, Michigan |  |  | Nov 24 |
