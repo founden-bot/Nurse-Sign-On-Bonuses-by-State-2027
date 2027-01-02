@@ -241,11 +241,3 @@ The 60 with the most nursing jobs that state a bonus, of 753. The state pages ha
 - [New jobs by email, three times a week](https://nursingjobs.now/alerts?utm_source=github&utm_medium=bonus-list)
 
 The same list as data: [data/bonuses.csv](data/bonuses.csv), free to reuse with credit (CC BY 4.0). Is your hospital missing, or a job closed? Write to hello@nursingjobs.now.
-
-
-## January 2027 Travel vs. Permanent Staff Hospital Pay
-
-Comparing a permanent hospital offer or new-grad residency against 13-week travel contracts? Browse live state-by-state comparisons and 1,496 direct-apply hospital nursing roles (Geisinger PA, Mercy MO/AR/OK/KS, Wellstar GA, Endeavor IL, HSHS IL/WI, Baptist Memorial TN/MS):
-
-- **[Live Travel vs. Staff Nursing Pay by State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=nurse-sign-on-bonuses-by-state-2027&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
-- **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
